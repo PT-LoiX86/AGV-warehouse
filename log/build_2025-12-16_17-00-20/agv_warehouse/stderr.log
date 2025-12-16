@@ -1,0 +1,10 @@
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+                 from [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:9[m[K:
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:[m[K In member function ‘[01m[Kvoid FrontierExplorerNode::[01;32m[KdetectFrontiers[m[K(const nav_msgs::msg::OccupancyGrid&)[m[K’:
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:297:19:[m[K [01;35m[Kwarning: [m[Ktoo many arguments for format [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat-extra-args-Wformat-extra-args]8;;[m[K]
+  297 |                   [01;35m[K"Closest frontier (%.2f, %.2f) is too close (%.2f m). "[m[K
+      |                   [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+  298 | [01;35m[K                  "Not sending new goal."[m[K,
+      |                   [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~[m[K

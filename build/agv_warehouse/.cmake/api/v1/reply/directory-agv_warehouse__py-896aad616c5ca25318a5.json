@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "agv_warehouse__py",
+		"source" : "/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/agv_warehouse__py"
+	}
+}

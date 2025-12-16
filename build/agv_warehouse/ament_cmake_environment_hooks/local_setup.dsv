@@ -1,0 +1,4 @@
+source;share/agv_warehouse/environment/ament_prefix_path.sh
+source;share/agv_warehouse/environment/library_path.sh
+source;share/agv_warehouse/environment/path.sh
+source;share/agv_warehouse/environment/pythonpath.sh

@@ -1,0 +1,11 @@
+{
+  "package_name": "agv_warehouse",
+  "output_dir": "/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_generator_type_description/agv_warehouse",
+  "idl_tuples": [
+    "/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_adapter/agv_warehouse:srv/GoToPoint.idl"
+  ],
+  "include_paths": [
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces",
+    "service_msgs:/opt/ros/jazzy/share/service_msgs"
+  ]
+}

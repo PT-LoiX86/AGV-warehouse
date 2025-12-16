@@ -1,0 +1,42 @@
+[3.209s] Invoking command in '/home/loipt/Projects/University/AGV/workspace/turtlebot3/turtlebot3/turtlebot3_teleop': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/loipt/Projects/University/AGV/workspace/turtlebot3/build/turtlebot3_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/loipt/Projects/University/AGV/workspace/turtlebot3/install/turtlebot3_teleop/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/turtlebot3_teleop build --build-base /home/loipt/Projects/University/AGV/workspace/turtlebot3/build/turtlebot3_teleop/build install --record /home/loipt/Projects/University/AGV/workspace/turtlebot3/build/turtlebot3_teleop/install.log --single-version-externally-managed install_data
+[6.628s] running egg_info
+[6.630s] creating ../../build/turtlebot3_teleop/turtlebot3_teleop.egg-info
+[6.892s] writing ../../build/turtlebot3_teleop/turtlebot3_teleop.egg-info/PKG-INFO
+[6.895s] writing dependency_links to ../../build/turtlebot3_teleop/turtlebot3_teleop.egg-info/dependency_links.txt
+[6.896s] writing entry points to ../../build/turtlebot3_teleop/turtlebot3_teleop.egg-info/entry_points.txt
+[6.898s] writing requirements to ../../build/turtlebot3_teleop/turtlebot3_teleop.egg-info/requires.txt
+[6.899s] writing top-level names to ../../build/turtlebot3_teleop/turtlebot3_teleop.egg-info/top_level.txt
+[6.901s] writing manifest file '../../build/turtlebot3_teleop/turtlebot3_teleop.egg-info/SOURCES.txt'
+[7.438s] reading manifest file '../../build/turtlebot3_teleop/turtlebot3_teleop.egg-info/SOURCES.txt'
+[7.445s] writing manifest file '../../build/turtlebot3_teleop/turtlebot3_teleop.egg-info/SOURCES.txt'
+[7.447s] running build
+[7.448s] running build_py
+[7.450s] creating /home/loipt/Projects/University/AGV/workspace/turtlebot3/build/turtlebot3_teleop/build
+[7.451s] creating /home/loipt/Projects/University/AGV/workspace/turtlebot3/build/turtlebot3_teleop/build/lib
+[7.452s] creating /home/loipt/Projects/University/AGV/workspace/turtlebot3/build/turtlebot3_teleop/build/lib/turtlebot3_teleop
+[7.453s] copying turtlebot3_teleop/__init__.py -> /home/loipt/Projects/University/AGV/workspace/turtlebot3/build/turtlebot3_teleop/build/lib/turtlebot3_teleop
+[7.455s] creating /home/loipt/Projects/University/AGV/workspace/turtlebot3/build/turtlebot3_teleop/build/lib/turtlebot3_teleop/script
+[7.456s] copying turtlebot3_teleop/script/__init__.py -> /home/loipt/Projects/University/AGV/workspace/turtlebot3/build/turtlebot3_teleop/build/lib/turtlebot3_teleop/script
+[7.457s] copying turtlebot3_teleop/script/teleop_keyboard.py -> /home/loipt/Projects/University/AGV/workspace/turtlebot3/build/turtlebot3_teleop/build/lib/turtlebot3_teleop/script
+[7.458s] running install
+[7.531s] running install_lib
+[7.809s] creating /home/loipt/Projects/University/AGV/workspace/turtlebot3/install/turtlebot3_teleop/lib/python3.12/site-packages/turtlebot3_teleop
+[7.810s] creating /home/loipt/Projects/University/AGV/workspace/turtlebot3/install/turtlebot3_teleop/lib/python3.12/site-packages/turtlebot3_teleop/script
+[7.811s] copying /home/loipt/Projects/University/AGV/workspace/turtlebot3/build/turtlebot3_teleop/build/lib/turtlebot3_teleop/script/__init__.py -> /home/loipt/Projects/University/AGV/workspace/turtlebot3/install/turtlebot3_teleop/lib/python3.12/site-packages/turtlebot3_teleop/script
+[7.813s] copying /home/loipt/Projects/University/AGV/workspace/turtlebot3/build/turtlebot3_teleop/build/lib/turtlebot3_teleop/script/teleop_keyboard.py -> /home/loipt/Projects/University/AGV/workspace/turtlebot3/install/turtlebot3_teleop/lib/python3.12/site-packages/turtlebot3_teleop/script
+[7.814s] copying /home/loipt/Projects/University/AGV/workspace/turtlebot3/build/turtlebot3_teleop/build/lib/turtlebot3_teleop/__init__.py -> /home/loipt/Projects/University/AGV/workspace/turtlebot3/install/turtlebot3_teleop/lib/python3.12/site-packages/turtlebot3_teleop
+[7.819s] byte-compiling /home/loipt/Projects/University/AGV/workspace/turtlebot3/install/turtlebot3_teleop/lib/python3.12/site-packages/turtlebot3_teleop/script/__init__.py to __init__.cpython-312.pyc
+[7.822s] byte-compiling /home/loipt/Projects/University/AGV/workspace/turtlebot3/install/turtlebot3_teleop/lib/python3.12/site-packages/turtlebot3_teleop/script/teleop_keyboard.py to teleop_keyboard.cpython-312.pyc
+[7.839s] byte-compiling /home/loipt/Projects/University/AGV/workspace/turtlebot3/install/turtlebot3_teleop/lib/python3.12/site-packages/turtlebot3_teleop/__init__.py to __init__.cpython-312.pyc
+[7.842s] running install_data
+[7.843s] creating /home/loipt/Projects/University/AGV/workspace/turtlebot3/install/turtlebot3_teleop/share/ament_index
+[7.845s] creating /home/loipt/Projects/University/AGV/workspace/turtlebot3/install/turtlebot3_teleop/share/ament_index/resource_index
+[7.846s] creating /home/loipt/Projects/University/AGV/workspace/turtlebot3/install/turtlebot3_teleop/share/ament_index/resource_index/packages
+[7.847s] copying resource/turtlebot3_teleop -> /home/loipt/Projects/University/AGV/workspace/turtlebot3/install/turtlebot3_teleop/share/ament_index/resource_index/packages
+[7.848s] copying package.xml -> /home/loipt/Projects/University/AGV/workspace/turtlebot3/install/turtlebot3_teleop/share/turtlebot3_teleop
+[7.849s] running install_egg_info
+[7.914s] Copying ../../build/turtlebot3_teleop/turtlebot3_teleop.egg-info to /home/loipt/Projects/University/AGV/workspace/turtlebot3/install/turtlebot3_teleop/lib/python3.12/site-packages/turtlebot3_teleop-2.3.6-py3.12.egg-info
+[7.915s] running install_scripts
+[8.103s] Installing teleop_keyboard script to /home/loipt/Projects/University/AGV/workspace/turtlebot3/install/turtlebot3_teleop/lib/turtlebot3_teleop
+[8.103s] writing list of installed files to '/home/loipt/Projects/University/AGV/workspace/turtlebot3/build/turtlebot3_teleop/install.log'
+[8.164s] Invoked command in '/home/loipt/Projects/University/AGV/workspace/turtlebot3/turtlebot3/turtlebot3_teleop' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/loipt/Projects/University/AGV/workspace/turtlebot3/build/turtlebot3_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/loipt/Projects/University/AGV/workspace/turtlebot3/install/turtlebot3_teleop/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/turtlebot3_teleop build --build-base /home/loipt/Projects/University/AGV/workspace/turtlebot3/build/turtlebot3_teleop/build install --record /home/loipt/Projects/University/AGV/workspace/turtlebot3/build/turtlebot3_teleop/install.log --single-version-externally-managed install_data

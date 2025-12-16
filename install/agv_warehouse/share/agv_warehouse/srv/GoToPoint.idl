@@ -1,0 +1,23 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from agv_warehouse/srv/GoToPoint.srv
+// generated code does not contain a copyright notice
+
+
+module agv_warehouse {
+  module srv {
+    struct GoToPoint_Request {
+      double x;
+
+      double y;
+
+      @verbatim (language="comment", text=
+        "radians, can be 0.0 if you don’t care")
+      double yaw;
+    };
+    struct GoToPoint_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};
