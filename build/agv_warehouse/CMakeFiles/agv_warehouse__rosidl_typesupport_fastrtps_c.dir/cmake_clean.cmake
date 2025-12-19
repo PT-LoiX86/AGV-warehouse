@@ -1,10 +1,18 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/agv_warehouse__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/agv_warehouse/srv/detail/export_map__type_support_c.cpp.o"
+  "CMakeFiles/agv_warehouse__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/agv_warehouse/srv/detail/export_map__type_support_c.cpp.o.d"
   "CMakeFiles/agv_warehouse__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/agv_warehouse/srv/detail/go_to_point__type_support_c.cpp.o"
   "CMakeFiles/agv_warehouse__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/agv_warehouse/srv/detail/go_to_point__type_support_c.cpp.o.d"
+  "CMakeFiles/agv_warehouse__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/agv_warehouse/srv/detail/start_exploration__type_support_c.cpp.o"
+  "CMakeFiles/agv_warehouse__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/agv_warehouse/srv/detail/start_exploration__type_support_c.cpp.o.d"
   "libagv_warehouse__rosidl_typesupport_fastrtps_c.pdb"
   "libagv_warehouse__rosidl_typesupport_fastrtps_c.so"
+  "rosidl_typesupport_fastrtps_c/agv_warehouse/srv/detail/export_map__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/agv_warehouse/srv/detail/export_map__type_support_c.cpp"
   "rosidl_typesupport_fastrtps_c/agv_warehouse/srv/detail/go_to_point__rosidl_typesupport_fastrtps_c.h"
   "rosidl_typesupport_fastrtps_c/agv_warehouse/srv/detail/go_to_point__type_support_c.cpp"
+  "rosidl_typesupport_fastrtps_c/agv_warehouse/srv/detail/start_exploration__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/agv_warehouse/srv/detail/start_exploration__type_support_c.cpp"
 )
 
 # Per-language clean rules from dependency scanning.

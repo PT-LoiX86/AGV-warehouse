@@ -59,6 +59,14 @@ def generate_launch_description():
         output="screen",
         parameters=[{"port": 9090}]
     )
+    
+    frontier_explorer = Node(
+        package='agv_warehouse',
+        executable='frontier_explorer_node',
+        name='frontier_explorer_node',
+        output='screen',
+        parameters=[{'use_sim_time': True}]
+    )
 
     return LaunchDescription([
         tb3_gazebo,
@@ -67,5 +75,6 @@ def generate_launch_description():
         rosbridge,
         go_to_point,
         robot_pose_pub,
-        map_exporter
+        map_exporter,
+        frontier_explorer
     ])

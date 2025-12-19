@@ -1,0 +1,10 @@
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:[m[K In lambda function:
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:186:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing std::__shared_ptr_access<rclcpp::Node, __gnu_cxx::_S_atomic, false, false>::element_type = class rclcpp::Node[m[K’ {aka ‘[01m[Kclass rclcpp::Node[m[K’} has no member named ‘[01m[Kgoal_active_[m[K’
+  186 |         if (self->[01;31m[Kgoal_active_[m[K) {
+      |                   [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:189:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing std::__shared_ptr_access<rclcpp::Node, __gnu_cxx::_S_atomic, false, false>::element_type = class rclcpp::Node[m[K’ {aka ‘[01m[Kclass rclcpp::Node[m[K’} has no member named ‘[01m[Kgoal_active_[m[K’
+  189 |           self->[01;31m[Kgoal_active_[m[K = false;
+      |                 [01;31m[K^~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/frontier_explorer_node.dir/build.make:76: CMakeFiles/frontier_explorer_node.dir/src/agv_backend/exploration/frontier_explorer_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:631: CMakeFiles/frontier_explorer_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

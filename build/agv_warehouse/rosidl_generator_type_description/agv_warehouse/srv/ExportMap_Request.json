@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "agv_warehouse/srv/ExportMap_Request",
+      "fields": [
+        {
+          "name": "project_path",
+          "type": {
+            "type_id": 17,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "agv_warehouse/srv/ExportMap_Request",
+      "hash_string": "RIHS01_6d83a14e4289a3fd74ba415c030308567b9721ffdafae74e90e70b13987a38e7"
+    }
+  ]
+}

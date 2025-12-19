@@ -5,4 +5,6 @@ agv_warehouse.egg-info/SOURCES.txt
 agv_warehouse.egg-info/dependency_links.txt
 agv_warehouse.egg-info/top_level.txt
 agv_warehouse/srv/__init__.py
+agv_warehouse/srv/_export_map.py
 agv_warehouse/srv/_go_to_point.py
+agv_warehouse/srv/_start_exploration.py

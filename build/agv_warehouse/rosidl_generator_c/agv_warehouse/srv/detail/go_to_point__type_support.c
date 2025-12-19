@@ -4,10 +4,10 @@
 
 #include <string.h>
 
-#include "agv_warehouse/srv/detail/go_to_point__struct.h"
-#include "agv_warehouse/srv/detail/go_to_point__type_support.h"
-#include "agv_warehouse/srv/detail/go_to_point__functions.h"
 #include "rosidl_typesupport_interface/macros.h"
+#include "agv_warehouse/srv/detail/go_to_point__struct.h"
+#include "agv_warehouse/srv/detail/go_to_point__functions.h"
+#include "agv_warehouse/srv/detail/go_to_point__type_support.h"
 
 #ifdef __cplusplus
 extern "C"

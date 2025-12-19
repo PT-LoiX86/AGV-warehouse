@@ -1,9 +1,15 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/agv_warehouse__rosidl_typesupport_c.dir/rosidl_typesupport_c/agv_warehouse/srv/export_map__type_support.cpp.o"
+  "CMakeFiles/agv_warehouse__rosidl_typesupport_c.dir/rosidl_typesupport_c/agv_warehouse/srv/export_map__type_support.cpp.o.d"
   "CMakeFiles/agv_warehouse__rosidl_typesupport_c.dir/rosidl_typesupport_c/agv_warehouse/srv/go_to_point__type_support.cpp.o"
   "CMakeFiles/agv_warehouse__rosidl_typesupport_c.dir/rosidl_typesupport_c/agv_warehouse/srv/go_to_point__type_support.cpp.o.d"
+  "CMakeFiles/agv_warehouse__rosidl_typesupport_c.dir/rosidl_typesupport_c/agv_warehouse/srv/start_exploration__type_support.cpp.o"
+  "CMakeFiles/agv_warehouse__rosidl_typesupport_c.dir/rosidl_typesupport_c/agv_warehouse/srv/start_exploration__type_support.cpp.o.d"
   "libagv_warehouse__rosidl_typesupport_c.pdb"
   "libagv_warehouse__rosidl_typesupport_c.so"
+  "rosidl_typesupport_c/agv_warehouse/srv/export_map__type_support.cpp"
   "rosidl_typesupport_c/agv_warehouse/srv/go_to_point__type_support.cpp"
+  "rosidl_typesupport_c/agv_warehouse/srv/start_exploration__type_support.cpp"
 )
 
 # Per-language clean rules from dependency scanning.

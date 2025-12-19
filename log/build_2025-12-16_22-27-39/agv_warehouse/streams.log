@@ -1,0 +1,316 @@
+[0.020s] Invoking command in '/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_teleop:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse -- -j8 -l8
+[0.071s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.255s] -- Found rclcpp: 28.1.13 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.309s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.322s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.339s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.359s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.445s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.447s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.553s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.643s] -- Found nav_msgs: 5.3.6 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[0.726s] -- Found tf2: 0.36.16 (/opt/ros/jazzy/share/tf2/cmake)
+[0.732s] -- Found tf2_ros: 0.36.14 (/opt/ros/jazzy/share/tf2_ros/cmake)
+[0.887s] -- Found tf2_geometry_msgs: 0.36.16 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)
+[0.892s] -- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[0.895s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[0.897s] -- Found slam_toolbox: 2.8.3 (/opt/ros/jazzy/share/slam_toolbox/cmake)
+[1.186s] -- Setting OGRE_DIR to: '/opt/ros/jazzy/share/rviz_ogre_vendor/cmake/../../../opt/rviz_ogre_vendor/lib/OGRE/cmake'
+[1.188s] -- Found OGRE
+[1.188s] --   static     : OFF
+[1.188s] --   components : MeshLodGenerator;Overlay;Paging;Property;RTShaderSystem;Terrain;Volume
+[1.189s] --   plugins    : Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+[1.189s] --   media      : /opt/ros/jazzy/opt/rviz_ogre_vendor/share/OGRE/Media
+[1.189s] -- OGRE_LIBRARIES: OgreMeshLodGenerator;OgreOverlay;OgrePaging;OgreProperty;OgreRTShaderSystem;OgreTerrain;OgreVolume;OgreMain
+[1.189s] -- OGRE_LIBRARY_DIRS: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib
+[1.190s] -- OGRE_PLUGINS: Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+[1.190s] -- OGRE_PLUGIN_DIR: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/OGRE
+[1.190s] -- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_RELEASE: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+[1.190s] -- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_DEBUG: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+[1.191s] -- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_RELEASE: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/libOgreMain.so
+[1.191s] -- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_DEBUG: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/libOgreMain.so
+[1.402s] -- Setting yaml-cpp_DIR to: '/opt/ros/jazzy/share/yaml_cpp_vendor/cmake/../../../opt/yaml_cpp_vendor/share/cmake/yaml-cpp'
+[1.543s] -- Found nav2_msgs: 1.3.10 (/opt/ros/jazzy/share/nav2_msgs/cmake)
+[1.667s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[1.680s] -- Found rosidl_adapter: 4.6.6 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[2.150s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[2.462s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.581s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.583s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[3.069s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[3.146s] -- Configuring done (3.1s)
+[3.251s] -- Generating done (0.1s)
+[3.282s] -- Build files have been written to: /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse
+[3.370s] [  1%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[3.384s] [  4%] Built target map_exporter_node
+[3.388s] [  6%] Built target ament_cmake_python_copy_agv_warehouse
+[3.388s] [  6%] [32mBuilding CXX object CMakeFiles/frontier_explorer_node.dir/src/agv_backend/exploration/frontier_explorer_node.cpp.o[0m
+[3.389s] [  9%] Built target robot_pose_publisher
+[3.731s] running egg_info
+[3.763s] writing agv_warehouse.egg-info/PKG-INFO
+[3.763s] writing dependency_links to agv_warehouse.egg-info/dependency_links.txt
+[3.763s] writing top-level names to agv_warehouse.egg-info/top_level.txt
+[3.865s] reading manifest file 'agv_warehouse.egg-info/SOURCES.txt'
+[3.866s] writing manifest file 'agv_warehouse.egg-info/SOURCES.txt'
+[3.920s] [  9%] Built target agv_warehouse__rosidl_generator_type_description
+[3.933s] [  9%] Built target ament_cmake_python_build_agv_warehouse_egg
+[3.939s] [ 11%] [34m[1mGenerating C code for ROS interfaces[0m
+[3.958s] [ 12%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[5.328s] [ 16%] [32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/go_to_point__functions.c.o[0m
+[5.336s] [ 16%] [32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/export_map__description.c.o[0m
+[5.350s] [ 17%] [32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/export_map__type_support.c.o[0m
+[5.380s] [ 19%] [32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/go_to_point__type_support.c.o[0m
+[5.384s] [ 20%] [32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/export_map__functions.c.o[0m
+[5.425s] [ 22%] [32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/go_to_point__description.c.o[0m
+[6.069s] [ 24%] [32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/start_exploration__description.c.o[0m
+[6.240s] [ 25%] [32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/start_exploration__functions.c.o[0m
+[6.439s] [ 27%] [32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/start_exploration__type_support.c.o[0m
+[7.205s] [ 27%] Built target agv_warehouse__cpp
+[7.566s] [ 29%] [32m[1mLinking C shared library libagv_warehouse__rosidl_generator_c.so[0m
+[8.132s] [ 29%] Built target agv_warehouse__rosidl_generator_c
+[8.294s] [ 30%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[8.311s] [ 32%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[8.321s] [ 33%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[8.322s] [ 35%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[8.328s] [ 37%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[8.390s] [ 38%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[12.943s] [ 40%] [32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/agv_warehouse/srv/go_to_point__type_support.cpp.o[0m
+[12.946s] [ 41%] [32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/agv_warehouse/srv/export_map__type_support.cpp.o[0m
+[12.982s] [ 43%] [32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_c.dir/rosidl_typesupport_c/agv_warehouse/srv/go_to_point__type_support.cpp.o[0m
+[13.177s] [ 45%] [32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_c.dir/rosidl_typesupport_c/agv_warehouse/srv/export_map__type_support.cpp.o[0m
+[13.260s] [ 46%] [32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/go_to_point__type_support.cpp.o[0m
+[13.308s] [ 48%] [32mBuilding C object CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/agv_warehouse/srv/detail/go_to_point__type_support.c.o[0m
+[13.341s] [ 50%] [32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_c.dir/rosidl_typesupport_c/agv_warehouse/srv/start_exploration__type_support.cpp.o[0m
+[13.466s] [ 51%] [32m[1mLinking CXX shared library libagv_warehouse__rosidl_typesupport_c.so[0m
+[13.469s] [ 53%] [32mBuilding C object CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/agv_warehouse/srv/detail/export_map__type_support.c.o[0m
+[13.603s] [ 54%] [32mBuilding C object CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/agv_warehouse/srv/detail/start_exploration__type_support.c.o[0m
+[13.606s] [ 56%] [32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/agv_warehouse/srv/detail/dds_fastrtps/go_to_point__type_support.cpp.o[0m
+[13.615s] [ 58%] [32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/agv_warehouse/srv/detail/go_to_point__type_support_c.cpp.o[0m
+[13.656s] [ 58%] Built target agv_warehouse__rosidl_typesupport_c
+[13.693s] [ 59%] [32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/agv_warehouse/srv/start_exploration__type_support.cpp.o[0m
+[13.741s] [ 61%] [32m[1mLinking C shared library libagv_warehouse__rosidl_typesupport_introspection_c.so[0m
+[13.837s] [ 61%] Built target agv_warehouse__rosidl_typesupport_introspection_c
+[13.865s] [ 62%] [32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/agv_warehouse/srv/detail/dds_fastrtps/export_map__type_support.cpp.o[0m
+[13.920s] [ 64%] [32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/export_map__type_support.cpp.o[0m
+[13.960s] [ 66%] [32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/agv_warehouse/srv/detail/export_map__type_support_c.cpp.o[0m
+[14.450s] [ 67%] [32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/start_exploration__type_support.cpp.o[0m
+[14.745s] [ 69%] [32m[1mLinking CXX shared library libagv_warehouse__rosidl_typesupport_cpp.so[0m
+[15.073s] [ 69%] Built target agv_warehouse__rosidl_typesupport_cpp
+[15.099s] [ 70%] [32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/agv_warehouse/srv/detail/start_exploration__type_support_c.cpp.o[0m
+[15.130s] [ 72%] [32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/agv_warehouse/srv/detail/dds_fastrtps/start_exploration__type_support.cpp.o[0m
+[15.194s] [ 74%] [32mBuilding CXX object CMakeFiles/go_to_point_node.dir/src/agv_backend/controlling/go_to_point_node.cpp.o[0m
+[15.570s] [ 75%] [32m[1mLinking CXX shared library libagv_warehouse__rosidl_typesupport_introspection_cpp.so[0m
+[15.765s] [ 75%] Built target agv_warehouse__rosidl_typesupport_introspection_cpp
+[16.098s] [ 77%] [32m[1mLinking CXX shared library libagv_warehouse__rosidl_typesupport_fastrtps_c.so[0m
+[16.214s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:56:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kagv_warehouse[m[K’ was not declared in this scope
+[16.214s]    56 |   rclcpp::Service<[01;31m[Kagv_warehouse[m[K::srv::StartExploration>::SharedPtr start_srv_;
+[16.214s]       |                   [01;31m[K^~~~~~~~~~~~~[m[K
+[16.214s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:56:55:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[16.214s]    56 |   rclcpp::Service<agv_warehouse::srv::StartExploration[01;31m[K>[m[K::SharedPtr start_srv_;
+[16.215s]       |                                                       [01;31m[K^[m[K
+[16.215s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:56:58:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+[16.215s]    56 |   rclcpp::Service<agv_warehouse::srv::StartExploration>::[01;31m[KSharedPtr[m[K start_srv_;
+[16.215s]       |                                                          [01;31m[K^~~~~~~~~[m[K
+[16.215s]       |                                                                   [32m[K;[m[K
+[16.220s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:56:68:[m[K [01;31m[Kerror: [m[K‘[01m[Kstart_srv_[m[K’ does not name a type
+[16.221s]    56 |   rclcpp::Service<agv_warehouse::srv::StartExploration>::SharedPtr [01;31m[Kstart_srv_[m[K;
+[16.221s]       |                                                                    [01;31m[K^~~~~~~~~~[m[K
+[16.221s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:57:36:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat32[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+[16.222s]    57 |   rclcpp::Publisher<std_msgs::msg::[01;31m[KFloat32[m[K>::SharedPtr progress_pub_;
+[16.222s]       |                                    [01;31m[K^~~~~~~[m[K
+[16.222s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:57:43:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[16.222s]    57 |   rclcpp::Publisher<std_msgs::msg::Float32[01;31m[K>[m[K::SharedPtr progress_pub_;
+[16.222s]       |                                           [01;31m[K^[m[K
+[16.222s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:57:46:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+[16.222s]    57 |   rclcpp::Publisher<std_msgs::msg::Float32>::[01;31m[KSharedPtr[m[K progress_pub_;
+[16.222s]       |                                              [01;31m[K^~~~~~~~~[m[K
+[16.223s]       |                                                       [32m[K;[m[K
+[16.223s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:57:46:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kint FrontierExplorerNode::SharedPtr[m[K’
+[16.223s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:56:58:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kint FrontierExplorerNode::SharedPtr[m[K’
+[16.223s]    56 |   rclcpp::Service<agv_warehouse::srv::StartExploration>::[01;36m[KSharedPtr[m[K start_srv_;
+[16.223s]       |                                                          [01;36m[K^~~~~~~~~[m[K
+[16.227s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:57:56:[m[K [01;31m[Kerror: [m[K‘[01m[Kprogress_pub_[m[K’ does not name a type
+[16.227s]    57 |   rclcpp::Publisher<std_msgs::msg::Float32>::SharedPtr [01;31m[Kprogress_pub_[m[K;
+[16.227s]       |                                                        [01;31m[K^~~~~~~~~~~~~[m[K
+[16.301s] [ 77%] Built target agv_warehouse__rosidl_typesupport_fastrtps_c
+[16.349s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:363:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kagv_warehouse[m[K’ was not declared in this scope
+[16.350s]   363 |   const std::shared_ptr<[01;31m[Kagv_warehouse[m[K::srv::StartExploration::Request> /*req*/,
+[16.350s]       |                         [01;31m[K^~~~~~~~~~~~~[m[K
+[16.350s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:363:70:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[16.351s]   363 |   const std::shared_ptr<agv_warehouse::srv::StartExploration::Request[01;31m[K>[m[K /*req*/,
+[16.351s]       |                                                                      [01;31m[K^[m[K
+[16.365s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:363:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kagv_warehouse[m[K’ was not declared in this scope
+[16.365s]   363 |   const std::shared_ptr<[01;31m[Kagv_warehouse[m[K::srv::StartExploration::Request> /*req*/,
+[16.366s]       |                         [01;31m[K^~~~~~~~~~~~~[m[K
+[16.366s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:363:70:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[16.366s]   363 |   const std::shared_ptr<agv_warehouse::srv::StartExploration::Request[01;31m[K>[m[K /*req*/,
+[16.367s]       |                                                                      [01;31m[K^[m[K
+[16.380s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:363:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kagv_warehouse[m[K’ was not declared in this scope
+[16.381s]   363 |   const std::shared_ptr<[01;31m[Kagv_warehouse[m[K::srv::StartExploration::Request> /*req*/,
+[16.381s]       |                         [01;31m[K^~~~~~~~~~~~~[m[K
+[16.381s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:363:70:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[16.381s]   363 |   const std::shared_ptr<agv_warehouse::srv::StartExploration::Request[01;31m[K>[m[K /*req*/,
+[16.382s]       |                                                                      [01;31m[K^[m[K
+[16.382s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:363:9:[m[K [01;31m[Kerror: [m[Kinvalid template-id
+[16.382s]   363 |   const [01;31m[Kstd[m[K::shared_ptr<agv_warehouse::srv::StartExploration::Request> /*req*/,
+[16.382s]       |         [01;31m[K^~~[m[K
+[16.383s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:363:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kagv_warehouse[m[K’ has not been declared
+[16.383s]   363 |   const std::shared_ptr<[01;31m[Kagv_warehouse[m[K::srv::StartExploration::Request> /*req*/,
+[16.383s]       |                         [01;31m[K^~~~~~~~~~~~~[m[K
+[16.383s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:363:3:[m[K [01;31m[Kerror: [m[Kmissing template argument list after ‘[01m[Kstd::shared_ptr[m[K’; template placeholder not permitted in parameter
+[16.384s]   363 |   [01;31m[Kconst[m[K std::shared_ptr<agv_warehouse::srv::StartExploration::Request> /*req*/,
+[16.384s]       |   [01;31m[K^~~~~[m[K
+[16.384s]       |        [32m[K<>[m[K
+[16.384s] In file included from [01m[K/usr/include/c++/13/bits/shared_ptr.h:53[m[K,
+[16.385s]                  from [01m[K/usr/include/c++/13/memory:80[m[K,
+[16.385s]                  from [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:1[m[K:
+[16.385s] [01m[K/usr/include/c++/13/bits/shared_ptr_base.h:395:11:[m[K [01;36m[Knote: [m[K‘[01m[Ktemplate<class _Tp> class std::shared_ptr[m[K’ declared here
+[16.385s]   395 |     class [01;36m[Kshared_ptr[m[K;
+[16.386s]       |           [01;36m[K^~~~~~~~~~[m[K
+[16.395s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:364:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kagv_warehouse[m[K’ was not declared in this scope
+[16.395s]   364 |   std::shared_ptr<[01;31m[Kagv_warehouse[m[K::srv::StartExploration::Response> res)
+[16.396s]       |                   [01;31m[K^~~~~~~~~~~~~[m[K
+[16.396s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:364:65:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[16.396s]   364 |   std::shared_ptr<agv_warehouse::srv::StartExploration::Response[01;31m[K>[m[K res)
+[16.396s]       |                                                                 [01;31m[K^[m[K
+[16.399s] [ 79%] [32m[1mLinking CXX shared library libagv_warehouse__rosidl_typesupport_fastrtps_cpp.so[0m
+[16.410s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:364:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kagv_warehouse[m[K’ was not declared in this scope
+[16.410s]   364 |   std::shared_ptr<[01;31m[Kagv_warehouse[m[K::srv::StartExploration::Response> res)
+[16.410s]       |                   [01;31m[K^~~~~~~~~~~~~[m[K
+[16.410s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:364:65:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[16.410s]   364 |   std::shared_ptr<agv_warehouse::srv::StartExploration::Response[01;31m[K>[m[K res)
+[16.410s]       |                                                                 [01;31m[K^[m[K
+[16.426s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:364:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kagv_warehouse[m[K’ was not declared in this scope
+[16.427s]   364 |   std::shared_ptr<[01;31m[Kagv_warehouse[m[K::srv::StartExploration::Response> res)
+[16.427s]       |                   [01;31m[K^~~~~~~~~~~~~[m[K
+[16.427s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:364:65:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[16.427s]   364 |   std::shared_ptr<agv_warehouse::srv::StartExploration::Response[01;31m[K>[m[K res)
+[16.427s]       |                                                                 [01;31m[K^[m[K
+[16.427s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:364:3:[m[K [01;31m[Kerror: [m[Kinvalid template-id
+[16.427s]   364 |   [01;31m[Kstd[m[K::shared_ptr<agv_warehouse::srv::StartExploration::Response> res)
+[16.428s]       |   [01;31m[K^~~[m[K
+[16.428s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:364:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kagv_warehouse[m[K’ has not been declared
+[16.428s]   364 |   std::shared_ptr<[01;31m[Kagv_warehouse[m[K::srv::StartExploration::Response> res)
+[16.428s]       |                   [01;31m[K^~~~~~~~~~~~~[m[K
+[16.428s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:364:3:[m[K [01;31m[Kerror: [m[Kmissing template argument list after ‘[01m[Kstd::shared_ptr[m[K’; template placeholder not permitted in parameter
+[16.428s]   364 |   [01;31m[Kstd[m[K::shared_ptr<agv_warehouse::srv::StartExploration::Response> res)
+[16.429s]       |   [01;31m[K^~~[m[K
+[16.429s]       |      [32m[K<>[m[K
+[16.429s] [01m[K/usr/include/c++/13/bits/shared_ptr_base.h:395:11:[m[K [01;36m[Knote: [m[K‘[01m[Ktemplate<class _Tp> class std::shared_ptr[m[K’ declared here
+[16.429s]   395 |     class [01;36m[Kshared_ptr[m[K;
+[16.429s]       |           [01;36m[K^~~~~~~~~~[m[K
+[16.453s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:[m[K In constructor ‘[01m[KFrontierExplorerNode::[01;32m[KFrontierExplorerNode[m[K()[m[K’:
+[16.453s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:41:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kstart_srv_[m[K’ was not declared in this scope
+[16.453s]    41 |     [01;31m[Kstart_srv_[m[K = this->create_service<agv_warehouse::srv::StartExploration>(
+[16.453s]       |     [01;31m[K^~~~~~~~~~[m[K
+[16.468s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:41:39:[m[K [01;31m[Kerror: [m[K‘[01m[Kagv_warehouse[m[K’ was not declared in this scope
+[16.468s]    41 |     start_srv_ = this->create_service<[01;31m[Kagv_warehouse[m[K::srv::StartExploration>(
+[16.468s]       |                                       [01;31m[K^~~~~~~~~~~~~[m[K
+[16.468s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:41:24:[m[K [01;31m[Kerror: [m[Kparse error in template argument list
+[16.469s]    41 |     start_srv_ = this->[01;31m[Kcreate_service<agv_warehouse::srv::StartExploration>[m[K(
+[16.469s]       |                        [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[16.476s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:41:76:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KFrontierExplorerNode::create_service<<expression error> >(const char [18], std::_Bind_helper<false, void (FrontierExplorerNode::*)(...), FrontierExplorerNode*, const std::_Placeholder<1>&, const std::_Placeholder<2>&>::type)[m[K’
+[16.476s]    41 |     start_srv_ = [01;31m[Kthis->create_service<agv_warehouse::srv::StartExploration>([m[K
+[16.476s]       |                  [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+[16.476s]    42 | [01;31m[K      "start_exploration",[m[K
+[16.477s]       |       [01;31m[K~~~~~~~~~~~~~~~~~~~~[m[K                                                  
+[16.477s]    43 | [01;31m[K      std::bind(&FrontierExplorerNode::handleStartExploration, this,[m[K
+[16.477s]       |       [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K        
+[16.477s]    44 | [01;31m[K                std::placeholders::_1, std::placeholders::_2))[m[K;
+[16.477s]       |                 [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K              
+[16.477s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[16.477s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+[16.478s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:172[m[K,
+[16.478s]                  from [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:9[m[K:
+[16.478s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:302:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class ServiceT, class CallbackT> typename rclcpp::Service<ServiceT>::SharedPtr rclcpp::Node::[01;32m[Kcreate_service[m[K(const std::string&, CallbackT&&, const rmw_qos_profile_t&, rclcpp::CallbackGroup::SharedPtr)[m[K’
+[16.478s]   302 |   [01;36m[Kcreate_service[m[K(
+[16.478s]       |   [01;36m[K^~~~~~~~~~~~~~[m[K
+[16.478s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:302:3:[m[K [01;36m[Knote: [m[K  candidate expects 3 arguments, 2 provided
+[16.479s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:318:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class ServiceT, class CallbackT> typename rclcpp::Service<ServiceT>::SharedPtr rclcpp::Node::[01;32m[Kcreate_service[m[K(const std::string&, CallbackT&&, const rclcpp::QoS&, rclcpp::CallbackGroup::SharedPtr)[m[K’
+[16.479s]   318 |   [01;36m[Kcreate_service[m[K(
+[16.479s]       |   [01;36m[K^~~~~~~~~~~~~~[m[K
+[16.479s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:318:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[16.479s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:41:76:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[16.479s]    41 |     start_srv_ = [01;31m[Kthis->create_service<agv_warehouse::srv::StartExploration>([m[K
+[16.479s]       |                  [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+[16.480s]    42 | [01;31m[K      "start_exploration",[m[K
+[16.480s]       |       [01;31m[K~~~~~~~~~~~~~~~~~~~~[m[K                                                  
+[16.480s]    43 | [01;31m[K      std::bind(&FrontierExplorerNode::handleStartExploration, this,[m[K
+[16.480s]       |       [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K        
+[16.480s]    44 | [01;31m[K                std::placeholders::_1, std::placeholders::_2))[m[K;
+[16.480s]       |                 [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K              
+[16.491s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:46:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kprogress_pub_[m[K’ was not declared in this scope
+[16.492s]    46 |     [01;31m[Kprogress_pub_[m[K = this->create_publisher<std_msgs::msg::Float32>(
+[16.492s]       |     [01;31m[K^~~~~~~~~~~~~[m[K
+[16.493s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:46:59:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat32[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+[16.493s]    46 |     progress_pub_ = this->create_publisher<std_msgs::msg::[01;31m[KFloat32[m[K>(
+[16.494s]       |                                                           [01;31m[K^~~~~~~[m[K
+[16.494s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:46:67:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KFrontierExplorerNode::create_publisher<<expression error> >(const char [28], int)[m[K’
+[16.494s]    46 |     progress_pub_ = [01;31m[Kthis->create_publisher<std_msgs::msg::Float32>([m[K
+[16.494s]       |                     [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+[16.495s]    47 | [01;31m[K      "/frontier_explorer/progress", 10)[m[K;
+[16.495s]       |       [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K                           
+[16.495s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:197:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class AllocatorT, class PublisherT> std::shared_ptr<PublisherT> rclcpp::Node::[01;32m[Kcreate_publisher[m[K(const std::string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)[m[K’
+[16.495s]   197 |   [01;36m[Kcreate_publisher[m[K(
+[16.495s]       |   [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[16.496s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:197:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[16.496s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:46:67:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[16.496s]    46 |     progress_pub_ = [01;31m[Kthis->create_publisher<std_msgs::msg::Float32>([m[K
+[16.496s]       |                     [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+[16.497s]    47 | [01;31m[K      "/frontier_explorer/progress", 10)[m[K;
+[16.497s]       |       [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K                           
+[16.509s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:[m[K In member function ‘[01m[Kvoid FrontierExplorerNode::[01;32m[KmapCallback[m[K(nav_msgs::msg::OccupancyGrid_<std::allocator<void> >::SharedPtr)[m[K’:
+[16.509s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:153:20:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat32[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+[16.509s]   153 |     std_msgs::msg::[01;31m[KFloat32[m[K prog_msg;
+[16.510s]       |                    [01;31m[K^~~~~~~[m[K
+[16.521s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:154:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kprog_msg[m[K’ was not declared in this scope
+[16.522s]   154 |     [01;31m[Kprog_msg[m[K.data = progress;
+[16.522s]       |     [01;31m[K^~~~~~~~[m[K
+[16.535s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:155:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kprogress_pub_[m[K’ was not declared in this scope; did you mean ‘[01m[Kprogress[m[K’?
+[16.536s]   155 |     [01;31m[Kprogress_pub_[m[K->publish(prog_msg);
+[16.536s]       |     [01;31m[K^~~~~~~~~~~~~[m[K
+[16.536s]       |     [32m[Kprogress[m[K
+[16.565s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[16.565s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+[16.565s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K:
+[16.565s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:[m[K In member function ‘[01m[Kvoid FrontierExplorerNode::[01;32m[KdetectFrontiers[m[K(const nav_msgs::msg::OccupancyGrid&)[m[K’:
+[16.565s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:314:19:[m[K [01;35m[Kwarning: [m[Ktoo many arguments for format [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat-extra-args-Wformat-extra-args]8;;[m[K]
+[16.566s]   314 |                   [01;35m[K"Closest frontier (%.2f, %.2f) is too close (%.2f m). "[m[K
+[16.566s]       |                   [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[16.566s]   315 | [01;35m[K                  "Not sending new goal."[m[K,
+[16.566s]       |                   [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[16.579s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:[m[K In member function ‘[01m[Kvoid FrontierExplorerNode::[01;32m[KhandleStartExploration[m[K(...)[m[K’:
+[16.579s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:367:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kres[m[K’ was not declared in this scope
+[16.579s]   367 |       [01;31m[Kres[m[K->started = false;
+[16.580s]       |       [01;31m[K^~~[m[K
+[16.589s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:393:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kres[m[K’ was not declared in this scope
+[16.589s]   393 |       [01;31m[Kres[m[K->started = false;
+[16.589s]       |       [01;31m[K^~~[m[K
+[16.598s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:410:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kres[m[K’ was not declared in this scope
+[16.599s]   410 |     [01;31m[Kres[m[K->started = true;
+[16.599s]       |     [01;31m[K^~~[m[K
+[16.612s] [ 79%] Built target agv_warehouse__rosidl_typesupport_fastrtps_cpp
+[16.660s] [ 79%] Built target agv_warehouse
+[16.718s] [ 80%] [34m[1mGenerating Python code for ROS interfaces[0m
+[18.113s] [ 80%] Built target agv_warehouse__py
+[18.166s] [ 82%] [32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_py.dir/rosidl_generator_py/agv_warehouse/srv/_start_exploration_s.c.o[0m
+[18.169s] [ 83%] [32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_py.dir/rosidl_generator_py/agv_warehouse/srv/_go_to_point_s.c.o[0m
+[18.171s] [ 85%] [32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_py.dir/rosidl_generator_py/agv_warehouse/srv/_export_map_s.c.o[0m
+[18.617s] [ 87%] [32m[1mLinking C shared library libagv_warehouse__rosidl_generator_py.so[0m
+[18.719s] [ 87%] Built target agv_warehouse__rosidl_generator_py
+[18.775s] [ 90%] [32mBuilding C object CMakeFiles/agv_warehouse_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[18.776s] [ 90%] [32mBuilding C object CMakeFiles/agv_warehouse_s__rosidl_typesupport_c.dir/rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_c.c.o[0m
+[18.778s] [ 91%] [32mBuilding C object CMakeFiles/agv_warehouse_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[19.069s] [ 93%] [32m[1mLinking C shared module rosidl_generator_py/agv_warehouse/agv_warehouse_s__rosidl_typesupport_fastrtps_c.so[0m
+[19.096s] [ 95%] [32m[1mLinking C shared module rosidl_generator_py/agv_warehouse/agv_warehouse_s__rosidl_typesupport_introspection_c.so[0m
+[19.098s] [ 96%] [32m[1mLinking C shared module rosidl_generator_py/agv_warehouse/agv_warehouse_s__rosidl_typesupport_c.so[0m
+[19.150s] [ 96%] Built target agv_warehouse_s__rosidl_typesupport_fastrtps_c
+[19.174s] [ 96%] Built target agv_warehouse_s__rosidl_typesupport_c
+[19.177s] [ 96%] Built target agv_warehouse_s__rosidl_typesupport_introspection_c
+[20.712s] gmake[2]: *** [CMakeFiles/frontier_explorer_node.dir/build.make:76: CMakeFiles/frontier_explorer_node.dir/src/agv_backend/exploration/frontier_explorer_node.cpp.o] Error 1
+[20.712s] gmake[1]: *** [CMakeFiles/Makefile2:629: CMakeFiles/frontier_explorer_node.dir/all] Error 2
+[20.712s] gmake[1]: *** Waiting for unfinished jobs....
+[25.063s] [ 98%] [32m[1mLinking CXX executable go_to_point_node[0m
+[25.730s] [ 98%] Built target go_to_point_node
+[25.733s] gmake: *** [Makefile:146: all] Error 2
+[25.739s] Invoked command in '/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_teleop:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse -- -j8 -l8

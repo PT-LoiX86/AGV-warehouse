@@ -51,6 +51,14 @@ if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/agv_warehouse/srv" TYPE FILE FILES "/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_generator_type_description/agv_warehouse/srv/ExportMap.json")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/agv_warehouse/srv" TYPE FILE FILES "/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_generator_type_description/agv_warehouse/srv/StartExploration.json")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/include/agv_warehouse/agv_warehouse" TYPE DIRECTORY FILES "/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_generator_c/agv_warehouse/" REGEX "/[^/]*\\.h$")
 endif()
 
@@ -367,7 +375,23 @@ if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/agv_warehouse/srv" TYPE FILE FILES "/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_adapter/agv_warehouse/srv/ExportMap.idl")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/agv_warehouse/srv" TYPE FILE FILES "/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_adapter/agv_warehouse/srv/StartExploration.idl")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/agv_warehouse/srv" TYPE FILE FILES "/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/srv/GoToPoint.srv")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/agv_warehouse/srv" TYPE FILE FILES "/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/srv/ExportMap.srv")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/agv_warehouse/srv" TYPE FILE FILES "/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/srv/StartExploration.srv")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
@@ -390,7 +414,7 @@ if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT
      NOT IS_SYMLINK "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/agv_warehouse/frontier_explorer_node")
     file(RPATH_CHANGE
          FILE "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/agv_warehouse/frontier_explorer_node"
-         OLD_RPATH "/opt/ros/jazzy/lib:"
+         OLD_RPATH "/opt/ros/jazzy/lib:/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse:"
          NEW_RPATH "")
     if(CMAKE_INSTALL_DO_STRIP)
       execute_process(COMMAND "/usr/bin/strip" "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/agv_warehouse/frontier_explorer_node")

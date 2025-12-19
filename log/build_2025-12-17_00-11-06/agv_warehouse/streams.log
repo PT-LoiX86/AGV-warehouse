@@ -1,0 +1,38 @@
+[0.024s] Invoking command in '/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_teleop:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse -- -j8 -l8
+[0.167s] [  1%] Built target agv_warehouse__rosidl_generator_type_description
+[0.185s] [  4%] Built target map_exporter_node
+[0.193s] [  8%] Built target robot_pose_publisher
+[0.197s] [  8%] Built target ament_cmake_python_copy_agv_warehouse
+[0.222s] [  9%] Built target agv_warehouse__cpp
+[0.230s] [ 27%] Built target agv_warehouse__rosidl_generator_c
+[0.300s] [ 35%] Built target agv_warehouse__rosidl_typesupport_fastrtps_c
+[0.303s] [ 43%] Built target agv_warehouse__rosidl_typesupport_introspection_c
+[0.308s] [ 51%] Built target agv_warehouse__rosidl_typesupport_cpp
+[0.311s] [ 59%] Built target agv_warehouse__rosidl_typesupport_c
+[0.312s] [ 67%] Built target agv_warehouse__rosidl_typesupport_fastrtps_cpp
+[0.324s] [ 75%] Built target agv_warehouse__rosidl_typesupport_introspection_cpp
+[0.377s] [ 75%] Built target agv_warehouse
+[0.385s] [ 80%] Built target go_to_point_node
+[0.385s] [ 80%] [32mBuilding CXX object CMakeFiles/frontier_explorer_node.dir/src/agv_backend/exploration/frontier_explorer_node.cpp.o[0m
+[0.434s] [ 82%] Built target agv_warehouse__py
+[0.497s] [ 88%] Built target agv_warehouse__rosidl_generator_py
+[0.563s] [ 91%] Built target agv_warehouse_s__rosidl_typesupport_c
+[0.565s] [ 95%] Built target agv_warehouse_s__rosidl_typesupport_introspection_c
+[0.567s] [ 98%] Built target agv_warehouse_s__rosidl_typesupport_fastrtps_c
+[0.684s] running egg_info
+[0.722s] writing agv_warehouse.egg-info/PKG-INFO
+[0.723s] writing dependency_links to agv_warehouse.egg-info/dependency_links.txt
+[0.723s] writing top-level names to agv_warehouse.egg-info/top_level.txt
+[0.837s] reading manifest file 'agv_warehouse.egg-info/SOURCES.txt'
+[0.838s] writing manifest file 'agv_warehouse.egg-info/SOURCES.txt'
+[0.907s] [ 98%] Built target ament_cmake_python_build_agv_warehouse_egg
+[11.016s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:159:3:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K{[m[K’ token
+[11.016s]   159 |   [01;31m[K{[m[K
+[11.016s]       |   [01;31m[K^[m[K
+[11.016s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:415:3:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K{[m[K’ token
+[11.017s]   415 |   [01;31m[K{[m[K
+[11.017s]       |   [01;31m[K^[m[K
+[16.171s] gmake[2]: *** [CMakeFiles/frontier_explorer_node.dir/build.make:76: CMakeFiles/frontier_explorer_node.dir/src/agv_backend/exploration/frontier_explorer_node.cpp.o] Error 1
+[16.171s] gmake[1]: *** [CMakeFiles/Makefile2:631: CMakeFiles/frontier_explorer_node.dir/all] Error 2
+[16.172s] gmake: *** [Makefile:146: all] Error 2
+[16.177s] Invoked command in '/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_teleop:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse -- -j8 -l8

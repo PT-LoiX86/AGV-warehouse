@@ -19,6 +19,7 @@ find_package(action_msgs REQUIRED)
 find_package(std_srvs REQUIRED)
 find_package(rosidl_default_generators REQUIRED)
 find_package(rclcpp_action REQUIRED)  
+find_package(std_msgs REQUIRED) 
 
 ############
 ##  IDL   ##
@@ -26,6 +27,8 @@ find_package(rclcpp_action REQUIRED)
 
 set(srv_files
   "srv/GoToPoint.srv"
+  "srv/ExportMap.srv"
+  "srv/StartExploration.srv"
 )
 
 rosidl_generate_interfaces(${PROJECT_NAME}
@@ -59,6 +62,22 @@ ament_target_dependencies(frontier_explorer_node
   tf2_ros
   tf2_geometry_msgs
   nav2_msgs
+  std_msgs
+)
+
+add_dependencies(frontier_explorer_node
+  ${PROJECT_NAME}__rosidl_generator_cpp
+  ${PROJECT_NAME}__rosidl_typesupport_cpp
+)
+
+target_include_directories(frontier_explorer_node PUBLIC
+  $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>
+  $<BUILD_INTERFACE:${CMAKE_CURRENT_BINARY_DIR}/include>
+  $<BUILD_INTERFACE:${CMAKE_CURRENT_BINARY_DIR}/rosidl_generator_cpp>
+  $<INSTALL_INTERFACE:include>)
+
+target_link_libraries(frontier_explorer_node
+  ${PROJECT_NAME}__rosidl_typesupport_cpp
 )
 
 add_executable(map_exporter_node src/agv_backend/mapping/map_exporter_node.cpp)
@@ -91,7 +110,6 @@ add_dependencies(go_to_point_node
   ${PROJECT_NAME}__rosidl_generator_cpp
   ${PROJECT_NAME}__rosidl_typesupport_cpp
 )
-
 # Include generated headers
 target_include_directories(go_to_point_node PUBLIC
   $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>
@@ -128,7 +146,6 @@ install(
   TARGETS map_exporter_node
   DESTINATION lib/${PROJECT_NAME}
 )
-
 
 install(
   TARGETS robot_pose_publisher

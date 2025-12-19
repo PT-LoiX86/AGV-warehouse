@@ -1,0 +1,654 @@
+[0.000000] (-) TimerEvent: {}
+[0.000213] (-) JobUnselected: {'identifier': 'turtlebot3'}
+[0.000259] (-) JobUnselected: {'identifier': 'turtlebot3_bringup'}
+[0.000311] (-) JobUnselected: {'identifier': 'turtlebot3_cartographer'}
+[0.000335] (-) JobUnselected: {'identifier': 'turtlebot3_description'}
+[0.000357] (-) JobUnselected: {'identifier': 'turtlebot3_example'}
+[0.000384] (-) JobUnselected: {'identifier': 'turtlebot3_fake_node'}
+[0.000405] (-) JobUnselected: {'identifier': 'turtlebot3_gazebo'}
+[0.000425] (-) JobUnselected: {'identifier': 'turtlebot3_msgs'}
+[0.000444] (-) JobUnselected: {'identifier': 'turtlebot3_navigation2'}
+[0.000464] (-) JobUnselected: {'identifier': 'turtlebot3_node'}
+[0.000484] (-) JobUnselected: {'identifier': 'turtlebot3_simulations'}
+[0.000504] (-) JobUnselected: {'identifier': 'turtlebot3_teleop'}
+[0.000530] (agv_warehouse) JobQueued: {'identifier': 'agv_warehouse', 'dependencies': OrderedDict()}
+[0.001364] (agv_warehouse) JobStarted: {'identifier': 'agv_warehouse'}
+[0.016244] (agv_warehouse) JobProgress: {'identifier': 'agv_warehouse', 'progress': 'cmake'}
+[0.016950] (agv_warehouse) Command: {'cmd': ['/usr/bin/cmake', '/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse', '-DCMAKE_INSTALL_PREFIX=/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse'], 'cwd': '/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'LANGUAGE': 'en_US', 'USER': 'loipt', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'ROS_PACKAGE_PATH': '/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share:/home/loipt/Projects/University/AGV/workspace/install/warehouse_agv/share', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_msgs/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/loipt', 'OLDPWD': '/home/loipt/Projects/University/AGV/workspace', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'appmenu-gtk-module:gail:atk-bridge', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'SYSTEMD_EXEC_PID': '2546', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'UBUNTU_MENUPROXY': '1', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/loipt/Projects/University/AGV/workspace/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'loipt', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/x86_64-linux-gnu/pkgconfig:/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/pkgconfig:/home/loipt/Projects/University/AGV/workspace/install/warehouse_agv/lib/x86_64-linux-gnu/pkgconfig:/home/loipt/Projects/University/AGV/workspace/install/warehouse_agv/lib/pkgconfig', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'SESSION_MANAGER': 'local/LoiPT-Ubuntu:@/tmp/.ICE-unix/2359,unix/LoiPT-Ubuntu:/tmp/.ICE-unix/2359', 'GDM_LANG': 'en_US', 'GTK3_MODULES': 'xapp-gtk3-module', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/556982ac_8129_435f_82de_57a0cfa3b79b', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/home/loipt/.Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.167', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/loipt', 'AMENT_PREFIX_PATH': '/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_teleop:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_simulations:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_bringup:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_node:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_navigation2:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_fake_node:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_example:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_msgs:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_gazebo:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_description:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_cartographer:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse', 'TURTLEBOT3_MODEL': 'burger', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/home/loipt/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/python3.12/site-packages:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_teleop/lib/python3.12/site-packages:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_example/lib/python3.12/site-packages:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse:/home/loipt/Projects/University/AGV/workspace/install/warehouse_agv:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_simulations:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_bringup:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_node:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_navigation2:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_fake_node:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_msgs:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_gazebo:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_description:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_cartographer:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_teleop:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_example:/opt/ros/jazzy'}), 'shell': False}
+[0.099637] (-) TimerEvent: {}
+[0.150241] (agv_warehouse) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.199735] (-) TimerEvent: {}
+[0.251934] (agv_warehouse) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.278191] (agv_warehouse) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.299862] (-) TimerEvent: {}
+[0.400269] (-) TimerEvent: {}
+[0.453483] (agv_warehouse) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.466200] (agv_warehouse) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.466643] (agv_warehouse) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.467019] (agv_warehouse) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.494858] (agv_warehouse) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.500403] (-) TimerEvent: {}
+[0.600826] (-) TimerEvent: {}
+[0.681408] (agv_warehouse) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.700979] (-) TimerEvent: {}
+[0.716703] (agv_warehouse) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.717603] (agv_warehouse) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.719283] (agv_warehouse) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.736880] (agv_warehouse) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.801106] (-) TimerEvent: {}
+[0.901482] (-) TimerEvent: {}
+[1.001849] (-) TimerEvent: {}
+[1.023440] (agv_warehouse) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[1.101949] (-) TimerEvent: {}
+[1.202257] (-) TimerEvent: {}
+[1.274128] (agv_warehouse) StdoutLine: {'line': b'-- Found rclcpp: 28.1.13 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[1.302388] (-) TimerEvent: {}
+[1.370943] (agv_warehouse) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[1.402528] (-) TimerEvent: {}
+[1.403495] (agv_warehouse) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[1.440674] (agv_warehouse) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.480194] (agv_warehouse) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.502680] (-) TimerEvent: {}
+[1.603071] (-) TimerEvent: {}
+[1.640999] (agv_warehouse) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[1.650540] (agv_warehouse) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.703184] (-) TimerEvent: {}
+[1.803489] (-) TimerEvent: {}
+[1.903838] (-) TimerEvent: {}
+[1.923829] (agv_warehouse) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[1.969534] (agv_warehouse) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[2.003944] (-) TimerEvent: {}
+[2.013438] (agv_warehouse) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[2.104084] (-) TimerEvent: {}
+[2.154948] (agv_warehouse) StdoutLine: {'line': b'-- Found nav_msgs: 5.3.6 (/opt/ros/jazzy/share/nav_msgs/cmake)\n'}
+[2.204217] (-) TimerEvent: {}
+[2.257165] (agv_warehouse) StdoutLine: {'line': b'-- Found tf2: 0.36.16 (/opt/ros/jazzy/share/tf2/cmake)\n'}
+[2.268745] (agv_warehouse) StdoutLine: {'line': b'-- Found tf2_ros: 0.36.14 (/opt/ros/jazzy/share/tf2_ros/cmake)\n'}
+[2.304346] (-) TimerEvent: {}
+[2.404741] (-) TimerEvent: {}
+[2.499299] (agv_warehouse) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.36.16 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)\n'}
+[2.504870] (-) TimerEvent: {}
+[2.539572] (agv_warehouse) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)\n'}
+[2.541365] (agv_warehouse) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[2.541690] (agv_warehouse) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[2.550289] (agv_warehouse) StdoutLine: {'line': b'-- Found slam_toolbox: 2.8.3 (/opt/ros/jazzy/share/slam_toolbox/cmake)\n'}
+[2.604994] (-) TimerEvent: {}
+[2.705370] (-) TimerEvent: {}
+[2.805721] (-) TimerEvent: {}
+[2.906171] (-) TimerEvent: {}
+[2.941113] (agv_warehouse) StdoutLine: {'line': b"-- Setting OGRE_DIR to: '/opt/ros/jazzy/share/rviz_ogre_vendor/cmake/../../../opt/rviz_ogre_vendor/lib/OGRE/cmake'\n"}
+[2.942832] (agv_warehouse) StdoutLine: {'line': b'-- Found OGRE\n'}
+[2.943289] (agv_warehouse) StdoutLine: {'line': b'--   static     : OFF\n'}
+[2.943524] (agv_warehouse) StdoutLine: {'line': b'--   components : MeshLodGenerator;Overlay;Paging;Property;RTShaderSystem;Terrain;Volume\n'}
+[2.943884] (agv_warehouse) StdoutLine: {'line': b'--   plugins    : Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI\n'}
+[2.944168] (agv_warehouse) StdoutLine: {'line': b'--   media      : /opt/ros/jazzy/opt/rviz_ogre_vendor/share/OGRE/Media\n'}
+[2.944382] (agv_warehouse) StdoutLine: {'line': b'-- OGRE_LIBRARIES: OgreMeshLodGenerator;OgreOverlay;OgrePaging;OgreProperty;OgreRTShaderSystem;OgreTerrain;OgreVolume;OgreMain\n'}
+[2.944587] (agv_warehouse) StdoutLine: {'line': b'-- OGRE_LIBRARY_DIRS: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib\n'}
+[2.944844] (agv_warehouse) StdoutLine: {'line': b'-- OGRE_PLUGINS: Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI\n'}
+[2.945088] (agv_warehouse) StdoutLine: {'line': b'-- OGRE_PLUGIN_DIR: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/OGRE\n'}
+[2.945296] (agv_warehouse) StdoutLine: {'line': b'-- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_RELEASE: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/libOgreOverlay.so\n'}
+[2.945498] (agv_warehouse) StdoutLine: {'line': b'-- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_DEBUG: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/libOgreOverlay.so\n'}
+[2.945729] (agv_warehouse) StdoutLine: {'line': b'-- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_RELEASE: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/libOgreMain.so\n'}
+[2.945990] (agv_warehouse) StdoutLine: {'line': b'-- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_DEBUG: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/libOgreMain.so\n'}
+[3.000300] (agv_warehouse) StdoutLine: {'line': b'-- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.3")  \n'}
+[3.006270] (-) TimerEvent: {}
+[3.023247] (agv_warehouse) StdoutLine: {'line': b'-- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so   \n'}
+[3.106400] (-) TimerEvent: {}
+[3.206801] (-) TimerEvent: {}
+[3.307194] (-) TimerEvent: {}
+[3.407590] (-) TimerEvent: {}
+[3.497260] (agv_warehouse) StdoutLine: {'line': b'-- Found X11: /usr/include   \n'}
+[3.498431] (agv_warehouse) StdoutLine: {'line': b'-- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so\n'}
+[3.507766] (-) TimerEvent: {}
+[3.608219] (-) TimerEvent: {}
+[3.686494] (agv_warehouse) StdoutLine: {'line': b'-- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so - found\n'}
+[3.686943] (agv_warehouse) StdoutLine: {'line': b'-- Looking for gethostbyname\n'}
+[3.708353] (-) TimerEvent: {}
+[3.808717] (-) TimerEvent: {}
+[3.872028] (agv_warehouse) StdoutLine: {'line': b'-- Looking for gethostbyname - found\n'}
+[3.872258] (agv_warehouse) StdoutLine: {'line': b'-- Looking for connect\n'}
+[3.908870] (-) TimerEvent: {}
+[4.009290] (-) TimerEvent: {}
+[4.054604] (agv_warehouse) StdoutLine: {'line': b'-- Looking for connect - found\n'}
+[4.054834] (agv_warehouse) StdoutLine: {'line': b'-- Looking for remove\n'}
+[4.109448] (-) TimerEvent: {}
+[4.209962] (-) TimerEvent: {}
+[4.246999] (agv_warehouse) StdoutLine: {'line': b'-- Looking for remove - found\n'}
+[4.247439] (agv_warehouse) StdoutLine: {'line': b'-- Looking for shmat\n'}
+[4.310076] (-) TimerEvent: {}
+[4.410421] (-) TimerEvent: {}
+[4.439407] (agv_warehouse) StdoutLine: {'line': b'-- Looking for shmat - found\n'}
+[4.439705] (agv_warehouse) StdoutLine: {'line': b'-- Looking for IceConnectionNumber in ICE\n'}
+[4.510538] (-) TimerEvent: {}
+[4.610962] (-) TimerEvent: {}
+[4.637014] (agv_warehouse) StdoutLine: {'line': b'-- Looking for IceConnectionNumber in ICE - found\n'}
+[4.701205] (agv_warehouse) StdoutLine: {'line': b"-- Setting yaml-cpp_DIR to: '/opt/ros/jazzy/share/yaml_cpp_vendor/cmake/../../../opt/yaml_cpp_vendor/share/cmake/yaml-cpp'\n"}
+[4.711068] (-) TimerEvent: {}
+[4.811367] (-) TimerEvent: {}
+[4.911677] (-) TimerEvent: {}
+[4.914616] (agv_warehouse) StdoutLine: {'line': b'-- Found nav2_msgs: 1.3.10 (/opt/ros/jazzy/share/nav2_msgs/cmake)\n'}
+[5.011803] (-) TimerEvent: {}
+[5.056613] (agv_warehouse) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)\n'}
+[5.096929] (agv_warehouse) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.6 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[5.111939] (-) TimerEvent: {}
+[5.212355] (-) TimerEvent: {}
+[5.312746] (-) TimerEvent: {}
+[5.413160] (-) TimerEvent: {}
+[5.513546] (-) TimerEvent: {}
+[5.613952] (-) TimerEvent: {}
+[5.714345] (-) TimerEvent: {}
+[5.814783] (-) TimerEvent: {}
+[5.915144] (-) TimerEvent: {}
+[6.015570] (-) TimerEvent: {}
+[6.116003] (-) TimerEvent: {}
+[6.196890] (agv_warehouse) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)\n'}
+[6.216132] (-) TimerEvent: {}
+[6.316528] (-) TimerEvent: {}
+[6.416978] (-) TimerEvent: {}
+[6.517366] (-) TimerEvent: {}
+[6.617739] (-) TimerEvent: {}
+[6.718129] (-) TimerEvent: {}
+[6.818513] (-) TimerEvent: {}
+[6.919013] (-) TimerEvent: {}
+[7.019426] (-) TimerEvent: {}
+[7.119890] (-) TimerEvent: {}
+[7.220289] (-) TimerEvent: {}
+[7.320574] (-) TimerEvent: {}
+[7.420974] (-) TimerEvent: {}
+[7.521333] (-) TimerEvent: {}
+[7.545915] (agv_warehouse) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[7.621454] (-) TimerEvent: {}
+[7.721917] (-) TimerEvent: {}
+[7.822342] (-) TimerEvent: {}
+[7.922818] (-) TimerEvent: {}
+[8.023204] (-) TimerEvent: {}
+[8.065621] (agv_warehouse) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[8.091038] (agv_warehouse) StdoutLine: {'line': b'-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)\n'}
+[8.123334] (-) TimerEvent: {}
+[8.223747] (-) TimerEvent: {}
+[8.324136] (-) TimerEvent: {}
+[8.366228] (agv_warehouse) StdoutLine: {'line': b'-- Found PythonExtra: /usr/bin/python3  \n'}
+[8.424274] (-) TimerEvent: {}
+[8.524735] (-) TimerEvent: {}
+[8.625159] (-) TimerEvent: {}
+[8.725520] (-) TimerEvent: {}
+[8.825820] (-) TimerEvent: {}
+[8.926172] (-) TimerEvent: {}
+[9.026477] (-) TimerEvent: {}
+[9.126891] (-) TimerEvent: {}
+[9.142024] (agv_warehouse) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[9.227036] (-) TimerEvent: {}
+[9.256209] (agv_warehouse) StdoutLine: {'line': b'-- Configuring done (9.2s)\n'}
+[9.327170] (-) TimerEvent: {}
+[9.361946] (agv_warehouse) StdoutLine: {'line': b'-- Generating done (0.1s)\n'}
+[9.391923] (agv_warehouse) StdoutLine: {'line': b'-- Build files have been written to: /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse\n'}
+[9.427292] (-) TimerEvent: {}
+[9.428684] (agv_warehouse) CommandEnded: {'returncode': 0}
+[9.430093] (agv_warehouse) JobProgress: {'identifier': 'agv_warehouse', 'progress': 'build'}
+[9.431572] (agv_warehouse) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse', '--', '-j8', '-l8'], 'cwd': '/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'LANGUAGE': 'en_US', 'USER': 'loipt', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'ROS_PACKAGE_PATH': '/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share:/home/loipt/Projects/University/AGV/workspace/install/warehouse_agv/share', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_msgs/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/loipt', 'OLDPWD': '/home/loipt/Projects/University/AGV/workspace', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'appmenu-gtk-module:gail:atk-bridge', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'SYSTEMD_EXEC_PID': '2546', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'UBUNTU_MENUPROXY': '1', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/loipt/Projects/University/AGV/workspace/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'loipt', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/x86_64-linux-gnu/pkgconfig:/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/pkgconfig:/home/loipt/Projects/University/AGV/workspace/install/warehouse_agv/lib/x86_64-linux-gnu/pkgconfig:/home/loipt/Projects/University/AGV/workspace/install/warehouse_agv/lib/pkgconfig', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'SESSION_MANAGER': 'local/LoiPT-Ubuntu:@/tmp/.ICE-unix/2359,unix/LoiPT-Ubuntu:/tmp/.ICE-unix/2359', 'GDM_LANG': 'en_US', 'GTK3_MODULES': 'xapp-gtk3-module', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/556982ac_8129_435f_82de_57a0cfa3b79b', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/home/loipt/.Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.167', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/loipt', 'AMENT_PREFIX_PATH': '/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_teleop:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_simulations:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_bringup:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_node:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_navigation2:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_fake_node:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_example:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_msgs:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_gazebo:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_description:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_cartographer:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse', 'TURTLEBOT3_MODEL': 'burger', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/home/loipt/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/python3.12/site-packages:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_teleop/lib/python3.12/site-packages:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_example/lib/python3.12/site-packages:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse:/home/loipt/Projects/University/AGV/workspace/install/warehouse_agv:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_simulations:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_bringup:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_node:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_navigation2:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_fake_node:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_msgs:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_gazebo:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_description:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_cartographer:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_teleop:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_example:/opt/ros/jazzy'}), 'shell': False}
+[9.527405] (-) TimerEvent: {}
+[9.537282] (agv_warehouse) StdoutLine: {'line': b'[  1%] \x1b[34m\x1b[1mGenerating type hashes for ROS interfaces\x1b[0m\n'}
+[9.539455] (agv_warehouse) StdoutLine: {'line': b'[  3%] \x1b[32mBuilding CXX object CMakeFiles/robot_pose_publisher.dir/src/agv_backend/mapping/robot_pose_publisher.cpp.o\x1b[0m\n'}
+[9.542298] (agv_warehouse) StdoutLine: {'line': b'[  4%] \x1b[32mBuilding CXX object CMakeFiles/map_exporter_node.dir/src/agv_backend/mapping/map_exporter_node.cpp.o\x1b[0m\n'}
+[9.553746] (agv_warehouse) StdoutLine: {'line': b'[  4%] Built target ament_cmake_python_copy_agv_warehouse\n'}
+[9.627507] (-) TimerEvent: {}
+[9.727813] (-) TimerEvent: {}
+[9.828084] (-) TimerEvent: {}
+[9.925535] (agv_warehouse) StdoutLine: {'line': b'[  4%] Built target agv_warehouse__rosidl_generator_type_description\n'}
+[9.928186] (-) TimerEvent: {}
+[9.944373] (agv_warehouse) StdoutLine: {'line': b'[  6%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[9.968062] (agv_warehouse) StdoutLine: {'line': b'[  8%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[9.980862] (agv_warehouse) StdoutLine: {'line': b'running egg_info\n'}
+[9.982958] (agv_warehouse) StdoutLine: {'line': b'creating agv_warehouse.egg-info\n'}
+[10.028302] (-) TimerEvent: {}
+[10.039175] (agv_warehouse) StdoutLine: {'line': b'writing agv_warehouse.egg-info/PKG-INFO\n'}
+[10.039702] (agv_warehouse) StdoutLine: {'line': b'writing dependency_links to agv_warehouse.egg-info/dependency_links.txt\n'}
+[10.040164] (agv_warehouse) StdoutLine: {'line': b'writing top-level names to agv_warehouse.egg-info/top_level.txt\n'}
+[10.040488] (agv_warehouse) StdoutLine: {'line': b"writing manifest file 'agv_warehouse.egg-info/SOURCES.txt'\n"}
+[10.128746] (-) TimerEvent: {}
+[10.230540] (-) TimerEvent: {}
+[10.332793] (-) TimerEvent: {}
+[10.438948] (-) TimerEvent: {}
+[10.541971] (-) TimerEvent: {}
+[10.644002] (-) TimerEvent: {}
+[10.750073] (-) TimerEvent: {}
+[10.852799] (-) TimerEvent: {}
+[10.961851] (-) TimerEvent: {}
+[11.065855] (-) TimerEvent: {}
+[11.175957] (-) TimerEvent: {}
+[11.215866] (agv_warehouse) StdoutLine: {'line': b"reading manifest file 'agv_warehouse.egg-info/SOURCES.txt'\n"}
+[11.229932] (agv_warehouse) StdoutLine: {'line': b"writing manifest file 'agv_warehouse.egg-info/SOURCES.txt'\n"}
+[11.276517] (-) TimerEvent: {}
+[11.381375] (-) TimerEvent: {}
+[11.489403] (-) TimerEvent: {}
+[11.591460] (-) TimerEvent: {}
+[11.696975] (-) TimerEvent: {}
+[11.785247] (agv_warehouse) StdoutLine: {'line': b'[  8%] Built target ament_cmake_python_build_agv_warehouse_egg\n'}
+[11.797394] (-) TimerEvent: {}
+[11.900177] (-) TimerEvent: {}
+[12.003898] (-) TimerEvent: {}
+[12.107955] (-) TimerEvent: {}
+[12.209933] (-) TimerEvent: {}
+[12.316037] (-) TimerEvent: {}
+[12.417736] (-) TimerEvent: {}
+[12.523409] (-) TimerEvent: {}
+[12.625378] (-) TimerEvent: {}
+[12.729069] (-) TimerEvent: {}
+[12.832893] (-) TimerEvent: {}
+[12.937074] (-) TimerEvent: {}
+[13.040883] (-) TimerEvent: {}
+[13.142894] (-) TimerEvent: {}
+[13.244735] (-) TimerEvent: {}
+[13.352292] (-) TimerEvent: {}
+[13.454855] (-) TimerEvent: {}
+[13.556959] (-) TimerEvent: {}
+[13.658996] (-) TimerEvent: {}
+[13.761479] (-) TimerEvent: {}
+[13.867246] (-) TimerEvent: {}
+[13.974024] (-) TimerEvent: {}
+[14.077173] (-) TimerEvent: {}
+[14.179211] (-) TimerEvent: {}
+[14.280952] (-) TimerEvent: {}
+[14.384147] (-) TimerEvent: {}
+[14.486210] (-) TimerEvent: {}
+[14.589969] (-) TimerEvent: {}
+[14.692243] (-) TimerEvent: {}
+[14.794289] (-) TimerEvent: {}
+[14.896169] (-) TimerEvent: {}
+[15.000528] (-) TimerEvent: {}
+[15.102436] (-) TimerEvent: {}
+[15.205095] (-) TimerEvent: {}
+[15.310963] (-) TimerEvent: {}
+[15.412492] (-) TimerEvent: {}
+[15.520507] (-) TimerEvent: {}
+[15.627957] (-) TimerEvent: {}
+[15.729949] (-) TimerEvent: {}
+[15.835586] (-) TimerEvent: {}
+[15.937246] (-) TimerEvent: {}
+[16.038860] (-) TimerEvent: {}
+[16.140280] (-) TimerEvent: {}
+[16.241951] (-) TimerEvent: {}
+[16.343508] (-) TimerEvent: {}
+[16.445223] (-) TimerEvent: {}
+[16.546761] (-) TimerEvent: {}
+[16.648141] (-) TimerEvent: {}
+[16.749931] (-) TimerEvent: {}
+[16.855338] (-) TimerEvent: {}
+[16.956956] (-) TimerEvent: {}
+[17.058984] (-) TimerEvent: {}
+[17.160731] (-) TimerEvent: {}
+[17.263187] (-) TimerEvent: {}
+[17.367415] (-) TimerEvent: {}
+[17.474533] (-) TimerEvent: {}
+[17.576129] (-) TimerEvent: {}
+[17.678579] (-) TimerEvent: {}
+[17.783636] (-) TimerEvent: {}
+[17.885275] (-) TimerEvent: {}
+[17.905124] (agv_warehouse) StdoutLine: {'line': b'[  8%] Built target agv_warehouse__cpp\n'}
+[17.985391] (-) TimerEvent: {}
+[18.086752] (-) TimerEvent: {}
+[18.155691] (agv_warehouse) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/export_map__description.c.o\x1b[0m\n'}
+[18.156148] (agv_warehouse) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/go_to_point__functions.c.o\x1b[0m\n'}
+[18.157406] (agv_warehouse) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/export_map__type_support.c.o\x1b[0m\n'}
+[18.160075] (agv_warehouse) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/export_map__functions.c.o\x1b[0m\n'}
+[18.160345] (agv_warehouse) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/go_to_point__description.c.o\x1b[0m\n'}
+[18.167564] (agv_warehouse) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/go_to_point__type_support.c.o\x1b[0m\n'}
+[18.186873] (-) TimerEvent: {}
+[18.257037] (agv_warehouse) StdoutLine: {'line': b'[ 19%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/start_exploration__description.c.o\x1b[0m\n'}
+[18.270790] (agv_warehouse) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/start_exploration__functions.c.o\x1b[0m\n'}
+[18.287015] (-) TimerEvent: {}
+[18.301742] (agv_warehouse) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/start_exploration__type_support.c.o\x1b[0m\n'}
+[18.387127] (-) TimerEvent: {}
+[18.434927] (agv_warehouse) StdoutLine: {'line': b'[ 24%] \x1b[32m\x1b[1mLinking C shared library libagv_warehouse__rosidl_generator_c.so\x1b[0m\n'}
+[18.487251] (-) TimerEvent: {}
+[18.528690] (agv_warehouse) StdoutLine: {'line': b'[ 24%] Built target agv_warehouse__rosidl_generator_c\n'}
+[18.556082] (agv_warehouse) StdoutLine: {'line': b'[ 27%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[18.556425] (agv_warehouse) StdoutLine: {'line': b'[ 27%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[18.556610] (agv_warehouse) StdoutLine: {'line': b'[ 29%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[18.562809] (agv_warehouse) StdoutLine: {'line': b'[ 30%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[18.563294] (agv_warehouse) StdoutLine: {'line': b'[ 32%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[18.576729] (agv_warehouse) StdoutLine: {'line': b'[ 33%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[18.589726] (-) TimerEvent: {}
+[18.690150] (-) TimerEvent: {}
+[18.790519] (-) TimerEvent: {}
+[18.890842] (-) TimerEvent: {}
+[18.991178] (-) TimerEvent: {}
+[19.091599] (-) TimerEvent: {}
+[19.191955] (-) TimerEvent: {}
+[19.292283] (-) TimerEvent: {}
+[19.392617] (-) TimerEvent: {}
+[19.493745] (-) TimerEvent: {}
+[19.550616] (agv_warehouse) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_c.dir/rosidl_typesupport_c/agv_warehouse/srv/go_to_point__type_support.cpp.o\x1b[0m\n'}
+[19.593853] (-) TimerEvent: {}
+[19.687920] (agv_warehouse) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_c.dir/rosidl_typesupport_c/agv_warehouse/srv/export_map__type_support.cpp.o\x1b[0m\n'}
+[19.693958] (-) TimerEvent: {}
+[19.699756] (agv_warehouse) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/agv_warehouse/srv/go_to_point__type_support.cpp.o\x1b[0m\n'}
+[19.794093] (-) TimerEvent: {}
+[19.821927] (agv_warehouse) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_c.dir/rosidl_typesupport_c/agv_warehouse/srv/start_exploration__type_support.cpp.o\x1b[0m\n'}
+[19.828590] (agv_warehouse) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/go_to_point__type_support.cpp.o\x1b[0m\n'}
+[19.894730] (-) TimerEvent: {}
+[19.977792] (agv_warehouse) StdoutLine: {'line': b'[ 43%] \x1b[32m\x1b[1mLinking CXX shared library libagv_warehouse__rosidl_typesupport_c.so\x1b[0m\n'}
+[19.992188] (agv_warehouse) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/agv_warehouse/srv/detail/go_to_point__type_support.c.o\x1b[0m\n'}
+[19.994855] (-) TimerEvent: {}
+[20.095909] (-) TimerEvent: {}
+[20.125744] (agv_warehouse) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/agv_warehouse/srv/detail/export_map__type_support.c.o\x1b[0m\n'}
+[20.196207] (-) TimerEvent: {}
+[20.207818] (agv_warehouse) StdoutLine: {'line': b'[ 46%] Built target agv_warehouse__rosidl_typesupport_c\n'}
+[20.235419] (agv_warehouse) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/agv_warehouse/srv/detail/go_to_point__type_support_c.cpp.o\x1b[0m\n'}
+[20.245863] (agv_warehouse) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/export_map__type_support.cpp.o\x1b[0m\n'}
+[20.263663] (agv_warehouse) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/agv_warehouse/srv/detail/start_exploration__type_support.c.o\x1b[0m\n'}
+[20.296336] (-) TimerEvent: {}
+[20.328794] (agv_warehouse) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/agv_warehouse/srv/detail/dds_fastrtps/go_to_point__type_support.cpp.o\x1b[0m\n'}
+[20.396467] (-) TimerEvent: {}
+[20.402218] (agv_warehouse) StdoutLine: {'line': b'[ 54%] \x1b[32m\x1b[1mLinking C shared library libagv_warehouse__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[20.496617] (-) TimerEvent: {}
+[20.510293] (agv_warehouse) StdoutLine: {'line': b'[ 54%] Built target agv_warehouse__rosidl_typesupport_introspection_c\n'}
+[20.544275] (agv_warehouse) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/agv_warehouse/srv/detail/export_map__type_support_c.cpp.o\x1b[0m\n'}
+[20.596754] (-) TimerEvent: {}
+[20.676085] (agv_warehouse) StdoutLine: {'line': b'[ 58%] \x1b[32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/agv_warehouse/srv/export_map__type_support.cpp.o\x1b[0m\n'}
+[20.696886] (-) TimerEvent: {}
+[20.797313] (-) TimerEvent: {}
+[20.897767] (-) TimerEvent: {}
+[20.903919] (agv_warehouse) StdoutLine: {'line': b'[ 59%] \x1b[32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/agv_warehouse/srv/detail/start_exploration__type_support_c.cpp.o\x1b[0m\n'}
+[20.998740] (-) TimerEvent: {}
+[21.099136] (-) TimerEvent: {}
+[21.199548] (-) TimerEvent: {}
+[21.300741] (-) TimerEvent: {}
+[21.401169] (-) TimerEvent: {}
+[21.501604] (-) TimerEvent: {}
+[21.552993] (agv_warehouse) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/start_exploration__type_support.cpp.o\x1b[0m\n'}
+[21.601753] (-) TimerEvent: {}
+[21.671786] (agv_warehouse) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/agv_warehouse/srv/detail/dds_fastrtps/export_map__type_support.cpp.o\x1b[0m\n'}
+[21.701871] (-) TimerEvent: {}
+[21.778217] (agv_warehouse) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/agv_warehouse/srv/start_exploration__type_support.cpp.o\x1b[0m\n'}
+[21.802000] (-) TimerEvent: {}
+[21.877230] (agv_warehouse) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/agv_warehouse/srv/detail/dds_fastrtps/start_exploration__type_support.cpp.o\x1b[0m\n'}
+[21.902131] (-) TimerEvent: {}
+[22.004739] (-) TimerEvent: {}
+[22.106286] (-) TimerEvent: {}
+[22.206669] (-) TimerEvent: {}
+[22.307740] (-) TimerEvent: {}
+[22.408195] (-) TimerEvent: {}
+[22.437987] (agv_warehouse) StdoutLine: {'line': b'[ 67%] \x1b[32m\x1b[1mLinking CXX shared library libagv_warehouse__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[22.508330] (-) TimerEvent: {}
+[22.608745] (-) TimerEvent: {}
+[22.709183] (-) TimerEvent: {}
+[22.709485] (agv_warehouse) StdoutLine: {'line': b'[ 67%] Built target agv_warehouse__rosidl_typesupport_fastrtps_c\n'}
+[22.726659] (agv_warehouse) StdoutLine: {'line': b'[ 69%] \x1b[32m\x1b[1mLinking CXX shared library libagv_warehouse__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[22.748443] (agv_warehouse) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking CXX shared library libagv_warehouse__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[22.809332] (-) TimerEvent: {}
+[22.914090] (-) TimerEvent: {}
+[22.990598] (agv_warehouse) StdoutLine: {'line': b'[ 70%] Built target agv_warehouse__rosidl_typesupport_cpp\n'}
+[23.014229] (-) TimerEvent: {}
+[23.017854] (agv_warehouse) StdoutLine: {'line': b'[ 70%] Built target agv_warehouse__rosidl_typesupport_introspection_cpp\n'}
+[23.051816] (agv_warehouse) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding CXX object CMakeFiles/frontier_explorer_node.dir/src/agv_backend/exploration/frontier_explorer_node.cpp.o\x1b[0m\n'}
+[23.055907] (agv_warehouse) StdoutLine: {'line': b'[ 74%] \x1b[32mBuilding CXX object CMakeFiles/go_to_point_node.dir/src/agv_backend/controlling/go_to_point_node.cpp.o\x1b[0m\n'}
+[23.114360] (-) TimerEvent: {}
+[23.214730] (-) TimerEvent: {}
+[23.315119] (-) TimerEvent: {}
+[23.370853] (agv_warehouse) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX shared library libagv_warehouse__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[23.415247] (-) TimerEvent: {}
+[23.515587] (-) TimerEvent: {}
+[23.559569] (agv_warehouse) StdoutLine: {'line': b'[ 75%] Built target agv_warehouse__rosidl_typesupport_fastrtps_cpp\n'}
+[23.601348] (agv_warehouse) StdoutLine: {'line': b'[ 75%] Built target agv_warehouse\n'}
+[23.615734] (-) TimerEvent: {}
+[23.647033] (agv_warehouse) StdoutLine: {'line': b'[ 77%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[23.715927] (-) TimerEvent: {}
+[23.816272] (-) TimerEvent: {}
+[23.916621] (-) TimerEvent: {}
+[24.017049] (-) TimerEvent: {}
+[24.117853] (-) TimerEvent: {}
+[24.218252] (-) TimerEvent: {}
+[24.319418] (-) TimerEvent: {}
+[24.419747] (-) TimerEvent: {}
+[24.520205] (-) TimerEvent: {}
+[24.621721] (-) TimerEvent: {}
+[24.690276] (agv_warehouse) StdoutLine: {'line': b'[ 79%] \x1b[32m\x1b[1mLinking CXX executable map_exporter_node\x1b[0m\n'}
+[24.721941] (-) TimerEvent: {}
+[24.822301] (-) TimerEvent: {}
+[24.922709] (-) TimerEvent: {}
+[25.026147] (-) TimerEvent: {}
+[25.127556] (-) TimerEvent: {}
+[25.145870] (agv_warehouse) StdoutLine: {'line': b'[ 79%] Built target map_exporter_node\n'}
+[25.177963] (agv_warehouse) StdoutLine: {'line': b'[ 79%] Built target agv_warehouse__py\n'}
+[25.222628] (agv_warehouse) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_py.dir/rosidl_generator_py/agv_warehouse/srv/_go_to_point_s.c.o\x1b[0m\n'}
+[25.225211] (agv_warehouse) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_py.dir/rosidl_generator_py/agv_warehouse/srv/_start_exploration_s.c.o\x1b[0m\n'}
+[25.227712] (-) TimerEvent: {}
+[25.250266] (agv_warehouse) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_py.dir/rosidl_generator_py/agv_warehouse/srv/_export_map_s.c.o\x1b[0m\n'}
+[25.328748] (-) TimerEvent: {}
+[25.429158] (-) TimerEvent: {}
+[25.529585] (-) TimerEvent: {}
+[25.629976] (-) TimerEvent: {}
+[25.703275] (agv_warehouse) StdoutLine: {'line': b'[ 85%] \x1b[32m\x1b[1mLinking C shared library libagv_warehouse__rosidl_generator_py.so\x1b[0m\n'}
+[25.730102] (-) TimerEvent: {}
+[25.818497] (agv_warehouse) StdoutLine: {'line': b'[ 85%] Built target agv_warehouse__rosidl_generator_py\n'}
+[25.830467] (-) TimerEvent: {}
+[25.874442] (agv_warehouse) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse_s__rosidl_typesupport_c.dir/rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[25.874883] (agv_warehouse) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[25.875203] (agv_warehouse) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[25.930600] (-) TimerEvent: {}
+[26.031752] (-) TimerEvent: {}
+[26.132158] (-) TimerEvent: {}
+[26.194958] (agv_warehouse) StdoutLine: {'line': b'[ 91%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/agv_warehouse/agv_warehouse_s__rosidl_typesupport_c.so\x1b[0m\n'}
+[26.199693] (agv_warehouse) StdoutLine: {'line': b'[ 93%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/agv_warehouse/agv_warehouse_s__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[26.207583] (agv_warehouse) StdoutLine: {'line': b'[ 95%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/agv_warehouse/agv_warehouse_s__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[26.232752] (-) TimerEvent: {}
+[26.276867] (agv_warehouse) StdoutLine: {'line': b'[ 95%] Built target agv_warehouse_s__rosidl_typesupport_c\n'}
+[26.283479] (agv_warehouse) StdoutLine: {'line': b'[ 95%] Built target agv_warehouse_s__rosidl_typesupport_introspection_c\n'}
+[26.291233] (agv_warehouse) StdoutLine: {'line': b'[ 95%] Built target agv_warehouse_s__rosidl_typesupport_fastrtps_c\n'}
+[26.332875] (-) TimerEvent: {}
+[26.433190] (-) TimerEvent: {}
+[26.533535] (-) TimerEvent: {}
+[26.633973] (-) TimerEvent: {}
+[26.734382] (-) TimerEvent: {}
+[26.834816] (-) TimerEvent: {}
+[26.935167] (-) TimerEvent: {}
+[27.035610] (-) TimerEvent: {}
+[27.135968] (-) TimerEvent: {}
+[27.236314] (-) TimerEvent: {}
+[27.336736] (-) TimerEvent: {}
+[27.437078] (-) TimerEvent: {}
+[27.537413] (-) TimerEvent: {}
+[27.637803] (-) TimerEvent: {}
+[27.738132] (-) TimerEvent: {}
+[27.838495] (-) TimerEvent: {}
+[27.938925] (-) TimerEvent: {}
+[28.039340] (-) TimerEvent: {}
+[28.087542] (agv_warehouse) StdoutLine: {'line': b'[ 96%] \x1b[32m\x1b[1mLinking CXX executable robot_pose_publisher\x1b[0m\n'}
+[28.139462] (-) TimerEvent: {}
+[28.230750] (agv_warehouse) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K,\n'}
+[28.231512] (agv_warehouse) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27\x1b[m\x1b[K,\n'}
+[28.231709] (agv_warehouse) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171\x1b[m\x1b[K,\n'}
+[28.231878] (agv_warehouse) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:9\x1b[m\x1b[K:\n'}
+[28.232023] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid FrontierExplorerNode::\x1b[01;32m\x1b[KdetectFrontiers\x1b[m\x1b[K(const nav_msgs::msg::OccupancyGrid&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[28.232170] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:319:19:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktoo many arguments for format [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat-extra-args\x07-Wformat-extra-args\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[28.232328] (agv_warehouse) StderrLine: {'line': b'  319 |                   \x1b[01;35m\x1b[K"Closest frontier (%.2f, %.2f) is too close (%.2f m). "\x1b[m\x1b[K\n'}
+[28.232470] (agv_warehouse) StderrLine: {'line': b'      |                   \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[28.232615] (agv_warehouse) StderrLine: {'line': b'  320 | \x1b[01;35m\x1b[K                  "Not sending new goal."\x1b[m\x1b[K,\n'}
+[28.232790] (agv_warehouse) StderrLine: {'line': b'      |                   \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[28.239605] (-) TimerEvent: {}
+[28.340045] (-) TimerEvent: {}
+[28.440420] (-) TimerEvent: {}
+[28.540868] (-) TimerEvent: {}
+[28.628848] (agv_warehouse) StdoutLine: {'line': b'[ 96%] Built target robot_pose_publisher\n'}
+[28.640988] (-) TimerEvent: {}
+[28.741328] (-) TimerEvent: {}
+[28.841697] (-) TimerEvent: {}
+[28.942378] (-) TimerEvent: {}
+[29.043890] (-) TimerEvent: {}
+[29.146831] (-) TimerEvent: {}
+[29.248262] (-) TimerEvent: {}
+[29.349816] (-) TimerEvent: {}
+[29.451045] (-) TimerEvent: {}
+[29.552618] (-) TimerEvent: {}
+[29.653986] (-) TimerEvent: {}
+[29.755804] (-) TimerEvent: {}
+[29.857342] (-) TimerEvent: {}
+[29.959450] (-) TimerEvent: {}
+[30.060990] (-) TimerEvent: {}
+[30.162562] (-) TimerEvent: {}
+[30.264263] (-) TimerEvent: {}
+[30.366089] (-) TimerEvent: {}
+[30.467783] (-) TimerEvent: {}
+[30.569129] (-) TimerEvent: {}
+[30.670863] (-) TimerEvent: {}
+[30.772493] (-) TimerEvent: {}
+[30.873953] (-) TimerEvent: {}
+[30.975334] (-) TimerEvent: {}
+[31.076988] (-) TimerEvent: {}
+[31.179471] (-) TimerEvent: {}
+[31.281616] (-) TimerEvent: {}
+[31.384617] (-) TimerEvent: {}
+[31.486370] (-) TimerEvent: {}
+[31.588132] (-) TimerEvent: {}
+[31.689805] (-) TimerEvent: {}
+[31.792517] (-) TimerEvent: {}
+[31.894453] (-) TimerEvent: {}
+[31.995870] (-) TimerEvent: {}
+[32.097633] (-) TimerEvent: {}
+[32.199373] (-) TimerEvent: {}
+[32.301342] (-) TimerEvent: {}
+[32.402937] (-) TimerEvent: {}
+[32.504568] (-) TimerEvent: {}
+[32.606620] (-) TimerEvent: {}
+[32.708415] (-) TimerEvent: {}
+[32.810197] (-) TimerEvent: {}
+[32.911847] (-) TimerEvent: {}
+[33.013249] (-) TimerEvent: {}
+[33.114963] (-) TimerEvent: {}
+[33.216601] (-) TimerEvent: {}
+[33.318488] (-) TimerEvent: {}
+[33.420222] (-) TimerEvent: {}
+[33.521838] (-) TimerEvent: {}
+[33.623251] (-) TimerEvent: {}
+[33.723605] (-) TimerEvent: {}
+[33.823990] (-) TimerEvent: {}
+[33.924418] (-) TimerEvent: {}
+[34.024884] (-) TimerEvent: {}
+[34.125338] (-) TimerEvent: {}
+[34.225730] (-) TimerEvent: {}
+[34.326126] (-) TimerEvent: {}
+[34.426535] (-) TimerEvent: {}
+[34.526960] (-) TimerEvent: {}
+[34.627387] (-) TimerEvent: {}
+[34.727828] (-) TimerEvent: {}
+[34.828265] (-) TimerEvent: {}
+[34.928614] (-) TimerEvent: {}
+[35.029087] (-) TimerEvent: {}
+[35.129472] (-) TimerEvent: {}
+[35.229846] (-) TimerEvent: {}
+[35.330283] (-) TimerEvent: {}
+[35.430709] (-) TimerEvent: {}
+[35.531118] (-) TimerEvent: {}
+[35.631533] (-) TimerEvent: {}
+[35.731897] (-) TimerEvent: {}
+[35.832314] (-) TimerEvent: {}
+[35.932723] (-) TimerEvent: {}
+[36.033168] (-) TimerEvent: {}
+[36.133581] (-) TimerEvent: {}
+[36.234055] (-) TimerEvent: {}
+[36.334387] (-) TimerEvent: {}
+[36.434719] (-) TimerEvent: {}
+[36.535049] (-) TimerEvent: {}
+[36.635405] (-) TimerEvent: {}
+[36.735851] (-) TimerEvent: {}
+[36.836235] (-) TimerEvent: {}
+[36.936678] (-) TimerEvent: {}
+[37.037115] (-) TimerEvent: {}
+[37.137480] (-) TimerEvent: {}
+[37.237828] (-) TimerEvent: {}
+[37.338186] (-) TimerEvent: {}
+[37.438524] (-) TimerEvent: {}
+[37.538988] (-) TimerEvent: {}
+[37.639416] (-) TimerEvent: {}
+[37.739881] (-) TimerEvent: {}
+[37.840231] (-) TimerEvent: {}
+[37.940595] (-) TimerEvent: {}
+[38.003150] (agv_warehouse) StdoutLine: {'line': b'[ 98%] \x1b[32m\x1b[1mLinking CXX executable go_to_point_node\x1b[0m\n'}
+[38.040724] (-) TimerEvent: {}
+[38.141068] (-) TimerEvent: {}
+[38.241473] (-) TimerEvent: {}
+[38.341893] (-) TimerEvent: {}
+[38.442273] (-) TimerEvent: {}
+[38.542618] (-) TimerEvent: {}
+[38.642959] (-) TimerEvent: {}
+[38.743260] (-) TimerEvent: {}
+[38.759932] (agv_warehouse) StdoutLine: {'line': b'[ 98%] Built target go_to_point_node\n'}
+[38.843407] (-) TimerEvent: {}
+[38.943819] (-) TimerEvent: {}
+[39.044252] (-) TimerEvent: {}
+[39.144704] (-) TimerEvent: {}
+[39.245090] (-) TimerEvent: {}
+[39.345487] (-) TimerEvent: {}
+[39.445910] (-) TimerEvent: {}
+[39.546311] (-) TimerEvent: {}
+[39.646694] (-) TimerEvent: {}
+[39.747016] (-) TimerEvent: {}
+[39.847463] (-) TimerEvent: {}
+[39.947914] (-) TimerEvent: {}
+[40.048295] (-) TimerEvent: {}
+[40.148702] (-) TimerEvent: {}
+[40.249088] (-) TimerEvent: {}
+[40.349524] (-) TimerEvent: {}
+[40.449989] (-) TimerEvent: {}
+[40.550355] (-) TimerEvent: {}
+[40.650683] (-) TimerEvent: {}
+[40.751068] (-) TimerEvent: {}
+[40.851483] (-) TimerEvent: {}
+[40.951921] (-) TimerEvent: {}
+[41.052376] (-) TimerEvent: {}
+[41.152753] (-) TimerEvent: {}
+[41.253202] (-) TimerEvent: {}
+[41.353621] (-) TimerEvent: {}
+[41.454059] (-) TimerEvent: {}
+[41.554468] (-) TimerEvent: {}
+[41.654919] (-) TimerEvent: {}
+[41.755326] (-) TimerEvent: {}
+[41.855739] (-) TimerEvent: {}
+[41.956138] (-) TimerEvent: {}
+[42.056529] (-) TimerEvent: {}
+[42.156962] (-) TimerEvent: {}
+[42.257387] (-) TimerEvent: {}
+[42.357721] (-) TimerEvent: {}
+[42.458033] (-) TimerEvent: {}
+[42.558429] (-) TimerEvent: {}
+[42.658833] (-) TimerEvent: {}
+[42.759236] (-) TimerEvent: {}
+[42.859688] (-) TimerEvent: {}
+[42.960117] (-) TimerEvent: {}
+[43.060523] (-) TimerEvent: {}
+[43.160968] (-) TimerEvent: {}
+[43.261347] (-) TimerEvent: {}
+[43.361740] (-) TimerEvent: {}
+[43.462107] (-) TimerEvent: {}
+[43.562531] (-) TimerEvent: {}
+[43.662990] (-) TimerEvent: {}
+[43.763391] (-) TimerEvent: {}
+[43.863813] (-) TimerEvent: {}
+[43.964222] (-) TimerEvent: {}
+[44.064630] (-) TimerEvent: {}
+[44.165047] (-) TimerEvent: {}
+[44.265445] (-) TimerEvent: {}
+[44.365868] (-) TimerEvent: {}
+[44.466251] (-) TimerEvent: {}
+[44.556078] (agv_warehouse) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable frontier_explorer_node\x1b[0m\n'}
+[44.566353] (-) TimerEvent: {}
+[44.666702] (-) TimerEvent: {}
+[44.767115] (-) TimerEvent: {}
+[44.867551] (-) TimerEvent: {}
+[44.968039] (-) TimerEvent: {}
+[45.068473] (-) TimerEvent: {}
+[45.168832] (-) TimerEvent: {}
+[45.269309] (-) TimerEvent: {}
+[45.369740] (-) TimerEvent: {}
+[45.470125] (-) TimerEvent: {}
+[45.517483] (agv_warehouse) StderrLine: {'line': b"/usr/bin/ld: CMakeFiles/frontier_explorer_node.dir/src/agv_backend/exploration/frontier_explorer_node.cpp.o: in function `rclcpp::Service<agv_warehouse::srv::StartExploration>::Service(std::shared_ptr<rcl_node_s>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, rclcpp::AnyServiceCallback<agv_warehouse::srv::StartExploration>, rcl_service_options_s&)':\n"}
+[45.517933] (agv_warehouse) StderrLine: {'line': b"frontier_explorer_node.cpp:(.text._ZN6rclcpp7ServiceIN13agv_warehouse3srv16StartExplorationEEC2ESt10shared_ptrI10rcl_node_sERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEENS_18AnyServiceCallbackIS3_EER21rcl_service_options_s[_ZN6rclcpp7ServiceIN13agv_warehouse3srv16StartExplorationEEC5ESt10shared_ptrI10rcl_node_sERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEENS_18AnyServiceCallbackIS3_EER21rcl_service_options_s]+0xce): undefined reference to `rosidl_service_type_support_t const* rosidl_typesupport_cpp::get_service_type_support_handle<agv_warehouse::srv::StartExploration>()'\n"}
+[45.570254] (-) TimerEvent: {}
+[45.595837] (agv_warehouse) StderrLine: {'line': b'collect2: error: ld returned 1 exit status\n'}
+[45.600537] (agv_warehouse) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/frontier_explorer_node.dir/build.make:232: frontier_explorer_node] Error 1\n'}
+[45.600986] (agv_warehouse) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:630: CMakeFiles/frontier_explorer_node.dir/all] Error 2\n'}
+[45.601598] (agv_warehouse) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[45.606695] (agv_warehouse) CommandEnded: {'returncode': 2}
+[45.616163] (agv_warehouse) JobEnded: {'identifier': 'agv_warehouse', 'rc': 2}
+[45.617894] (-) EventReactorShutdown: {}

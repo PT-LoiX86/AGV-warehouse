@@ -1,0 +1,189 @@
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:56:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kagv_warehouse[m[K’ was not declared in this scope
+   56 |   rclcpp::Service<[01;31m[Kagv_warehouse[m[K::srv::StartExploration>::SharedPtr start_srv_;
+      |                   [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:56:55:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   56 |   rclcpp::Service<agv_warehouse::srv::StartExploration[01;31m[K>[m[K::SharedPtr start_srv_;
+      |                                                       [01;31m[K^[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:56:58:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+   56 |   rclcpp::Service<agv_warehouse::srv::StartExploration>::[01;31m[KSharedPtr[m[K start_srv_;
+      |                                                          [01;31m[K^~~~~~~~~[m[K
+      |                                                                   [32m[K;[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:56:68:[m[K [01;31m[Kerror: [m[K‘[01m[Kstart_srv_[m[K’ does not name a type
+   56 |   rclcpp::Service<agv_warehouse::srv::StartExploration>::SharedPtr [01;31m[Kstart_srv_[m[K;
+      |                                                                    [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:57:36:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat32[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+   57 |   rclcpp::Publisher<std_msgs::msg::[01;31m[KFloat32[m[K>::SharedPtr progress_pub_;
+      |                                    [01;31m[K^~~~~~~[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:57:43:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   57 |   rclcpp::Publisher<std_msgs::msg::Float32[01;31m[K>[m[K::SharedPtr progress_pub_;
+      |                                           [01;31m[K^[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:57:46:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+   57 |   rclcpp::Publisher<std_msgs::msg::Float32>::[01;31m[KSharedPtr[m[K progress_pub_;
+      |                                              [01;31m[K^~~~~~~~~[m[K
+      |                                                       [32m[K;[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:57:46:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kint FrontierExplorerNode::SharedPtr[m[K’
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:56:58:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kint FrontierExplorerNode::SharedPtr[m[K’
+   56 |   rclcpp::Service<agv_warehouse::srv::StartExploration>::[01;36m[KSharedPtr[m[K start_srv_;
+      |                                                          [01;36m[K^~~~~~~~~[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:57:56:[m[K [01;31m[Kerror: [m[K‘[01m[Kprogress_pub_[m[K’ does not name a type
+   57 |   rclcpp::Publisher<std_msgs::msg::Float32>::SharedPtr [01;31m[Kprogress_pub_[m[K;
+      |                                                        [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:363:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kagv_warehouse[m[K’ was not declared in this scope
+  363 |   const std::shared_ptr<[01;31m[Kagv_warehouse[m[K::srv::StartExploration::Request> /*req*/,
+      |                         [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:363:70:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  363 |   const std::shared_ptr<agv_warehouse::srv::StartExploration::Request[01;31m[K>[m[K /*req*/,
+      |                                                                      [01;31m[K^[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:363:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kagv_warehouse[m[K’ was not declared in this scope
+  363 |   const std::shared_ptr<[01;31m[Kagv_warehouse[m[K::srv::StartExploration::Request> /*req*/,
+      |                         [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:363:70:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  363 |   const std::shared_ptr<agv_warehouse::srv::StartExploration::Request[01;31m[K>[m[K /*req*/,
+      |                                                                      [01;31m[K^[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:363:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kagv_warehouse[m[K’ was not declared in this scope
+  363 |   const std::shared_ptr<[01;31m[Kagv_warehouse[m[K::srv::StartExploration::Request> /*req*/,
+      |                         [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:363:70:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  363 |   const std::shared_ptr<agv_warehouse::srv::StartExploration::Request[01;31m[K>[m[K /*req*/,
+      |                                                                      [01;31m[K^[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:363:9:[m[K [01;31m[Kerror: [m[Kinvalid template-id
+  363 |   const [01;31m[Kstd[m[K::shared_ptr<agv_warehouse::srv::StartExploration::Request> /*req*/,
+      |         [01;31m[K^~~[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:363:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kagv_warehouse[m[K’ has not been declared
+  363 |   const std::shared_ptr<[01;31m[Kagv_warehouse[m[K::srv::StartExploration::Request> /*req*/,
+      |                         [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:363:3:[m[K [01;31m[Kerror: [m[Kmissing template argument list after ‘[01m[Kstd::shared_ptr[m[K’; template placeholder not permitted in parameter
+  363 |   [01;31m[Kconst[m[K std::shared_ptr<agv_warehouse::srv::StartExploration::Request> /*req*/,
+      |   [01;31m[K^~~~~[m[K
+      |        [32m[K<>[m[K
+In file included from [01m[K/usr/include/c++/13/bits/shared_ptr.h:53[m[K,
+                 from [01m[K/usr/include/c++/13/memory:80[m[K,
+                 from [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:1[m[K:
+[01m[K/usr/include/c++/13/bits/shared_ptr_base.h:395:11:[m[K [01;36m[Knote: [m[K‘[01m[Ktemplate<class _Tp> class std::shared_ptr[m[K’ declared here
+  395 |     class [01;36m[Kshared_ptr[m[K;
+      |           [01;36m[K^~~~~~~~~~[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:364:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kagv_warehouse[m[K’ was not declared in this scope
+  364 |   std::shared_ptr<[01;31m[Kagv_warehouse[m[K::srv::StartExploration::Response> res)
+      |                   [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:364:65:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  364 |   std::shared_ptr<agv_warehouse::srv::StartExploration::Response[01;31m[K>[m[K res)
+      |                                                                 [01;31m[K^[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:364:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kagv_warehouse[m[K’ was not declared in this scope
+  364 |   std::shared_ptr<[01;31m[Kagv_warehouse[m[K::srv::StartExploration::Response> res)
+      |                   [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:364:65:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  364 |   std::shared_ptr<agv_warehouse::srv::StartExploration::Response[01;31m[K>[m[K res)
+      |                                                                 [01;31m[K^[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:364:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kagv_warehouse[m[K’ was not declared in this scope
+  364 |   std::shared_ptr<[01;31m[Kagv_warehouse[m[K::srv::StartExploration::Response> res)
+      |                   [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:364:65:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  364 |   std::shared_ptr<agv_warehouse::srv::StartExploration::Response[01;31m[K>[m[K res)
+      |                                                                 [01;31m[K^[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:364:3:[m[K [01;31m[Kerror: [m[Kinvalid template-id
+  364 |   [01;31m[Kstd[m[K::shared_ptr<agv_warehouse::srv::StartExploration::Response> res)
+      |   [01;31m[K^~~[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:364:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kagv_warehouse[m[K’ has not been declared
+  364 |   std::shared_ptr<[01;31m[Kagv_warehouse[m[K::srv::StartExploration::Response> res)
+      |                   [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:364:3:[m[K [01;31m[Kerror: [m[Kmissing template argument list after ‘[01m[Kstd::shared_ptr[m[K’; template placeholder not permitted in parameter
+  364 |   [01;31m[Kstd[m[K::shared_ptr<agv_warehouse::srv::StartExploration::Response> res)
+      |   [01;31m[K^~~[m[K
+      |      [32m[K<>[m[K
+[01m[K/usr/include/c++/13/bits/shared_ptr_base.h:395:11:[m[K [01;36m[Knote: [m[K‘[01m[Ktemplate<class _Tp> class std::shared_ptr[m[K’ declared here
+  395 |     class [01;36m[Kshared_ptr[m[K;
+      |           [01;36m[K^~~~~~~~~~[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:[m[K In constructor ‘[01m[KFrontierExplorerNode::[01;32m[KFrontierExplorerNode[m[K()[m[K’:
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:41:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kstart_srv_[m[K’ was not declared in this scope
+   41 |     [01;31m[Kstart_srv_[m[K = this->create_service<agv_warehouse::srv::StartExploration>(
+      |     [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:41:39:[m[K [01;31m[Kerror: [m[K‘[01m[Kagv_warehouse[m[K’ was not declared in this scope
+   41 |     start_srv_ = this->create_service<[01;31m[Kagv_warehouse[m[K::srv::StartExploration>(
+      |                                       [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:41:24:[m[K [01;31m[Kerror: [m[Kparse error in template argument list
+   41 |     start_srv_ = this->[01;31m[Kcreate_service<agv_warehouse::srv::StartExploration>[m[K(
+      |                        [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:41:76:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KFrontierExplorerNode::create_service<<expression error> >(const char [18], std::_Bind_helper<false, void (FrontierExplorerNode::*)(...), FrontierExplorerNode*, const std::_Placeholder<1>&, const std::_Placeholder<2>&>::type)[m[K’
+   41 |     start_srv_ = [01;31m[Kthis->create_service<agv_warehouse::srv::StartExploration>([m[K
+      |                  [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+   42 | [01;31m[K      "start_exploration",[m[K
+      |       [01;31m[K~~~~~~~~~~~~~~~~~~~~[m[K                                                  
+   43 | [01;31m[K      std::bind(&FrontierExplorerNode::handleStartExploration, this,[m[K
+      |       [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K        
+   44 | [01;31m[K                std::placeholders::_1, std::placeholders::_2))[m[K;
+      |                 [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K              
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:172[m[K,
+                 from [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:9[m[K:
+[01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:302:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class ServiceT, class CallbackT> typename rclcpp::Service<ServiceT>::SharedPtr rclcpp::Node::[01;32m[Kcreate_service[m[K(const std::string&, CallbackT&&, const rmw_qos_profile_t&, rclcpp::CallbackGroup::SharedPtr)[m[K’
+  302 |   [01;36m[Kcreate_service[m[K(
+      |   [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:302:3:[m[K [01;36m[Knote: [m[K  candidate expects 3 arguments, 2 provided
+[01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:318:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class ServiceT, class CallbackT> typename rclcpp::Service<ServiceT>::SharedPtr rclcpp::Node::[01;32m[Kcreate_service[m[K(const std::string&, CallbackT&&, const rclcpp::QoS&, rclcpp::CallbackGroup::SharedPtr)[m[K’
+  318 |   [01;36m[Kcreate_service[m[K(
+      |   [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:318:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:41:76:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   41 |     start_srv_ = [01;31m[Kthis->create_service<agv_warehouse::srv::StartExploration>([m[K
+      |                  [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+   42 | [01;31m[K      "start_exploration",[m[K
+      |       [01;31m[K~~~~~~~~~~~~~~~~~~~~[m[K                                                  
+   43 | [01;31m[K      std::bind(&FrontierExplorerNode::handleStartExploration, this,[m[K
+      |       [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K        
+   44 | [01;31m[K                std::placeholders::_1, std::placeholders::_2))[m[K;
+      |                 [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K              
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:46:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kprogress_pub_[m[K’ was not declared in this scope
+   46 |     [01;31m[Kprogress_pub_[m[K = this->create_publisher<std_msgs::msg::Float32>(
+      |     [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:46:59:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat32[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+   46 |     progress_pub_ = this->create_publisher<std_msgs::msg::[01;31m[KFloat32[m[K>(
+      |                                                           [01;31m[K^~~~~~~[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:46:67:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KFrontierExplorerNode::create_publisher<<expression error> >(const char [28], int)[m[K’
+   46 |     progress_pub_ = [01;31m[Kthis->create_publisher<std_msgs::msg::Float32>([m[K
+      |                     [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+   47 | [01;31m[K      "/frontier_explorer/progress", 10)[m[K;
+      |       [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K                           
+[01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:197:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class AllocatorT, class PublisherT> std::shared_ptr<PublisherT> rclcpp::Node::[01;32m[Kcreate_publisher[m[K(const std::string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)[m[K’
+  197 |   [01;36m[Kcreate_publisher[m[K(
+      |   [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:197:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:46:67:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   46 |     progress_pub_ = [01;31m[Kthis->create_publisher<std_msgs::msg::Float32>([m[K
+      |                     [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+   47 | [01;31m[K      "/frontier_explorer/progress", 10)[m[K;
+      |       [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K                           
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:[m[K In member function ‘[01m[Kvoid FrontierExplorerNode::[01;32m[KmapCallback[m[K(nav_msgs::msg::OccupancyGrid_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:153:20:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat32[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+  153 |     std_msgs::msg::[01;31m[KFloat32[m[K prog_msg;
+      |                    [01;31m[K^~~~~~~[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:154:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kprog_msg[m[K’ was not declared in this scope
+  154 |     [01;31m[Kprog_msg[m[K.data = progress;
+      |     [01;31m[K^~~~~~~~[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:155:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kprogress_pub_[m[K’ was not declared in this scope; did you mean ‘[01m[Kprogress[m[K’?
+  155 |     [01;31m[Kprogress_pub_[m[K->publish(prog_msg);
+      |     [01;31m[K^~~~~~~~~~~~~[m[K
+      |     [32m[Kprogress[m[K
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K:
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:[m[K In member function ‘[01m[Kvoid FrontierExplorerNode::[01;32m[KdetectFrontiers[m[K(const nav_msgs::msg::OccupancyGrid&)[m[K’:
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:314:19:[m[K [01;35m[Kwarning: [m[Ktoo many arguments for format [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat-extra-args-Wformat-extra-args]8;;[m[K]
+  314 |                   [01;35m[K"Closest frontier (%.2f, %.2f) is too close (%.2f m). "[m[K
+      |                   [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+  315 | [01;35m[K                  "Not sending new goal."[m[K,
+      |                   [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:[m[K In member function ‘[01m[Kvoid FrontierExplorerNode::[01;32m[KhandleStartExploration[m[K(...)[m[K’:
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:367:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kres[m[K’ was not declared in this scope
+  367 |       [01;31m[Kres[m[K->started = false;
+      |       [01;31m[K^~~[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:393:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kres[m[K’ was not declared in this scope
+  393 |       [01;31m[Kres[m[K->started = false;
+      |       [01;31m[K^~~[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:410:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kres[m[K’ was not declared in this scope
+  410 |     [01;31m[Kres[m[K->started = true;
+      |     [01;31m[K^~~[m[K
+gmake[2]: *** [CMakeFiles/frontier_explorer_node.dir/build.make:76: CMakeFiles/frontier_explorer_node.dir/src/agv_backend/exploration/frontier_explorer_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:629: CMakeFiles/frontier_explorer_node.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake: *** [Makefile:146: all] Error 2

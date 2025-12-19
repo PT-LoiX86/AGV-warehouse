@@ -1,0 +1,393 @@
+[0.000000] (-) TimerEvent: {}
+[0.000479] (-) JobUnselected: {'identifier': 'turtlebot3'}
+[0.000585] (-) JobUnselected: {'identifier': 'turtlebot3_bringup'}
+[0.000812] (-) JobUnselected: {'identifier': 'turtlebot3_cartographer'}
+[0.000873] (-) JobUnselected: {'identifier': 'turtlebot3_description'}
+[0.000929] (-) JobUnselected: {'identifier': 'turtlebot3_example'}
+[0.000985] (-) JobUnselected: {'identifier': 'turtlebot3_fake_node'}
+[0.001034] (-) JobUnselected: {'identifier': 'turtlebot3_gazebo'}
+[0.001082] (-) JobUnselected: {'identifier': 'turtlebot3_msgs'}
+[0.001142] (-) JobUnselected: {'identifier': 'turtlebot3_navigation2'}
+[0.001411] (-) JobUnselected: {'identifier': 'turtlebot3_node'}
+[0.001518] (-) JobUnselected: {'identifier': 'turtlebot3_simulations'}
+[0.001612] (-) JobUnselected: {'identifier': 'turtlebot3_teleop'}
+[0.001736] (agv_warehouse) JobQueued: {'identifier': 'agv_warehouse', 'dependencies': OrderedDict()}
+[0.001815] (agv_warehouse) JobStarted: {'identifier': 'agv_warehouse'}
+[0.015445] (agv_warehouse) JobProgress: {'identifier': 'agv_warehouse', 'progress': 'cmake'}
+[0.016451] (agv_warehouse) JobProgress: {'identifier': 'agv_warehouse', 'progress': 'build'}
+[0.017304] (agv_warehouse) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse', '--', '-j8', '-l8'], 'cwd': '/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'LANGUAGE': 'en_US', 'USER': 'loipt', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_msgs/lib:/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/loipt', 'OLDPWD': '/home/loipt/Projects/University/AGV', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'appmenu-gtk-module:gail:atk-bridge', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'SYSTEMD_EXEC_PID': '2534', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'UBUNTU_MENUPROXY': '1', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/loipt/Projects/University/AGV/workspace/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'loipt', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'SESSION_MANAGER': 'local/LoiPT-Ubuntu:@/tmp/.ICE-unix/2349,unix/LoiPT-Ubuntu:/tmp/.ICE-unix/2349', 'GDM_LANG': 'en_US', 'GTK3_MODULES': 'xapp-gtk3-module', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/4791b133_86a8_4124_b683_2db7ed47adfc', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/home/loipt/.Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.113', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/loipt', 'AMENT_PREFIX_PATH': '/home/loipt/Projects/University/AGV/workspace/install/turtlebot3:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_teleop:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_simulations:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_bringup:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_node:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_navigation2:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_fake_node:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_example:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_msgs:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_gazebo:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_description:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_cartographer:/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse', 'TURTLEBOT3_MODEL': 'burger', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/home/loipt/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_teleop/lib/python3.12/site-packages:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_example/lib/python3.12/site-packages:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_msgs/lib/python3.12/site-packages:/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/loipt/Projects/University/AGV/workspace/install/turtlebot3:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_simulations:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_bringup:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_node:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_navigation2:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_fake_node:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_msgs:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_gazebo:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_description:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_cartographer:/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_teleop:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_example:/opt/ros/jazzy'}), 'shell': False}
+[0.099081] (-) TimerEvent: {}
+[0.124881] (agv_warehouse) StdoutLine: {'line': b'[  1%] Built target agv_warehouse__rosidl_generator_type_description\n'}
+[0.140423] (agv_warehouse) StdoutLine: {'line': b'[  4%] Built target map_exporter_node\n'}
+[0.146894] (agv_warehouse) StdoutLine: {'line': b'[  4%] Built target ament_cmake_python_copy_agv_warehouse\n'}
+[0.149456] (agv_warehouse) StdoutLine: {'line': b'[  8%] Built target robot_pose_publisher\n'}
+[0.161140] (agv_warehouse) StdoutLine: {'line': b'[  9%] Built target agv_warehouse__cpp\n'}
+[0.163562] (agv_warehouse) StdoutLine: {'line': b'[ 27%] Built target agv_warehouse__rosidl_generator_c\n'}
+[0.199201] (-) TimerEvent: {}
+[0.210950] (agv_warehouse) StdoutLine: {'line': b'[ 43%] Built target agv_warehouse__rosidl_typesupport_introspection_cpp\n'}
+[0.211326] (agv_warehouse) StdoutLine: {'line': b'[ 43%] Built target agv_warehouse__rosidl_typesupport_c\n'}
+[0.212413] (agv_warehouse) StdoutLine: {'line': b'[ 54%] Built target agv_warehouse__rosidl_typesupport_cpp\n'}
+[0.212858] (agv_warehouse) StdoutLine: {'line': b'[ 59%] Built target agv_warehouse__rosidl_typesupport_introspection_c\n'}
+[0.216996] (agv_warehouse) StdoutLine: {'line': b'[ 67%] Built target agv_warehouse__rosidl_typesupport_fastrtps_c\n'}
+[0.223958] (agv_warehouse) StdoutLine: {'line': b'[ 75%] Built target agv_warehouse__rosidl_typesupport_fastrtps_cpp\n'}
+[0.262550] (agv_warehouse) StdoutLine: {'line': b'[ 79%] Built target go_to_point_node\n'}
+[0.262865] (agv_warehouse) StdoutLine: {'line': b'[ 79%] Built target agv_warehouse\n'}
+[0.272218] (agv_warehouse) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding CXX object CMakeFiles/frontier_explorer_node.dir/src/agv_backend/exploration/frontier_explorer_node.cpp.o\x1b[0m\n'}
+[0.299301] (-) TimerEvent: {}
+[0.307856] (agv_warehouse) StdoutLine: {'line': b'[ 82%] Built target agv_warehouse__py\n'}
+[0.350503] (agv_warehouse) StdoutLine: {'line': b'[ 88%] Built target agv_warehouse__rosidl_generator_py\n'}
+[0.393283] (agv_warehouse) StdoutLine: {'line': b'[ 91%] Built target agv_warehouse_s__rosidl_typesupport_c\n'}
+[0.393751] (agv_warehouse) StdoutLine: {'line': b'[ 95%] Built target agv_warehouse_s__rosidl_typesupport_introspection_c\n'}
+[0.393994] (agv_warehouse) StdoutLine: {'line': b'[ 98%] Built target agv_warehouse_s__rosidl_typesupport_fastrtps_c\n'}
+[0.399396] (-) TimerEvent: {}
+[0.499674] (-) TimerEvent: {}
+[0.519320] (agv_warehouse) StdoutLine: {'line': b'running egg_info\n'}
+[0.549272] (agv_warehouse) StdoutLine: {'line': b'writing agv_warehouse.egg-info/PKG-INFO\n'}
+[0.549545] (agv_warehouse) StdoutLine: {'line': b'writing dependency_links to agv_warehouse.egg-info/dependency_links.txt\n'}
+[0.549760] (agv_warehouse) StdoutLine: {'line': b'writing top-level names to agv_warehouse.egg-info/top_level.txt\n'}
+[0.599778] (-) TimerEvent: {}
+[0.638504] (agv_warehouse) StdoutLine: {'line': b"reading manifest file 'agv_warehouse.egg-info/SOURCES.txt'\n"}
+[0.639268] (agv_warehouse) StdoutLine: {'line': b"writing manifest file 'agv_warehouse.egg-info/SOURCES.txt'\n"}
+[0.696387] (agv_warehouse) StdoutLine: {'line': b'[ 98%] Built target ament_cmake_python_build_agv_warehouse_egg\n'}
+[0.699865] (-) TimerEvent: {}
+[0.800165] (-) TimerEvent: {}
+[0.900502] (-) TimerEvent: {}
+[1.000959] (-) TimerEvent: {}
+[1.101315] (-) TimerEvent: {}
+[1.201650] (-) TimerEvent: {}
+[1.302007] (-) TimerEvent: {}
+[1.402451] (-) TimerEvent: {}
+[1.502834] (-) TimerEvent: {}
+[1.603237] (-) TimerEvent: {}
+[1.703637] (-) TimerEvent: {}
+[1.804040] (-) TimerEvent: {}
+[1.904488] (-) TimerEvent: {}
+[2.004876] (-) TimerEvent: {}
+[2.105281] (-) TimerEvent: {}
+[2.205692] (-) TimerEvent: {}
+[2.306076] (-) TimerEvent: {}
+[2.406625] (-) TimerEvent: {}
+[2.507033] (-) TimerEvent: {}
+[2.607440] (-) TimerEvent: {}
+[2.707835] (-) TimerEvent: {}
+[2.808260] (-) TimerEvent: {}
+[2.908650] (-) TimerEvent: {}
+[3.009079] (-) TimerEvent: {}
+[3.109515] (-) TimerEvent: {}
+[3.209904] (-) TimerEvent: {}
+[3.310318] (-) TimerEvent: {}
+[3.410730] (-) TimerEvent: {}
+[3.511188] (-) TimerEvent: {}
+[3.611584] (-) TimerEvent: {}
+[3.712004] (-) TimerEvent: {}
+[3.812452] (-) TimerEvent: {}
+[3.912867] (-) TimerEvent: {}
+[4.013288] (-) TimerEvent: {}
+[4.113676] (-) TimerEvent: {}
+[4.214085] (-) TimerEvent: {}
+[4.314509] (-) TimerEvent: {}
+[4.414926] (-) TimerEvent: {}
+[4.515366] (-) TimerEvent: {}
+[4.615771] (-) TimerEvent: {}
+[4.716220] (-) TimerEvent: {}
+[4.816639] (-) TimerEvent: {}
+[4.917016] (-) TimerEvent: {}
+[5.017477] (-) TimerEvent: {}
+[5.117853] (-) TimerEvent: {}
+[5.218272] (-) TimerEvent: {}
+[5.318687] (-) TimerEvent: {}
+[5.419092] (-) TimerEvent: {}
+[5.519515] (-) TimerEvent: {}
+[5.619898] (-) TimerEvent: {}
+[5.720509] (-) TimerEvent: {}
+[5.820970] (-) TimerEvent: {}
+[5.921399] (-) TimerEvent: {}
+[6.021801] (-) TimerEvent: {}
+[6.122234] (-) TimerEvent: {}
+[6.222638] (-) TimerEvent: {}
+[6.323041] (-) TimerEvent: {}
+[6.423570] (-) TimerEvent: {}
+[6.523984] (-) TimerEvent: {}
+[6.624386] (-) TimerEvent: {}
+[6.724765] (-) TimerEvent: {}
+[6.825131] (-) TimerEvent: {}
+[6.925449] (-) TimerEvent: {}
+[7.025848] (-) TimerEvent: {}
+[7.126262] (-) TimerEvent: {}
+[7.226670] (-) TimerEvent: {}
+[7.327130] (-) TimerEvent: {}
+[7.427588] (-) TimerEvent: {}
+[7.528227] (-) TimerEvent: {}
+[7.628833] (-) TimerEvent: {}
+[7.729251] (-) TimerEvent: {}
+[7.829632] (-) TimerEvent: {}
+[7.930244] (-) TimerEvent: {}
+[8.030656] (-) TimerEvent: {}
+[8.131066] (-) TimerEvent: {}
+[8.231474] (-) TimerEvent: {}
+[8.331875] (-) TimerEvent: {}
+[8.432295] (-) TimerEvent: {}
+[8.532697] (-) TimerEvent: {}
+[8.633072] (-) TimerEvent: {}
+[8.733489] (-) TimerEvent: {}
+[8.833885] (-) TimerEvent: {}
+[8.934282] (-) TimerEvent: {}
+[9.034689] (-) TimerEvent: {}
+[9.135100] (-) TimerEvent: {}
+[9.235528] (-) TimerEvent: {}
+[9.335914] (-) TimerEvent: {}
+[9.436365] (-) TimerEvent: {}
+[9.536770] (-) TimerEvent: {}
+[9.637219] (-) TimerEvent: {}
+[9.737649] (-) TimerEvent: {}
+[9.838065] (-) TimerEvent: {}
+[9.938491] (-) TimerEvent: {}
+[10.038899] (-) TimerEvent: {}
+[10.139301] (-) TimerEvent: {}
+[10.239715] (-) TimerEvent: {}
+[10.340127] (-) TimerEvent: {}
+[10.440535] (-) TimerEvent: {}
+[10.540964] (-) TimerEvent: {}
+[10.641395] (-) TimerEvent: {}
+[10.741814] (-) TimerEvent: {}
+[10.842241] (-) TimerEvent: {}
+[10.942666] (-) TimerEvent: {}
+[11.043089] (-) TimerEvent: {}
+[11.143567] (-) TimerEvent: {}
+[11.243984] (-) TimerEvent: {}
+[11.344448] (-) TimerEvent: {}
+[11.444866] (-) TimerEvent: {}
+[11.545274] (-) TimerEvent: {}
+[11.645677] (-) TimerEvent: {}
+[11.746077] (-) TimerEvent: {}
+[11.846510] (-) TimerEvent: {}
+[11.946907] (-) TimerEvent: {}
+[12.047298] (-) TimerEvent: {}
+[12.147700] (-) TimerEvent: {}
+[12.248097] (-) TimerEvent: {}
+[12.348531] (-) TimerEvent: {}
+[12.448931] (-) TimerEvent: {}
+[12.549329] (-) TimerEvent: {}
+[12.649727] (-) TimerEvent: {}
+[12.750149] (-) TimerEvent: {}
+[12.850566] (-) TimerEvent: {}
+[12.950961] (-) TimerEvent: {}
+[13.051394] (-) TimerEvent: {}
+[13.151778] (-) TimerEvent: {}
+[13.252212] (-) TimerEvent: {}
+[13.352625] (-) TimerEvent: {}
+[13.453033] (-) TimerEvent: {}
+[13.553474] (-) TimerEvent: {}
+[13.653859] (-) TimerEvent: {}
+[13.754483] (-) TimerEvent: {}
+[13.855102] (-) TimerEvent: {}
+[13.955521] (-) TimerEvent: {}
+[14.056117] (-) TimerEvent: {}
+[14.156548] (-) TimerEvent: {}
+[14.256958] (-) TimerEvent: {}
+[14.357408] (-) TimerEvent: {}
+[14.457828] (-) TimerEvent: {}
+[14.558450] (-) TimerEvent: {}
+[14.658888] (-) TimerEvent: {}
+[14.749606] (agv_warehouse) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable frontier_explorer_node\x1b[0m\n'}
+[14.758986] (-) TimerEvent: {}
+[14.859396] (-) TimerEvent: {}
+[14.959806] (-) TimerEvent: {}
+[15.060452] (-) TimerEvent: {}
+[15.160923] (-) TimerEvent: {}
+[15.261345] (-) TimerEvent: {}
+[15.361786] (-) TimerEvent: {}
+[15.462264] (-) TimerEvent: {}
+[15.562719] (-) TimerEvent: {}
+[15.663136] (-) TimerEvent: {}
+[15.742189] (agv_warehouse) StdoutLine: {'line': b'[100%] Built target frontier_explorer_node\n'}
+[15.763288] (-) TimerEvent: {}
+[15.773580] (agv_warehouse) CommandEnded: {'returncode': 0}
+[15.774520] (agv_warehouse) JobProgress: {'identifier': 'agv_warehouse', 'progress': 'install'}
+[15.790671] (agv_warehouse) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse'], 'cwd': '/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'LANGUAGE': 'en_US', 'USER': 'loipt', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_msgs/lib:/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/loipt', 'OLDPWD': '/home/loipt/Projects/University/AGV', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'appmenu-gtk-module:gail:atk-bridge', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'SYSTEMD_EXEC_PID': '2534', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'UBUNTU_MENUPROXY': '1', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/loipt/Projects/University/AGV/workspace/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'loipt', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'SESSION_MANAGER': 'local/LoiPT-Ubuntu:@/tmp/.ICE-unix/2349,unix/LoiPT-Ubuntu:/tmp/.ICE-unix/2349', 'GDM_LANG': 'en_US', 'GTK3_MODULES': 'xapp-gtk3-module', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/4791b133_86a8_4124_b683_2db7ed47adfc', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/home/loipt/.Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.113', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/loipt', 'AMENT_PREFIX_PATH': '/home/loipt/Projects/University/AGV/workspace/install/turtlebot3:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_teleop:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_simulations:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_bringup:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_node:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_navigation2:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_fake_node:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_example:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_msgs:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_gazebo:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_description:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_cartographer:/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse', 'TURTLEBOT3_MODEL': 'burger', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/home/loipt/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_teleop/lib/python3.12/site-packages:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_example/lib/python3.12/site-packages:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_msgs/lib/python3.12/site-packages:/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/loipt/Projects/University/AGV/workspace/install/turtlebot3:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_simulations:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_bringup:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_node:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_navigation2:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_fake_node:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_msgs:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_gazebo:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_description:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_cartographer:/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_teleop:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_example:/opt/ros/jazzy'}), 'shell': False}
+[15.811144] (agv_warehouse) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[15.811671] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/ament_index/resource_index/rosidl_interfaces/agv_warehouse\n'}
+[15.811910] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/srv/GoToPoint.json\n'}
+[15.812307] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/srv/ExportMap.json\n'}
+[15.812649] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/srv/StartExploration.json\n'}
+[15.812974] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse\n'}
+[15.813266] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv\n'}
+[15.813559] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/go_to_point.h\n'}
+[15.813848] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/start_exploration.h\n'}
+[15.814062] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/export_map.h\n'}
+[15.814451] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail\n'}
+[15.814708] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/start_exploration__type_support.h\n'}
+[15.814921] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/go_to_point__functions.c\n'}
+[15.815294] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/export_map__functions.c\n'}
+[15.815556] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/export_map__functions.h\n'}
+[15.815770] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/export_map__struct.h\n'}
+[15.816112] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/go_to_point__description.c\n'}
+[15.816415] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/start_exploration__functions.h\n'}
+[15.816683] (agv_warehouse) StdoutLine: {'line': b'-- Installing: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/go_to_point__type_support.c\n'}
+[15.816952] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/start_exploration__struct.h\n'}
+[15.817239] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/go_to_point__functions.h\n'}
+[15.817507] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/export_map__description.c\n'}
+[15.817867] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/start_exploration__functions.c\n'}
+[15.818084] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/go_to_point__type_support.h\n'}
+[15.818373] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/export_map__type_support.h\n'}
+[15.818653] (agv_warehouse) StdoutLine: {'line': b'-- Installing: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/start_exploration__type_support.c\n'}
+[15.818959] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/start_exploration__description.c\n'}
+[15.819286] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/go_to_point__struct.h\n'}
+[15.819523] (agv_warehouse) StdoutLine: {'line': b'-- Installing: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/export_map__type_support.c\n'}
+[15.819858] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/msg\n'}
+[15.820117] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/msg/rosidl_generator_c__visibility_control.h\n'}
+[15.820457] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/environment/library_path.sh\n'}
+[15.820670] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/environment/library_path.dsv\n'}
+[15.820891] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/libagv_warehouse__rosidl_generator_c.so\n'}
+[15.821097] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse\n'}
+[15.821344] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv\n'}
+[15.821553] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail\n'}
+[15.821755] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/start_exploration__rosidl_typesupport_fastrtps_c.h\n'}
+[15.821958] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/export_map__rosidl_typesupport_fastrtps_c.h\n'}
+[15.822182] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/go_to_point__rosidl_typesupport_fastrtps_c.h\n'}
+[15.822415] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/msg\n'}
+[15.822622] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[15.822825] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/libagv_warehouse__rosidl_typesupport_fastrtps_c.so\n'}
+[15.823028] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse\n'}
+[15.823257] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv\n'}
+[15.823479] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/export_map.hpp\n'}
+[15.823726] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/go_to_point.hpp\n'}
+[15.823927] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/start_exploration.hpp\n'}
+[15.824130] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail\n'}
+[15.824381] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/export_map__struct.hpp\n'}
+[15.824592] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/start_exploration__struct.hpp\n'}
+[15.824797] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/start_exploration__traits.hpp\n'}
+[15.825025] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/export_map__builder.hpp\n'}
+[15.825285] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/go_to_point__traits.hpp\n'}
+[15.825505] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/start_exploration__builder.hpp\n'}
+[15.825705] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/export_map__traits.hpp\n'}
+[15.825904] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/go_to_point__type_support.hpp\n'}
+[15.826103] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/start_exploration__type_support.hpp\n'}
+[15.826351] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/go_to_point__builder.hpp\n'}
+[15.826582] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/export_map__type_support.hpp\n'}
+[15.826786] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/go_to_point__struct.hpp\n'}
+[15.826987] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/msg\n'}
+[15.827216] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[15.827439] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse\n'}
+[15.827641] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv\n'}
+[15.827843] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail\n'}
+[15.828066] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/dds_fastrtps\n'}
+[15.828306] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/export_map__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[15.828523] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/go_to_point__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[15.828726] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/start_exploration__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[15.828925] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/msg\n'}
+[15.829125] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[15.829379] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/libagv_warehouse__rosidl_typesupport_fastrtps_cpp.so\n'}
+[15.829622] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse\n'}
+[15.829824] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv\n'}
+[15.830026] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail\n'}
+[15.830259] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/start_exploration__rosidl_typesupport_introspection_c.h\n'}
+[15.830483] (agv_warehouse) StdoutLine: {'line': b'-- Installing: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/go_to_point__type_support.c\n'}
+[15.830685] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/go_to_point__rosidl_typesupport_introspection_c.h\n'}
+[15.830886] (agv_warehouse) StdoutLine: {'line': b'-- Installing: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/start_exploration__type_support.c\n'}
+[15.831087] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/export_map__rosidl_typesupport_introspection_c.h\n'}
+[15.831334] (agv_warehouse) StdoutLine: {'line': b'-- Installing: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/export_map__type_support.c\n'}
+[15.831543] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/msg\n'}
+[15.831743] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[15.831986] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/libagv_warehouse__rosidl_typesupport_introspection_c.so\n'}
+[15.832231] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/libagv_warehouse__rosidl_typesupport_c.so\n'}
+[15.832450] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse\n'}
+[15.832650] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv\n'}
+[15.832848] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail\n'}
+[15.833046] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/start_exploration__type_support.cpp\n'}
+[15.833298] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/go_to_point__rosidl_typesupport_introspection_cpp.hpp\n'}
+[15.833513] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/export_map__type_support.cpp\n'}
+[15.833714] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/start_exploration__rosidl_typesupport_introspection_cpp.hpp\n'}
+[15.833913] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/export_map__rosidl_typesupport_introspection_cpp.hpp\n'}
+[15.834115] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/include/agv_warehouse/agv_warehouse/srv/detail/go_to_point__type_support.cpp\n'}
+[15.834355] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/libagv_warehouse__rosidl_typesupport_introspection_cpp.so\n'}
+[15.834564] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/libagv_warehouse__rosidl_typesupport_cpp.so\n'}
+[15.834765] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/environment/pythonpath.sh\n'}
+[15.834963] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/environment/pythonpath.dsv\n'}
+[15.835184] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/python3.12/site-packages/agv_warehouse-0.0.0-py3.12.egg-info\n'}
+[15.835449] (agv_warehouse) StdoutLine: {'line': b'-- Installing: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/python3.12/site-packages/agv_warehouse-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[15.835651] (agv_warehouse) StdoutLine: {'line': b'-- Installing: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/python3.12/site-packages/agv_warehouse-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[15.835854] (agv_warehouse) StdoutLine: {'line': b'-- Installing: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/python3.12/site-packages/agv_warehouse-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[15.836056] (agv_warehouse) StdoutLine: {'line': b'-- Installing: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/python3.12/site-packages/agv_warehouse-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[15.836292] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/python3.12/site-packages/agv_warehouse\n'}
+[15.836525] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/python3.12/site-packages/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[15.836727] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/python3.12/site-packages/agv_warehouse/srv\n'}
+[15.836927] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/python3.12/site-packages/agv_warehouse/srv/__init__.py\n'}
+[15.837125] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/python3.12/site-packages/agv_warehouse/srv/_start_exploration.py\n'}
+[15.837376] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/python3.12/site-packages/agv_warehouse/srv/_export_map.py\n'}
+[15.837602] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/python3.12/site-packages/agv_warehouse/srv/_go_to_point.py\n'}
+[15.837808] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/python3.12/site-packages/agv_warehouse/srv/_start_exploration_s.c\n'}
+[15.838010] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/python3.12/site-packages/agv_warehouse/srv/_export_map_s.c\n'}
+[15.838246] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/python3.12/site-packages/agv_warehouse/srv/_go_to_point_s.c\n'}
+[15.838468] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/python3.12/site-packages/agv_warehouse/__init__.py\n'}
+[15.838669] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/python3.12/site-packages/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_c.c\n'}
+[15.838871] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/python3.12/site-packages/agv_warehouse/agv_warehouse_s__rosidl_typesupport_c.so\n'}
+[15.839072] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/python3.12/site-packages/agv_warehouse/agv_warehouse_s__rosidl_typesupport_fastrtps_c.so\n'}
+[15.839319] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/python3.12/site-packages/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[15.839530] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/python3.12/site-packages/agv_warehouse/agv_warehouse_s__rosidl_typesupport_introspection_c.so\n'}
+[15.863374] (-) TimerEvent: {}
+[15.865241] (agv_warehouse) StdoutLine: {'line': b"Listing '/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/python3.12/site-packages/agv_warehouse'...\n"}
+[15.865545] (agv_warehouse) StdoutLine: {'line': b"Listing '/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/python3.12/site-packages/agv_warehouse/srv'...\n"}
+[15.874365] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/python3.12/site-packages/agv_warehouse/agv_warehouse_s__rosidl_typesupport_fastrtps_c.so\n'}
+[15.874886] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/python3.12/site-packages/agv_warehouse/agv_warehouse_s__rosidl_typesupport_introspection_c.so\n'}
+[15.875479] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/python3.12/site-packages/agv_warehouse/agv_warehouse_s__rosidl_typesupport_c.so\n'}
+[15.876031] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/libagv_warehouse__rosidl_generator_py.so\n'}
+[15.876364] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/srv/GoToPoint.idl\n'}
+[15.876520] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/srv/ExportMap.idl\n'}
+[15.876654] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/srv/StartExploration.idl\n'}
+[15.876796] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/srv/GoToPoint.srv\n'}
+[15.877179] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/srv/ExportMap.srv\n'}
+[15.877489] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/srv/StartExploration.srv\n'}
+[15.877877] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse//launch\n'}
+[15.878133] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse//launch/tb3_slam.launch.py\n'}
+[15.878431] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse//launch/tb3_all.launch.py\n'}
+[15.878676] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse//launch/frontier_explorer.launch.py\n'}
+[15.878938] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse//config\n'}
+[15.879252] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse//config/slam_toolbox_tb3.yaml\n'}
+[15.879529] (agv_warehouse) StdoutLine: {'line': b'-- Installing: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/agv_warehouse/frontier_explorer_node\n'}
+[15.889220] (agv_warehouse) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/agv_warehouse/frontier_explorer_node" to ""\n'}
+[15.889576] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/agv_warehouse/map_exporter_node\n'}
+[15.889852] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/agv_warehouse/robot_pose_publisher\n'}
+[15.890169] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/agv_warehouse/go_to_point_node\n'}
+[15.890508] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/ament_index/resource_index/package_run_dependencies/agv_warehouse\n'}
+[15.890764] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/ament_index/resource_index/parent_prefix_path/agv_warehouse\n'}
+[15.891009] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/environment/ament_prefix_path.sh\n'}
+[15.891409] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/environment/ament_prefix_path.dsv\n'}
+[15.891715] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/environment/path.sh\n'}
+[15.891954] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/environment/path.dsv\n'}
+[15.892305] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/local_setup.bash\n'}
+[15.892573] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/local_setup.sh\n'}
+[15.892818] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/local_setup.zsh\n'}
+[15.893070] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/local_setup.dsv\n'}
+[15.893392] (agv_warehouse) StdoutLine: {'line': b'-- Installing: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/package.dsv\n'}
+[15.893616] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/ament_index/resource_index/packages/agv_warehouse\n'}
+[15.893826] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/cmake/export_agv_warehouse__rosidl_generator_cExport.cmake\n'}
+[15.894040] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/cmake/export_agv_warehouse__rosidl_generator_cExport-noconfig.cmake\n'}
+[15.894403] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/cmake/export_agv_warehouse__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[15.894658] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/cmake/export_agv_warehouse__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[15.894863] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/cmake/export_agv_warehouse__rosidl_generator_cppExport.cmake\n'}
+[15.895065] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/cmake/export_agv_warehouse__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[15.895316] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/cmake/export_agv_warehouse__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[15.895534] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/cmake/agv_warehouse__rosidl_typesupport_introspection_cExport.cmake\n'}
+[15.895817] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/cmake/agv_warehouse__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[15.896044] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/cmake/agv_warehouse__rosidl_typesupport_cExport.cmake\n'}
+[15.896317] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/cmake/agv_warehouse__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[15.896546] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/cmake/agv_warehouse__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[15.896903] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/cmake/agv_warehouse__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[15.897121] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/cmake/agv_warehouse__rosidl_typesupport_cppExport.cmake\n'}
+[15.897572] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/cmake/agv_warehouse__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[15.897810] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/cmake/export_agv_warehouse__rosidl_generator_pyExport.cmake\n'}
+[15.898026] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/cmake/export_agv_warehouse__rosidl_generator_pyExport-noconfig.cmake\n'}
+[15.898422] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/cmake/rosidl_cmake-extras.cmake\n'}
+[15.898549] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[15.898642] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[15.898732] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[15.898823] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[15.898911] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[15.899000] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[15.899087] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/cmake/agv_warehouseConfig.cmake\n'}
+[15.899188] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/cmake/agv_warehouseConfig-version.cmake\n'}
+[15.899285] (agv_warehouse) StdoutLine: {'line': b'-- Up-to-date: /home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share/agv_warehouse/package.xml\n'}
+[15.899916] (agv_warehouse) CommandEnded: {'returncode': 0}
+[15.955549] (agv_warehouse) JobEnded: {'identifier': 'agv_warehouse', 'rc': 0}
+[15.956915] (-) EventReactorShutdown: {}

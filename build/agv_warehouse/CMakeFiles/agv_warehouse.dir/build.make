@@ -67,6 +67,8 @@ include CMakeFiles/agv_warehouse.dir/compiler_depend.make
 include CMakeFiles/agv_warehouse.dir/progress.make
 
 CMakeFiles/agv_warehouse: /home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/srv/GoToPoint.srv
+CMakeFiles/agv_warehouse: /home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/srv/ExportMap.srv
+CMakeFiles/agv_warehouse: /home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/srv/StartExploration.srv
 CMakeFiles/agv_warehouse: /opt/ros/jazzy/share/builtin_interfaces/msg/Duration.idl
 CMakeFiles/agv_warehouse: /opt/ros/jazzy/share/builtin_interfaces/msg/Time.idl
 CMakeFiles/agv_warehouse: /opt/ros/jazzy/share/service_msgs/msg/ServiceEventInfo.idl

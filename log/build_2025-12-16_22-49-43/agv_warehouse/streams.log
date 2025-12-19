@@ -1,0 +1,184 @@
+[0.018s] Invoking command in '/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_teleop:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/loipt/Projects/University/AGV/workspace/src/agv_warehouse -DCMAKE_INSTALL_PREFIX=/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse
+[0.149s] -- The C compiler identification is GNU 13.3.0
+[0.251s] -- The CXX compiler identification is GNU 13.3.0
+[0.277s] -- Detecting C compiler ABI info
+[0.452s] -- Detecting C compiler ABI info - done
+[0.465s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.465s] -- Detecting C compile features
+[0.466s] -- Detecting C compile features - done
+[0.494s] -- Detecting CXX compiler ABI info
+[0.680s] -- Detecting CXX compiler ABI info - done
+[0.716s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.717s] -- Detecting CXX compile features
+[0.718s] -- Detecting CXX compile features - done
+[0.736s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.022s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.273s] -- Found rclcpp: 28.1.13 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.370s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.402s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.440s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.479s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.640s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.649s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.923s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.968s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[2.012s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.154s] -- Found nav_msgs: 5.3.6 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[2.256s] -- Found tf2: 0.36.16 (/opt/ros/jazzy/share/tf2/cmake)
+[2.268s] -- Found tf2_ros: 0.36.14 (/opt/ros/jazzy/share/tf2_ros/cmake)
+[2.498s] -- Found tf2_geometry_msgs: 0.36.16 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)
+[2.538s] -- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[2.540s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[2.540s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[2.549s] -- Found slam_toolbox: 2.8.3 (/opt/ros/jazzy/share/slam_toolbox/cmake)
+[2.940s] -- Setting OGRE_DIR to: '/opt/ros/jazzy/share/rviz_ogre_vendor/cmake/../../../opt/rviz_ogre_vendor/lib/OGRE/cmake'
+[2.942s] -- Found OGRE
+[2.942s] --   static     : OFF
+[2.942s] --   components : MeshLodGenerator;Overlay;Paging;Property;RTShaderSystem;Terrain;Volume
+[2.943s] --   plugins    : Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+[2.943s] --   media      : /opt/ros/jazzy/opt/rviz_ogre_vendor/share/OGRE/Media
+[2.943s] -- OGRE_LIBRARIES: OgreMeshLodGenerator;OgreOverlay;OgrePaging;OgreProperty;OgreRTShaderSystem;OgreTerrain;OgreVolume;OgreMain
+[2.943s] -- OGRE_LIBRARY_DIRS: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib
+[2.944s] -- OGRE_PLUGINS: Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+[2.944s] -- OGRE_PLUGIN_DIR: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/OGRE
+[2.944s] -- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_RELEASE: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+[2.944s] -- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_DEBUG: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+[2.945s] -- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_RELEASE: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/libOgreMain.so
+[2.945s] -- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_DEBUG: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/libOgreMain.so
+[2.999s] -- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.3")  
+[3.022s] -- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so   
+[3.496s] -- Found X11: /usr/include   
+[3.497s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so
+[3.685s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so - found
+[3.686s] -- Looking for gethostbyname
+[3.871s] -- Looking for gethostbyname - found
+[3.871s] -- Looking for connect
+[4.053s] -- Looking for connect - found
+[4.054s] -- Looking for remove
+[4.246s] -- Looking for remove - found
+[4.246s] -- Looking for shmat
+[4.438s] -- Looking for shmat - found
+[4.438s] -- Looking for IceConnectionNumber in ICE
+[4.636s] -- Looking for IceConnectionNumber in ICE - found
+[4.700s] -- Setting yaml-cpp_DIR to: '/opt/ros/jazzy/share/yaml_cpp_vendor/cmake/../../../opt/yaml_cpp_vendor/share/cmake/yaml-cpp'
+[4.913s] -- Found nav2_msgs: 1.3.10 (/opt/ros/jazzy/share/nav2_msgs/cmake)
+[5.056s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[5.096s] -- Found rosidl_adapter: 4.6.6 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[6.196s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[7.545s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[8.064s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[8.090s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[8.365s] -- Found PythonExtra: /usr/bin/python3  
+[9.141s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[9.255s] -- Configuring done (9.2s)
+[9.361s] -- Generating done (0.1s)
+[9.391s] -- Build files have been written to: /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse
+[9.428s] Invoked command in '/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_teleop:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/loipt/Projects/University/AGV/workspace/src/agv_warehouse -DCMAKE_INSTALL_PREFIX=/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse
+[9.431s] Invoking command in '/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_teleop:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse -- -j8 -l8
+[9.536s] [  1%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[9.538s] [  3%] [32mBuilding CXX object CMakeFiles/robot_pose_publisher.dir/src/agv_backend/mapping/robot_pose_publisher.cpp.o[0m
+[9.541s] [  4%] [32mBuilding CXX object CMakeFiles/map_exporter_node.dir/src/agv_backend/mapping/map_exporter_node.cpp.o[0m
+[9.553s] [  4%] Built target ament_cmake_python_copy_agv_warehouse
+[9.924s] [  4%] Built target agv_warehouse__rosidl_generator_type_description
+[9.943s] [  6%] [34m[1mGenerating C code for ROS interfaces[0m
+[9.967s] [  8%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[9.980s] running egg_info
+[9.982s] creating agv_warehouse.egg-info
+[10.038s] writing agv_warehouse.egg-info/PKG-INFO
+[10.038s] writing dependency_links to agv_warehouse.egg-info/dependency_links.txt
+[10.039s] writing top-level names to agv_warehouse.egg-info/top_level.txt
+[10.039s] writing manifest file 'agv_warehouse.egg-info/SOURCES.txt'
+[11.216s] reading manifest file 'agv_warehouse.egg-info/SOURCES.txt'
+[11.230s] writing manifest file 'agv_warehouse.egg-info/SOURCES.txt'
+[11.786s] [  8%] Built target ament_cmake_python_build_agv_warehouse_egg
+[17.904s] [  8%] Built target agv_warehouse__cpp
+[18.155s] [  9%] [32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/export_map__description.c.o[0m
+[18.155s] [ 11%] [32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/go_to_point__functions.c.o[0m
+[18.157s] [ 12%] [32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/export_map__type_support.c.o[0m
+[18.159s] [ 14%] [32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/export_map__functions.c.o[0m
+[18.159s] [ 16%] [32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/go_to_point__description.c.o[0m
+[18.166s] [ 17%] [32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/go_to_point__type_support.c.o[0m
+[18.256s] [ 19%] [32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/start_exploration__description.c.o[0m
+[18.270s] [ 20%] [32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/start_exploration__functions.c.o[0m
+[18.301s] [ 22%] [32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/start_exploration__type_support.c.o[0m
+[18.434s] [ 24%] [32m[1mLinking C shared library libagv_warehouse__rosidl_generator_c.so[0m
+[18.528s] [ 24%] Built target agv_warehouse__rosidl_generator_c
+[18.555s] [ 27%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[18.555s] [ 27%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[18.555s] [ 29%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[18.562s] [ 30%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[18.562s] [ 32%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[18.576s] [ 33%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[19.549s] [ 35%] [32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_c.dir/rosidl_typesupport_c/agv_warehouse/srv/go_to_point__type_support.cpp.o[0m
+[19.687s] [ 37%] [32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_c.dir/rosidl_typesupport_c/agv_warehouse/srv/export_map__type_support.cpp.o[0m
+[19.699s] [ 38%] [32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/agv_warehouse/srv/go_to_point__type_support.cpp.o[0m
+[19.821s] [ 40%] [32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_c.dir/rosidl_typesupport_c/agv_warehouse/srv/start_exploration__type_support.cpp.o[0m
+[19.827s] [ 41%] [32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/go_to_point__type_support.cpp.o[0m
+[19.977s] [ 43%] [32m[1mLinking CXX shared library libagv_warehouse__rosidl_typesupport_c.so[0m
+[19.991s] [ 45%] [32mBuilding C object CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/agv_warehouse/srv/detail/go_to_point__type_support.c.o[0m
+[20.125s] [ 46%] [32mBuilding C object CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/agv_warehouse/srv/detail/export_map__type_support.c.o[0m
+[20.207s] [ 46%] Built target agv_warehouse__rosidl_typesupport_c
+[20.234s] [ 48%] [32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/agv_warehouse/srv/detail/go_to_point__type_support_c.cpp.o[0m
+[20.245s] [ 50%] [32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/export_map__type_support.cpp.o[0m
+[20.262s] [ 51%] [32mBuilding C object CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/agv_warehouse/srv/detail/start_exploration__type_support.c.o[0m
+[20.328s] [ 53%] [32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/agv_warehouse/srv/detail/dds_fastrtps/go_to_point__type_support.cpp.o[0m
+[20.401s] [ 54%] [32m[1mLinking C shared library libagv_warehouse__rosidl_typesupport_introspection_c.so[0m
+[20.509s] [ 54%] Built target agv_warehouse__rosidl_typesupport_introspection_c
+[20.543s] [ 56%] [32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/agv_warehouse/srv/detail/export_map__type_support_c.cpp.o[0m
+[20.675s] [ 58%] [32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/agv_warehouse/srv/export_map__type_support.cpp.o[0m
+[20.903s] [ 59%] [32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/agv_warehouse/srv/detail/start_exploration__type_support_c.cpp.o[0m
+[21.552s] [ 61%] [32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/start_exploration__type_support.cpp.o[0m
+[21.671s] [ 62%] [32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/agv_warehouse/srv/detail/dds_fastrtps/export_map__type_support.cpp.o[0m
+[21.777s] [ 64%] [32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/agv_warehouse/srv/start_exploration__type_support.cpp.o[0m
+[21.876s] [ 66%] [32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/agv_warehouse/srv/detail/dds_fastrtps/start_exploration__type_support.cpp.o[0m
+[22.437s] [ 67%] [32m[1mLinking CXX shared library libagv_warehouse__rosidl_typesupport_fastrtps_c.so[0m
+[22.708s] [ 67%] Built target agv_warehouse__rosidl_typesupport_fastrtps_c
+[22.725s] [ 69%] [32m[1mLinking CXX shared library libagv_warehouse__rosidl_typesupport_cpp.so[0m
+[22.748s] [ 70%] [32m[1mLinking CXX shared library libagv_warehouse__rosidl_typesupport_introspection_cpp.so[0m
+[22.989s] [ 70%] Built target agv_warehouse__rosidl_typesupport_cpp
+[23.017s] [ 70%] Built target agv_warehouse__rosidl_typesupport_introspection_cpp
+[23.051s] [ 72%] [32mBuilding CXX object CMakeFiles/frontier_explorer_node.dir/src/agv_backend/exploration/frontier_explorer_node.cpp.o[0m
+[23.055s] [ 74%] [32mBuilding CXX object CMakeFiles/go_to_point_node.dir/src/agv_backend/controlling/go_to_point_node.cpp.o[0m
+[23.370s] [ 75%] [32m[1mLinking CXX shared library libagv_warehouse__rosidl_typesupport_fastrtps_cpp.so[0m
+[23.558s] [ 75%] Built target agv_warehouse__rosidl_typesupport_fastrtps_cpp
+[23.600s] [ 75%] Built target agv_warehouse
+[23.646s] [ 77%] [34m[1mGenerating Python code for ROS interfaces[0m
+[24.689s] [ 79%] [32m[1mLinking CXX executable map_exporter_node[0m
+[25.145s] [ 79%] Built target map_exporter_node
+[25.177s] [ 79%] Built target agv_warehouse__py
+[25.222s] [ 80%] [32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_py.dir/rosidl_generator_py/agv_warehouse/srv/_go_to_point_s.c.o[0m
+[25.224s] [ 82%] [32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_py.dir/rosidl_generator_py/agv_warehouse/srv/_start_exploration_s.c.o[0m
+[25.249s] [ 83%] [32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_py.dir/rosidl_generator_py/agv_warehouse/srv/_export_map_s.c.o[0m
+[25.702s] [ 85%] [32m[1mLinking C shared library libagv_warehouse__rosidl_generator_py.so[0m
+[25.817s] [ 85%] Built target agv_warehouse__rosidl_generator_py
+[25.873s] [ 87%] [32mBuilding C object CMakeFiles/agv_warehouse_s__rosidl_typesupport_c.dir/rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_c.c.o[0m
+[25.874s] [ 88%] [32mBuilding C object CMakeFiles/agv_warehouse_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[25.874s] [ 90%] [32mBuilding C object CMakeFiles/agv_warehouse_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[26.194s] [ 91%] [32m[1mLinking C shared module rosidl_generator_py/agv_warehouse/agv_warehouse_s__rosidl_typesupport_c.so[0m
+[26.199s] [ 93%] [32m[1mLinking C shared module rosidl_generator_py/agv_warehouse/agv_warehouse_s__rosidl_typesupport_introspection_c.so[0m
+[26.207s] [ 95%] [32m[1mLinking C shared module rosidl_generator_py/agv_warehouse/agv_warehouse_s__rosidl_typesupport_fastrtps_c.so[0m
+[26.276s] [ 95%] Built target agv_warehouse_s__rosidl_typesupport_c
+[26.282s] [ 95%] Built target agv_warehouse_s__rosidl_typesupport_introspection_c
+[26.290s] [ 95%] Built target agv_warehouse_s__rosidl_typesupport_fastrtps_c
+[28.086s] [ 96%] [32m[1mLinking CXX executable robot_pose_publisher[0m
+[28.230s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[28.230s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+[28.230s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+[28.231s]                  from [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:9[m[K:
+[28.231s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:[m[K In member function ‘[01m[Kvoid FrontierExplorerNode::[01;32m[KdetectFrontiers[m[K(const nav_msgs::msg::OccupancyGrid&)[m[K’:
+[28.231s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:319:19:[m[K [01;35m[Kwarning: [m[Ktoo many arguments for format [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat-extra-args-Wformat-extra-args]8;;[m[K]
+[28.231s]   319 |                   [01;35m[K"Closest frontier (%.2f, %.2f) is too close (%.2f m). "[m[K
+[28.231s]       |                   [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[28.231s]   320 | [01;35m[K                  "Not sending new goal."[m[K,
+[28.232s]       |                   [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[28.628s] [ 96%] Built target robot_pose_publisher
+[38.002s] [ 98%] [32m[1mLinking CXX executable go_to_point_node[0m
+[38.759s] [ 98%] Built target go_to_point_node
+[44.555s] [100%] [32m[1mLinking CXX executable frontier_explorer_node[0m
+[45.516s] /usr/bin/ld: CMakeFiles/frontier_explorer_node.dir/src/agv_backend/exploration/frontier_explorer_node.cpp.o: in function `rclcpp::Service<agv_warehouse::srv::StartExploration>::Service(std::shared_ptr<rcl_node_s>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, rclcpp::AnyServiceCallback<agv_warehouse::srv::StartExploration>, rcl_service_options_s&)':
+[45.517s] frontier_explorer_node.cpp:(.text._ZN6rclcpp7ServiceIN13agv_warehouse3srv16StartExplorationEEC2ESt10shared_ptrI10rcl_node_sERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEENS_18AnyServiceCallbackIS3_EER21rcl_service_options_s[_ZN6rclcpp7ServiceIN13agv_warehouse3srv16StartExplorationEEC5ESt10shared_ptrI10rcl_node_sERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEENS_18AnyServiceCallbackIS3_EER21rcl_service_options_s]+0xce): undefined reference to `rosidl_service_type_support_t const* rosidl_typesupport_cpp::get_service_type_support_handle<agv_warehouse::srv::StartExploration>()'
+[45.595s] collect2: error: ld returned 1 exit status
+[45.599s] gmake[2]: *** [CMakeFiles/frontier_explorer_node.dir/build.make:232: frontier_explorer_node] Error 1
+[45.600s] gmake[1]: *** [CMakeFiles/Makefile2:630: CMakeFiles/frontier_explorer_node.dir/all] Error 2
+[45.600s] gmake: *** [Makefile:146: all] Error 2
+[45.606s] Invoked command in '/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_teleop:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse -- -j8 -l8

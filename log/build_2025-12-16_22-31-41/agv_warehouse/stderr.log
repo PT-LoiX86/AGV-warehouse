@@ -1,0 +1,8 @@
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:22:10:[m[K [01;31m[Kfatal error: [m[Kagv_warehouse/srv/start_exploration.hpp: No such file or directory
+   22 | #include [01;31m[K"agv_warehouse/srv/start_exploration.hpp"[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/frontier_explorer_node.dir/build.make:76: CMakeFiles/frontier_explorer_node.dir/src/agv_backend/exploration/frontier_explorer_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:629: CMakeFiles/frontier_explorer_node.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake: *** [Makefile:146: all] Error 2

@@ -1,2 +1,6 @@
+srv/ExportMap.idl
+srv/ExportMap.srv
 srv/GoToPoint.idl
 srv/GoToPoint.srv
+srv/StartExploration.idl
+srv/StartExploration.srv

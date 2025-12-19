@@ -3,6 +3,12 @@
 
 CMakeFiles/frontier_explorer_node.dir/src/agv_backend/exploration/frontier_explorer_node.cpp.o
  /home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp
+ /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_generator_cpp/agv_warehouse/msg/rosidl_generator_cpp__visibility_control.hpp
+ /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_generator_cpp/agv_warehouse/srv/detail/start_exploration__builder.hpp
+ /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_generator_cpp/agv_warehouse/srv/detail/start_exploration__struct.hpp
+ /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_generator_cpp/agv_warehouse/srv/detail/start_exploration__traits.hpp
+ /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_generator_cpp/agv_warehouse/srv/detail/start_exploration__type_support.hpp
+ /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_generator_cpp/agv_warehouse/srv/start_exploration.hpp
  /opt/ros/jazzy/include/action_msgs/action_msgs/msg/detail/goal_info__builder.hpp
  /opt/ros/jazzy/include/action_msgs/action_msgs/msg/detail/goal_info__functions.h
  /opt/ros/jazzy/include/action_msgs/action_msgs/msg/detail/goal_info__struct.h
@@ -552,8 +558,19 @@ CMakeFiles/frontier_explorer_node.dir/src/agv_backend/exploration/frontier_explo
  /opt/ros/jazzy/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_point__traits.hpp
  /opt/ros/jazzy/include/statistics_msgs/statistics_msgs/msg/metrics_message.hpp
  /opt/ros/jazzy/include/statistics_msgs/statistics_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+ /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/float32__builder.hpp
+ /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/float32__struct.hpp
+ /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/float32__traits.hpp
+ /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/float32__type_support.hpp
  /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/header__struct.hpp
  /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/header__traits.hpp
+ /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/string__builder.hpp
+ /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/string__struct.hpp
+ /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/string__traits.hpp
+ /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/string__type_support.hpp
+ /opt/ros/jazzy/include/std_msgs/std_msgs/msg/float32.hpp
+ /opt/ros/jazzy/include/std_msgs/std_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+ /opt/ros/jazzy/include/std_msgs/std_msgs/msg/string.hpp
  /opt/ros/jazzy/include/tf2/tf2/LinearMath/Matrix3x3.hpp
  /opt/ros/jazzy/include/tf2/tf2/LinearMath/MinMax.hpp
  /opt/ros/jazzy/include/tf2/tf2/LinearMath/QuadWord.hpp

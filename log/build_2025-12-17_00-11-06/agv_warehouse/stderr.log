@@ -1,0 +1,9 @@
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:159:3:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K{[m[K’ token
+  159 |   [01;31m[K{[m[K
+      |   [01;31m[K^[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:415:3:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K{[m[K’ token
+  415 |   [01;31m[K{[m[K
+      |   [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/frontier_explorer_node.dir/build.make:76: CMakeFiles/frontier_explorer_node.dir/src/agv_backend/exploration/frontier_explorer_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:631: CMakeFiles/frontier_explorer_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

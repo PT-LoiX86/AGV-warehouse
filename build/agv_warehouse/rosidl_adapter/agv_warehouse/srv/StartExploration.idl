@@ -1,0 +1,25 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from agv_warehouse/srv/StartExploration.srv
+// generated code does not contain a copyright notice
+
+
+module agv_warehouse {
+  module srv {
+    struct StartExploration_Request {
+      uint8 structure_needs_at_least_one_member;
+    };
+    struct StartExploration_Response {
+      @verbatim (language="comment", text=
+        "true if exploration (re)started")
+      boolean started;
+
+      @verbatim (language="comment", text=
+        "0–100 approximate coverage")
+      float progress;
+
+      @verbatim (language="comment", text=
+        "human-readable status")
+      string message;
+    };
+  };
+};

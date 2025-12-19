@@ -1,0 +1,36 @@
+[  1%] Built target agv_warehouse__rosidl_generator_type_description
+[  4%] Built target map_exporter_node
+[  8%] Built target robot_pose_publisher
+[  8%] Built target ament_cmake_python_copy_agv_warehouse
+[  9%] Built target agv_warehouse__cpp
+[ 27%] Built target agv_warehouse__rosidl_generator_c
+[ 35%] Built target agv_warehouse__rosidl_typesupport_fastrtps_c
+[ 43%] Built target agv_warehouse__rosidl_typesupport_introspection_c
+[ 51%] Built target agv_warehouse__rosidl_typesupport_cpp
+[ 59%] Built target agv_warehouse__rosidl_typesupport_c
+[ 67%] Built target agv_warehouse__rosidl_typesupport_fastrtps_cpp
+[ 75%] Built target agv_warehouse__rosidl_typesupport_introspection_cpp
+[ 75%] Built target agv_warehouse
+[ 80%] Built target go_to_point_node
+[ 80%] [32mBuilding CXX object CMakeFiles/frontier_explorer_node.dir/src/agv_backend/exploration/frontier_explorer_node.cpp.o[0m
+[ 82%] Built target agv_warehouse__py
+[ 88%] Built target agv_warehouse__rosidl_generator_py
+[ 91%] Built target agv_warehouse_s__rosidl_typesupport_c
+[ 95%] Built target agv_warehouse_s__rosidl_typesupport_introspection_c
+[ 98%] Built target agv_warehouse_s__rosidl_typesupport_fastrtps_c
+running egg_info
+writing agv_warehouse.egg-info/PKG-INFO
+writing dependency_links to agv_warehouse.egg-info/dependency_links.txt
+writing top-level names to agv_warehouse.egg-info/top_level.txt
+reading manifest file 'agv_warehouse.egg-info/SOURCES.txt'
+writing manifest file 'agv_warehouse.egg-info/SOURCES.txt'
+[ 98%] Built target ament_cmake_python_build_agv_warehouse_egg
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:159:3:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K{[m[K’ token
+  159 |   [01;31m[K{[m[K
+      |   [01;31m[K^[m[K
+[01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:415:3:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K{[m[K’ token
+  415 |   [01;31m[K{[m[K
+      |   [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/frontier_explorer_node.dir/build.make:76: CMakeFiles/frontier_explorer_node.dir/src/agv_backend/exploration/frontier_explorer_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:631: CMakeFiles/frontier_explorer_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,589 @@
+[0.000000] (-) TimerEvent: {}
+[0.000887] (-) JobUnselected: {'identifier': 'turtlebot3'}
+[0.000948] (-) JobUnselected: {'identifier': 'turtlebot3_bringup'}
+[0.000974] (-) JobUnselected: {'identifier': 'turtlebot3_cartographer'}
+[0.000997] (-) JobUnselected: {'identifier': 'turtlebot3_description'}
+[0.001018] (-) JobUnselected: {'identifier': 'turtlebot3_example'}
+[0.001039] (-) JobUnselected: {'identifier': 'turtlebot3_fake_node'}
+[0.001058] (-) JobUnselected: {'identifier': 'turtlebot3_gazebo'}
+[0.001078] (-) JobUnselected: {'identifier': 'turtlebot3_msgs'}
+[0.001098] (-) JobUnselected: {'identifier': 'turtlebot3_navigation2'}
+[0.001117] (-) JobUnselected: {'identifier': 'turtlebot3_node'}
+[0.001136] (-) JobUnselected: {'identifier': 'turtlebot3_simulations'}
+[0.001156] (-) JobUnselected: {'identifier': 'turtlebot3_teleop'}
+[0.001180] (agv_warehouse) JobQueued: {'identifier': 'agv_warehouse', 'dependencies': OrderedDict()}
+[0.001205] (agv_warehouse) JobStarted: {'identifier': 'agv_warehouse'}
+[0.016715] (agv_warehouse) JobProgress: {'identifier': 'agv_warehouse', 'progress': 'cmake'}
+[0.017840] (agv_warehouse) JobProgress: {'identifier': 'agv_warehouse', 'progress': 'build'}
+[0.018760] (agv_warehouse) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse', '--', '-j8', '-l8'], 'cwd': '/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'LANGUAGE': 'en_US', 'USER': 'loipt', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'ROS_PACKAGE_PATH': '/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share:/home/loipt/Projects/University/AGV/workspace/install/warehouse_agv/share', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_msgs/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/loipt', 'OLDPWD': '/home/loipt/Projects/University/AGV/workspace', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'appmenu-gtk-module:gail:atk-bridge', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'SYSTEMD_EXEC_PID': '2546', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'UBUNTU_MENUPROXY': '1', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/loipt/Projects/University/AGV/workspace/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'loipt', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/x86_64-linux-gnu/pkgconfig:/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/pkgconfig:/home/loipt/Projects/University/AGV/workspace/install/warehouse_agv/lib/x86_64-linux-gnu/pkgconfig:/home/loipt/Projects/University/AGV/workspace/install/warehouse_agv/lib/pkgconfig', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'SESSION_MANAGER': 'local/LoiPT-Ubuntu:@/tmp/.ICE-unix/2359,unix/LoiPT-Ubuntu:/tmp/.ICE-unix/2359', 'GDM_LANG': 'en_US', 'GTK3_MODULES': 'xapp-gtk3-module', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/556982ac_8129_435f_82de_57a0cfa3b79b', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/home/loipt/.Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.167', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/loipt', 'AMENT_PREFIX_PATH': '/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_teleop:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_simulations:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_bringup:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_node:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_navigation2:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_fake_node:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_example:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_msgs:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_gazebo:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_description:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_cartographer:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse', 'TURTLEBOT3_MODEL': 'burger', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/home/loipt/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/python3.12/site-packages:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_teleop/lib/python3.12/site-packages:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_example/lib/python3.12/site-packages:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse:/home/loipt/Projects/University/AGV/workspace/install/warehouse_agv:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_simulations:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_bringup:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_node:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_navigation2:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_fake_node:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_msgs:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_gazebo:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_description:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_cartographer:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_teleop:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_example:/opt/ros/jazzy'}), 'shell': False}
+[0.072189] (agv_warehouse) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.099599] (-) TimerEvent: {}
+[0.200114] (-) TimerEvent: {}
+[0.255934] (agv_warehouse) StdoutLine: {'line': b'-- Found rclcpp: 28.1.13 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[0.300249] (-) TimerEvent: {}
+[0.310223] (agv_warehouse) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[0.323153] (agv_warehouse) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[0.339963] (agv_warehouse) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.359774] (agv_warehouse) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.400389] (-) TimerEvent: {}
+[0.445883] (agv_warehouse) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[0.448331] (agv_warehouse) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.500494] (-) TimerEvent: {}
+[0.553762] (agv_warehouse) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.600628] (-) TimerEvent: {}
+[0.643944] (agv_warehouse) StdoutLine: {'line': b'-- Found nav_msgs: 5.3.6 (/opt/ros/jazzy/share/nav_msgs/cmake)\n'}
+[0.700764] (-) TimerEvent: {}
+[0.727360] (agv_warehouse) StdoutLine: {'line': b'-- Found tf2: 0.36.16 (/opt/ros/jazzy/share/tf2/cmake)\n'}
+[0.732529] (agv_warehouse) StdoutLine: {'line': b'-- Found tf2_ros: 0.36.14 (/opt/ros/jazzy/share/tf2_ros/cmake)\n'}
+[0.800884] (-) TimerEvent: {}
+[0.887974] (agv_warehouse) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.36.16 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)\n'}
+[0.893285] (agv_warehouse) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)\n'}
+[0.895555] (agv_warehouse) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[0.898359] (agv_warehouse) StdoutLine: {'line': b'-- Found slam_toolbox: 2.8.3 (/opt/ros/jazzy/share/slam_toolbox/cmake)\n'}
+[0.900991] (-) TimerEvent: {}
+[1.001368] (-) TimerEvent: {}
+[1.101784] (-) TimerEvent: {}
+[1.186896] (agv_warehouse) StdoutLine: {'line': b"-- Setting OGRE_DIR to: '/opt/ros/jazzy/share/rviz_ogre_vendor/cmake/../../../opt/rviz_ogre_vendor/lib/OGRE/cmake'\n"}
+[1.188672] (agv_warehouse) StdoutLine: {'line': b'-- Found OGRE\n'}
+[1.189086] (agv_warehouse) StdoutLine: {'line': b'--   static     : OFF\n'}
+[1.189373] (agv_warehouse) StdoutLine: {'line': b'--   components : MeshLodGenerator;Overlay;Paging;Property;RTShaderSystem;Terrain;Volume\n'}
+[1.189641] (agv_warehouse) StdoutLine: {'line': b'--   plugins    : Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI\n'}
+[1.189989] (agv_warehouse) StdoutLine: {'line': b'--   media      : /opt/ros/jazzy/opt/rviz_ogre_vendor/share/OGRE/Media\n'}
+[1.190221] (agv_warehouse) StdoutLine: {'line': b'-- OGRE_LIBRARIES: OgreMeshLodGenerator;OgreOverlay;OgrePaging;OgreProperty;OgreRTShaderSystem;OgreTerrain;OgreVolume;OgreMain\n'}
+[1.190439] (agv_warehouse) StdoutLine: {'line': b'-- OGRE_LIBRARY_DIRS: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib\n'}
+[1.190710] (agv_warehouse) StdoutLine: {'line': b'-- OGRE_PLUGINS: Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI\n'}
+[1.191091] (agv_warehouse) StdoutLine: {'line': b'-- OGRE_PLUGIN_DIR: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/OGRE\n'}
+[1.191301] (agv_warehouse) StdoutLine: {'line': b'-- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_RELEASE: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/libOgreOverlay.so\n'}
+[1.191503] (agv_warehouse) StdoutLine: {'line': b'-- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_DEBUG: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/libOgreOverlay.so\n'}
+[1.191776] (agv_warehouse) StdoutLine: {'line': b'-- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_RELEASE: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/libOgreMain.so\n'}
+[1.192015] (agv_warehouse) StdoutLine: {'line': b'-- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_DEBUG: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/libOgreMain.so\n'}
+[1.201905] (-) TimerEvent: {}
+[1.302313] (-) TimerEvent: {}
+[1.402951] (-) TimerEvent: {}
+[1.403285] (agv_warehouse) StdoutLine: {'line': b"-- Setting yaml-cpp_DIR to: '/opt/ros/jazzy/share/yaml_cpp_vendor/cmake/../../../opt/yaml_cpp_vendor/share/cmake/yaml-cpp'\n"}
+[1.503080] (-) TimerEvent: {}
+[1.544229] (agv_warehouse) StdoutLine: {'line': b'-- Found nav2_msgs: 1.3.10 (/opt/ros/jazzy/share/nav2_msgs/cmake)\n'}
+[1.603207] (-) TimerEvent: {}
+[1.667546] (agv_warehouse) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)\n'}
+[1.680846] (agv_warehouse) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.6 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[1.703341] (-) TimerEvent: {}
+[1.803764] (-) TimerEvent: {}
+[1.904148] (-) TimerEvent: {}
+[2.004596] (-) TimerEvent: {}
+[2.105031] (-) TimerEvent: {}
+[2.151279] (agv_warehouse) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)\n'}
+[2.205169] (-) TimerEvent: {}
+[2.305496] (-) TimerEvent: {}
+[2.405903] (-) TimerEvent: {}
+[2.463306] (agv_warehouse) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.506073] (-) TimerEvent: {}
+[2.581698] (agv_warehouse) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.583772] (agv_warehouse) StdoutLine: {'line': b'-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)\n'}
+[2.606180] (-) TimerEvent: {}
+[2.706594] (-) TimerEvent: {}
+[2.807002] (-) TimerEvent: {}
+[2.907410] (-) TimerEvent: {}
+[3.007831] (-) TimerEvent: {}
+[3.069644] (agv_warehouse) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[3.107984] (-) TimerEvent: {}
+[3.147448] (agv_warehouse) StdoutLine: {'line': b'-- Configuring done (3.1s)\n'}
+[3.208104] (-) TimerEvent: {}
+[3.252121] (agv_warehouse) StdoutLine: {'line': b'-- Generating done (0.1s)\n'}
+[3.283059] (agv_warehouse) StdoutLine: {'line': b'-- Build files have been written to: /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse\n'}
+[3.308244] (-) TimerEvent: {}
+[3.371046] (agv_warehouse) StdoutLine: {'line': b'[  1%] \x1b[34m\x1b[1mGenerating type hashes for ROS interfaces\x1b[0m\n'}
+[3.384955] (agv_warehouse) StdoutLine: {'line': b'[  4%] Built target map_exporter_node\n'}
+[3.388979] (agv_warehouse) StdoutLine: {'line': b'[  6%] Built target ament_cmake_python_copy_agv_warehouse\n'}
+[3.389273] (agv_warehouse) StdoutLine: {'line': b'[  6%] \x1b[32mBuilding CXX object CMakeFiles/frontier_explorer_node.dir/src/agv_backend/exploration/frontier_explorer_node.cpp.o\x1b[0m\n'}
+[3.390071] (agv_warehouse) StdoutLine: {'line': b'[  9%] Built target robot_pose_publisher\n'}
+[3.408341] (-) TimerEvent: {}
+[3.508666] (-) TimerEvent: {}
+[3.608983] (-) TimerEvent: {}
+[3.709344] (-) TimerEvent: {}
+[3.732258] (agv_warehouse) StdoutLine: {'line': b'running egg_info\n'}
+[3.763921] (agv_warehouse) StdoutLine: {'line': b'writing agv_warehouse.egg-info/PKG-INFO\n'}
+[3.764302] (agv_warehouse) StdoutLine: {'line': b'writing dependency_links to agv_warehouse.egg-info/dependency_links.txt\n'}
+[3.764567] (agv_warehouse) StdoutLine: {'line': b'writing top-level names to agv_warehouse.egg-info/top_level.txt\n'}
+[3.809464] (-) TimerEvent: {}
+[3.865764] (agv_warehouse) StdoutLine: {'line': b"reading manifest file 'agv_warehouse.egg-info/SOURCES.txt'\n"}
+[3.866667] (agv_warehouse) StdoutLine: {'line': b"writing manifest file 'agv_warehouse.egg-info/SOURCES.txt'\n"}
+[3.909579] (-) TimerEvent: {}
+[3.921467] (agv_warehouse) StdoutLine: {'line': b'[  9%] Built target agv_warehouse__rosidl_generator_type_description\n'}
+[3.933720] (agv_warehouse) StdoutLine: {'line': b'[  9%] Built target ament_cmake_python_build_agv_warehouse_egg\n'}
+[3.940020] (agv_warehouse) StdoutLine: {'line': b'[ 11%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[3.959206] (agv_warehouse) StdoutLine: {'line': b'[ 12%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[4.009695] (-) TimerEvent: {}
+[4.110018] (-) TimerEvent: {}
+[4.210304] (-) TimerEvent: {}
+[4.310706] (-) TimerEvent: {}
+[4.411115] (-) TimerEvent: {}
+[4.511447] (-) TimerEvent: {}
+[4.611871] (-) TimerEvent: {}
+[4.712265] (-) TimerEvent: {}
+[4.812831] (-) TimerEvent: {}
+[4.914069] (-) TimerEvent: {}
+[5.015637] (-) TimerEvent: {}
+[5.117383] (-) TimerEvent: {}
+[5.220525] (-) TimerEvent: {}
+[5.327576] (agv_warehouse) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/go_to_point__functions.c.o\x1b[0m\n'}
+[5.329576] (-) TimerEvent: {}
+[5.336125] (agv_warehouse) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/export_map__description.c.o\x1b[0m\n'}
+[5.350347] (agv_warehouse) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/export_map__type_support.c.o\x1b[0m\n'}
+[5.380080] (agv_warehouse) StdoutLine: {'line': b'[ 19%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/go_to_point__type_support.c.o\x1b[0m\n'}
+[5.384029] (agv_warehouse) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/export_map__functions.c.o\x1b[0m\n'}
+[5.425063] (agv_warehouse) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/go_to_point__description.c.o\x1b[0m\n'}
+[5.430465] (-) TimerEvent: {}
+[5.536897] (-) TimerEvent: {}
+[5.640044] (-) TimerEvent: {}
+[5.747594] (-) TimerEvent: {}
+[5.850113] (-) TimerEvent: {}
+[5.952109] (-) TimerEvent: {}
+[6.058097] (-) TimerEvent: {}
+[6.068655] (agv_warehouse) StdoutLine: {'line': b'[ 24%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/start_exploration__description.c.o\x1b[0m\n'}
+[6.159095] (-) TimerEvent: {}
+[6.239324] (agv_warehouse) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/start_exploration__functions.c.o\x1b[0m\n'}
+[6.260918] (-) TimerEvent: {}
+[6.363104] (-) TimerEvent: {}
+[6.435073] (agv_warehouse) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_c.dir/rosidl_generator_c/agv_warehouse/srv/detail/start_exploration__type_support.c.o\x1b[0m\n'}
+[6.463453] (-) TimerEvent: {}
+[6.572822] (-) TimerEvent: {}
+[6.677072] (-) TimerEvent: {}
+[6.779245] (-) TimerEvent: {}
+[6.883480] (-) TimerEvent: {}
+[6.985215] (-) TimerEvent: {}
+[7.087858] (-) TimerEvent: {}
+[7.189483] (-) TimerEvent: {}
+[7.204856] (agv_warehouse) StdoutLine: {'line': b'[ 27%] Built target agv_warehouse__cpp\n'}
+[7.289903] (-) TimerEvent: {}
+[7.391298] (-) TimerEvent: {}
+[7.492909] (-) TimerEvent: {}
+[7.565531] (agv_warehouse) StdoutLine: {'line': b'[ 29%] \x1b[32m\x1b[1mLinking C shared library libagv_warehouse__rosidl_generator_c.so\x1b[0m\n'}
+[7.593259] (-) TimerEvent: {}
+[7.695104] (-) TimerEvent: {}
+[7.796498] (-) TimerEvent: {}
+[7.898208] (-) TimerEvent: {}
+[7.999730] (-) TimerEvent: {}
+[8.101286] (-) TimerEvent: {}
+[8.131840] (agv_warehouse) StdoutLine: {'line': b'[ 29%] Built target agv_warehouse__rosidl_generator_c\n'}
+[8.202347] (-) TimerEvent: {}
+[8.294194] (agv_warehouse) StdoutLine: {'line': b'[ 30%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[8.302697] (-) TimerEvent: {}
+[8.311092] (agv_warehouse) StdoutLine: {'line': b'[ 32%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[8.320587] (agv_warehouse) StdoutLine: {'line': b'[ 33%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[8.322669] (agv_warehouse) StdoutLine: {'line': b'[ 35%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[8.328038] (agv_warehouse) StdoutLine: {'line': b'[ 37%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[8.390002] (agv_warehouse) StdoutLine: {'line': b'[ 38%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[8.404045] (-) TimerEvent: {}
+[8.506051] (-) TimerEvent: {}
+[8.608038] (-) TimerEvent: {}
+[8.711667] (-) TimerEvent: {}
+[8.815262] (-) TimerEvent: {}
+[8.916883] (-) TimerEvent: {}
+[9.019043] (-) TimerEvent: {}
+[9.122031] (-) TimerEvent: {}
+[9.223703] (-) TimerEvent: {}
+[9.326124] (-) TimerEvent: {}
+[9.428340] (-) TimerEvent: {}
+[9.534968] (-) TimerEvent: {}
+[9.642594] (-) TimerEvent: {}
+[9.747000] (-) TimerEvent: {}
+[9.849068] (-) TimerEvent: {}
+[9.951020] (-) TimerEvent: {}
+[10.053048] (-) TimerEvent: {}
+[10.154552] (-) TimerEvent: {}
+[10.257046] (-) TimerEvent: {}
+[10.359039] (-) TimerEvent: {}
+[10.464883] (-) TimerEvent: {}
+[10.566543] (-) TimerEvent: {}
+[10.669228] (-) TimerEvent: {}
+[10.771008] (-) TimerEvent: {}
+[10.876010] (-) TimerEvent: {}
+[10.980894] (-) TimerEvent: {}
+[11.082695] (-) TimerEvent: {}
+[11.189137] (-) TimerEvent: {}
+[11.290836] (-) TimerEvent: {}
+[11.396653] (-) TimerEvent: {}
+[11.499048] (-) TimerEvent: {}
+[11.602559] (-) TimerEvent: {}
+[11.705043] (-) TimerEvent: {}
+[11.809059] (-) TimerEvent: {}
+[11.910581] (-) TimerEvent: {}
+[12.014379] (-) TimerEvent: {}
+[12.116497] (-) TimerEvent: {}
+[12.218054] (-) TimerEvent: {}
+[12.321381] (-) TimerEvent: {}
+[12.426366] (-) TimerEvent: {}
+[12.528053] (-) TimerEvent: {}
+[12.632390] (-) TimerEvent: {}
+[12.733813] (-) TimerEvent: {}
+[12.834141] (-) TimerEvent: {}
+[12.934473] (-) TimerEvent: {}
+[12.944209] (agv_warehouse) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/agv_warehouse/srv/go_to_point__type_support.cpp.o\x1b[0m\n'}
+[12.947050] (agv_warehouse) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/agv_warehouse/srv/export_map__type_support.cpp.o\x1b[0m\n'}
+[12.982963] (agv_warehouse) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_c.dir/rosidl_typesupport_c/agv_warehouse/srv/go_to_point__type_support.cpp.o\x1b[0m\n'}
+[13.037815] (-) TimerEvent: {}
+[13.138151] (-) TimerEvent: {}
+[13.178140] (agv_warehouse) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_c.dir/rosidl_typesupport_c/agv_warehouse/srv/export_map__type_support.cpp.o\x1b[0m\n'}
+[13.238267] (-) TimerEvent: {}
+[13.261049] (agv_warehouse) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/go_to_point__type_support.cpp.o\x1b[0m\n'}
+[13.309177] (agv_warehouse) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/agv_warehouse/srv/detail/go_to_point__type_support.c.o\x1b[0m\n'}
+[13.338538] (-) TimerEvent: {}
+[13.341939] (agv_warehouse) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_c.dir/rosidl_typesupport_c/agv_warehouse/srv/start_exploration__type_support.cpp.o\x1b[0m\n'}
+[13.438672] (-) TimerEvent: {}
+[13.467302] (agv_warehouse) StdoutLine: {'line': b'[ 51%] \x1b[32m\x1b[1mLinking CXX shared library libagv_warehouse__rosidl_typesupport_c.so\x1b[0m\n'}
+[13.469714] (agv_warehouse) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/agv_warehouse/srv/detail/export_map__type_support.c.o\x1b[0m\n'}
+[13.538845] (-) TimerEvent: {}
+[13.604072] (agv_warehouse) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/agv_warehouse/srv/detail/start_exploration__type_support.c.o\x1b[0m\n'}
+[13.607181] (agv_warehouse) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/agv_warehouse/srv/detail/dds_fastrtps/go_to_point__type_support.cpp.o\x1b[0m\n'}
+[13.616163] (agv_warehouse) StdoutLine: {'line': b'[ 58%] \x1b[32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/agv_warehouse/srv/detail/go_to_point__type_support_c.cpp.o\x1b[0m\n'}
+[13.641835] (-) TimerEvent: {}
+[13.656567] (agv_warehouse) StdoutLine: {'line': b'[ 58%] Built target agv_warehouse__rosidl_typesupport_c\n'}
+[13.693895] (agv_warehouse) StdoutLine: {'line': b'[ 59%] \x1b[32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/agv_warehouse/srv/start_exploration__type_support.cpp.o\x1b[0m\n'}
+[13.741991] (-) TimerEvent: {}
+[13.742415] (agv_warehouse) StdoutLine: {'line': b'[ 61%] \x1b[32m\x1b[1mLinking C shared library libagv_warehouse__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[13.838304] (agv_warehouse) StdoutLine: {'line': b'[ 61%] Built target agv_warehouse__rosidl_typesupport_introspection_c\n'}
+[13.842831] (-) TimerEvent: {}
+[13.865883] (agv_warehouse) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/agv_warehouse/srv/detail/dds_fastrtps/export_map__type_support.cpp.o\x1b[0m\n'}
+[13.920485] (agv_warehouse) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/export_map__type_support.cpp.o\x1b[0m\n'}
+[13.942953] (-) TimerEvent: {}
+[13.960567] (agv_warehouse) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/agv_warehouse/srv/detail/export_map__type_support_c.cpp.o\x1b[0m\n'}
+[14.043090] (-) TimerEvent: {}
+[14.143516] (-) TimerEvent: {}
+[14.244829] (-) TimerEvent: {}
+[14.345268] (-) TimerEvent: {}
+[14.445717] (-) TimerEvent: {}
+[14.449938] (agv_warehouse) StdoutLine: {'line': b'[ 67%] \x1b[32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/start_exploration__type_support.cpp.o\x1b[0m\n'}
+[14.545832] (-) TimerEvent: {}
+[14.646228] (-) TimerEvent: {}
+[14.745831] (agv_warehouse) StdoutLine: {'line': b'[ 69%] \x1b[32m\x1b[1mLinking CXX shared library libagv_warehouse__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[14.746309] (-) TimerEvent: {}
+[14.846627] (-) TimerEvent: {}
+[14.947049] (-) TimerEvent: {}
+[15.047836] (-) TimerEvent: {}
+[15.074082] (agv_warehouse) StdoutLine: {'line': b'[ 69%] Built target agv_warehouse__rosidl_typesupport_cpp\n'}
+[15.099825] (agv_warehouse) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/agv_warehouse/srv/detail/start_exploration__type_support_c.cpp.o\x1b[0m\n'}
+[15.130536] (agv_warehouse) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/agv_warehouse/srv/detail/dds_fastrtps/start_exploration__type_support.cpp.o\x1b[0m\n'}
+[15.148841] (-) TimerEvent: {}
+[15.194879] (agv_warehouse) StdoutLine: {'line': b'[ 74%] \x1b[32mBuilding CXX object CMakeFiles/go_to_point_node.dir/src/agv_backend/controlling/go_to_point_node.cpp.o\x1b[0m\n'}
+[15.248969] (-) TimerEvent: {}
+[15.349852] (-) TimerEvent: {}
+[15.450249] (-) TimerEvent: {}
+[15.550618] (-) TimerEvent: {}
+[15.571275] (agv_warehouse) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX shared library libagv_warehouse__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[15.650781] (-) TimerEvent: {}
+[15.751157] (-) TimerEvent: {}
+[15.766313] (agv_warehouse) StdoutLine: {'line': b'[ 75%] Built target agv_warehouse__rosidl_typesupport_introspection_cpp\n'}
+[15.851302] (-) TimerEvent: {}
+[15.951652] (-) TimerEvent: {}
+[16.052083] (-) TimerEvent: {}
+[16.099228] (agv_warehouse) StdoutLine: {'line': b'[ 77%] \x1b[32m\x1b[1mLinking CXX shared library libagv_warehouse__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[16.152212] (-) TimerEvent: {}
+[16.214807] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:56:19:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kagv_warehouse\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[16.215150] (agv_warehouse) StderrLine: {'line': b'   56 |   rclcpp::Service<\x1b[01;31m\x1b[Kagv_warehouse\x1b[m\x1b[K::srv::StartExploration>::SharedPtr start_srv_;\n'}
+[16.215308] (agv_warehouse) StderrLine: {'line': b'      |                   \x1b[01;31m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.215437] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:56:55:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[16.215560] (agv_warehouse) StderrLine: {'line': b'   56 |   rclcpp::Service<agv_warehouse::srv::StartExploration\x1b[01;31m\x1b[K>\x1b[m\x1b[K::SharedPtr start_srv_;\n'}
+[16.215678] (agv_warehouse) StderrLine: {'line': b'      |                                                       \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[16.215843] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:56:58:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 at end of member declaration\n'}
+[16.215974] (agv_warehouse) StderrLine: {'line': b'   56 |   rclcpp::Service<agv_warehouse::srv::StartExploration>::\x1b[01;31m\x1b[KSharedPtr\x1b[m\x1b[K start_srv_;\n'}
+[16.216100] (agv_warehouse) StderrLine: {'line': b'      |                                                          \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[16.216222] (agv_warehouse) StderrLine: {'line': b'      |                                                                   \x1b[32m\x1b[K;\x1b[m\x1b[K\n'}
+[16.220369] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:56:68:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kstart_srv_\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[16.221558] (agv_warehouse) StderrLine: {'line': b'   56 |   rclcpp::Service<agv_warehouse::srv::StartExploration>::SharedPtr \x1b[01;31m\x1b[Kstart_srv_\x1b[m\x1b[K;\n'}
+[16.222451] (agv_warehouse) StderrLine: {'line': b'      |                                                                    \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.222609] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:57:36:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KFloat32\x1b[m\x1b[K\xe2\x80\x99 is not a member of \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg\x1b[m\x1b[K\xe2\x80\x99\n'}
+[16.222754] (agv_warehouse) StderrLine: {'line': b'   57 |   rclcpp::Publisher<std_msgs::msg::\x1b[01;31m\x1b[KFloat32\x1b[m\x1b[K>::SharedPtr progress_pub_;\n'}
+[16.222891] (agv_warehouse) StderrLine: {'line': b'      |                                    \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[16.223007] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:57:43:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[16.223121] (agv_warehouse) StderrLine: {'line': b'   57 |   rclcpp::Publisher<std_msgs::msg::Float32\x1b[01;31m\x1b[K>\x1b[m\x1b[K::SharedPtr progress_pub_;\n'}
+[16.223230] (agv_warehouse) StderrLine: {'line': b'      |                                           \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[16.223339] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:57:46:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 at end of member declaration\n'}
+[16.223478] (agv_warehouse) StderrLine: {'line': b'   57 |   rclcpp::Publisher<std_msgs::msg::Float32>::\x1b[01;31m\x1b[KSharedPtr\x1b[m\x1b[K progress_pub_;\n'}
+[16.223604] (agv_warehouse) StderrLine: {'line': b'      |                                              \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[16.223723] (agv_warehouse) StderrLine: {'line': b'      |                                                       \x1b[32m\x1b[K;\x1b[m\x1b[K\n'}
+[16.223871] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:57:46:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kredeclaration of \xe2\x80\x98\x1b[01m\x1b[Kint FrontierExplorerNode::SharedPtr\x1b[m\x1b[K\xe2\x80\x99\n'}
+[16.223999] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:56:58:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kprevious declaration \xe2\x80\x98\x1b[01m\x1b[Kint FrontierExplorerNode::SharedPtr\x1b[m\x1b[K\xe2\x80\x99\n'}
+[16.224118] (agv_warehouse) StderrLine: {'line': b'   56 |   rclcpp::Service<agv_warehouse::srv::StartExploration>::\x1b[01;36m\x1b[KSharedPtr\x1b[m\x1b[K start_srv_;\n'}
+[16.224235] (agv_warehouse) StderrLine: {'line': b'      |                                                          \x1b[01;36m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[16.227822] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:57:56:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kprogress_pub_\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[16.228100] (agv_warehouse) StderrLine: {'line': b'   57 |   rclcpp::Publisher<std_msgs::msg::Float32>::SharedPtr \x1b[01;31m\x1b[Kprogress_pub_\x1b[m\x1b[K;\n'}
+[16.228281] (agv_warehouse) StderrLine: {'line': b'      |                                                        \x1b[01;31m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.252385] (-) TimerEvent: {}
+[16.301960] (agv_warehouse) StdoutLine: {'line': b'[ 77%] Built target agv_warehouse__rosidl_typesupport_fastrtps_c\n'}
+[16.350224] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:363:25:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kagv_warehouse\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[16.350699] (agv_warehouse) StderrLine: {'line': b'  363 |   const std::shared_ptr<\x1b[01;31m\x1b[Kagv_warehouse\x1b[m\x1b[K::srv::StartExploration::Request> /*req*/,\n'}
+[16.351146] (agv_warehouse) StderrLine: {'line': b'      |                         \x1b[01;31m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.351442] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:363:70:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[16.351682] (agv_warehouse) StderrLine: {'line': b'  363 |   const std::shared_ptr<agv_warehouse::srv::StartExploration::Request\x1b[01;31m\x1b[K>\x1b[m\x1b[K /*req*/,\n'}
+[16.352030] (agv_warehouse) StderrLine: {'line': b'      |                                                                      \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[16.352467] (-) TimerEvent: {}
+[16.366114] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:363:25:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kagv_warehouse\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[16.366508] (agv_warehouse) StderrLine: {'line': b'  363 |   const std::shared_ptr<\x1b[01;31m\x1b[Kagv_warehouse\x1b[m\x1b[K::srv::StartExploration::Request> /*req*/,\n'}
+[16.366779] (agv_warehouse) StderrLine: {'line': b'      |                         \x1b[01;31m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.367207] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:363:70:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[16.367451] (agv_warehouse) StderrLine: {'line': b'  363 |   const std::shared_ptr<agv_warehouse::srv::StartExploration::Request\x1b[01;31m\x1b[K>\x1b[m\x1b[K /*req*/,\n'}
+[16.367673] (agv_warehouse) StderrLine: {'line': b'      |                                                                      \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[16.380910] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:363:25:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kagv_warehouse\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[16.381485] (agv_warehouse) StderrLine: {'line': b'  363 |   const std::shared_ptr<\x1b[01;31m\x1b[Kagv_warehouse\x1b[m\x1b[K::srv::StartExploration::Request> /*req*/,\n'}
+[16.381823] (agv_warehouse) StderrLine: {'line': b'      |                         \x1b[01;31m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.382123] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:363:70:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[16.382400] (agv_warehouse) StderrLine: {'line': b'  363 |   const std::shared_ptr<agv_warehouse::srv::StartExploration::Request\x1b[01;31m\x1b[K>\x1b[m\x1b[K /*req*/,\n'}
+[16.382685] (agv_warehouse) StderrLine: {'line': b'      |                                                                      \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[16.382991] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:363:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid template-id\n'}
+[16.383224] (agv_warehouse) StderrLine: {'line': b'  363 |   const \x1b[01;31m\x1b[Kstd\x1b[m\x1b[K::shared_ptr<agv_warehouse::srv::StartExploration::Request> /*req*/,\n'}
+[16.383437] (agv_warehouse) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[16.383649] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:363:25:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kagv_warehouse\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[16.383977] (agv_warehouse) StderrLine: {'line': b'  363 |   const std::shared_ptr<\x1b[01;31m\x1b[Kagv_warehouse\x1b[m\x1b[K::srv::StartExploration::Request> /*req*/,\n'}
+[16.384242] (agv_warehouse) StderrLine: {'line': b'      |                         \x1b[01;31m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.384454] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:363:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kmissing template argument list after \xe2\x80\x98\x1b[01m\x1b[Kstd::shared_ptr\x1b[m\x1b[K\xe2\x80\x99; template placeholder not permitted in parameter\n'}
+[16.384671] (agv_warehouse) StderrLine: {'line': b'  363 |   \x1b[01;31m\x1b[Kconst\x1b[m\x1b[K std::shared_ptr<agv_warehouse::srv::StartExploration::Request> /*req*/,\n'}
+[16.384943] (agv_warehouse) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[16.385228] (agv_warehouse) StderrLine: {'line': b'      |        \x1b[32m\x1b[K<>\x1b[m\x1b[K\n'}
+[16.385451] (agv_warehouse) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/13/bits/shared_ptr.h:53\x1b[m\x1b[K,\n'}
+[16.385663] (agv_warehouse) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/13/memory:80\x1b[m\x1b[K,\n'}
+[16.386001] (agv_warehouse) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:1\x1b[m\x1b[K:\n'}
+[16.386253] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/13/bits/shared_ptr_base.h:395:11:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Tp> class std::shared_ptr\x1b[m\x1b[K\xe2\x80\x99 declared here\n'}
+[16.386467] (agv_warehouse) StderrLine: {'line': b'  395 |     class \x1b[01;36m\x1b[Kshared_ptr\x1b[m\x1b[K;\n'}
+[16.386675] (agv_warehouse) StderrLine: {'line': b'      |           \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.395827] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:364:19:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kagv_warehouse\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[16.396228] (agv_warehouse) StderrLine: {'line': b'  364 |   std::shared_ptr<\x1b[01;31m\x1b[Kagv_warehouse\x1b[m\x1b[K::srv::StartExploration::Response> res)\n'}
+[16.396458] (agv_warehouse) StderrLine: {'line': b'      |                   \x1b[01;31m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.396888] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:364:65:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[16.397152] (agv_warehouse) StderrLine: {'line': b'  364 |   std::shared_ptr<agv_warehouse::srv::StartExploration::Response\x1b[01;31m\x1b[K>\x1b[m\x1b[K res)\n'}
+[16.397374] (agv_warehouse) StderrLine: {'line': b'      |                                                                 \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[16.399871] (agv_warehouse) StdoutLine: {'line': b'[ 79%] \x1b[32m\x1b[1mLinking CXX shared library libagv_warehouse__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[16.410637] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:364:19:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kagv_warehouse\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[16.410941] (agv_warehouse) StderrLine: {'line': b'  364 |   std::shared_ptr<\x1b[01;31m\x1b[Kagv_warehouse\x1b[m\x1b[K::srv::StartExploration::Response> res)\n'}
+[16.411069] (agv_warehouse) StderrLine: {'line': b'      |                   \x1b[01;31m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.411184] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:364:65:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[16.411297] (agv_warehouse) StderrLine: {'line': b'  364 |   std::shared_ptr<agv_warehouse::srv::StartExploration::Response\x1b[01;31m\x1b[K>\x1b[m\x1b[K res)\n'}
+[16.411405] (agv_warehouse) StderrLine: {'line': b'      |                                                                 \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[16.427080] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:364:19:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kagv_warehouse\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[16.427694] (agv_warehouse) StderrLine: {'line': b'  364 |   std::shared_ptr<\x1b[01;31m\x1b[Kagv_warehouse\x1b[m\x1b[K::srv::StartExploration::Response> res)\n'}
+[16.427883] (agv_warehouse) StderrLine: {'line': b'      |                   \x1b[01;31m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.428033] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:364:65:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[16.428168] (agv_warehouse) StderrLine: {'line': b'  364 |   std::shared_ptr<agv_warehouse::srv::StartExploration::Response\x1b[01;31m\x1b[K>\x1b[m\x1b[K res)\n'}
+[16.428278] (agv_warehouse) StderrLine: {'line': b'      |                                                                 \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[16.428390] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:364:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid template-id\n'}
+[16.428549] (agv_warehouse) StderrLine: {'line': b'  364 |   \x1b[01;31m\x1b[Kstd\x1b[m\x1b[K::shared_ptr<agv_warehouse::srv::StartExploration::Response> res)\n'}
+[16.428708] (agv_warehouse) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[16.428910] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:364:19:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kagv_warehouse\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[16.429073] (agv_warehouse) StderrLine: {'line': b'  364 |   std::shared_ptr<\x1b[01;31m\x1b[Kagv_warehouse\x1b[m\x1b[K::srv::StartExploration::Response> res)\n'}
+[16.429224] (agv_warehouse) StderrLine: {'line': b'      |                   \x1b[01;31m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.429380] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:364:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kmissing template argument list after \xe2\x80\x98\x1b[01m\x1b[Kstd::shared_ptr\x1b[m\x1b[K\xe2\x80\x99; template placeholder not permitted in parameter\n'}
+[16.429529] (agv_warehouse) StderrLine: {'line': b'  364 |   \x1b[01;31m\x1b[Kstd\x1b[m\x1b[K::shared_ptr<agv_warehouse::srv::StartExploration::Response> res)\n'}
+[16.429640] (agv_warehouse) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[16.429764] (agv_warehouse) StderrLine: {'line': b'      |      \x1b[32m\x1b[K<>\x1b[m\x1b[K\n'}
+[16.429893] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/13/bits/shared_ptr_base.h:395:11:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Tp> class std::shared_ptr\x1b[m\x1b[K\xe2\x80\x99 declared here\n'}
+[16.430007] (agv_warehouse) StderrLine: {'line': b'  395 |     class \x1b[01;36m\x1b[Kshared_ptr\x1b[m\x1b[K;\n'}
+[16.430113] (agv_warehouse) StderrLine: {'line': b'      |           \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.452593] (-) TimerEvent: {}
+[16.453633] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KFrontierExplorerNode::\x1b[01;32m\x1b[KFrontierExplorerNode\x1b[m\x1b[K()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[16.453981] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:41:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kstart_srv_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[16.454166] (agv_warehouse) StderrLine: {'line': b'   41 |     \x1b[01;31m\x1b[Kstart_srv_\x1b[m\x1b[K = this->create_service<agv_warehouse::srv::StartExploration>(\n'}
+[16.454349] (agv_warehouse) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.468897] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:41:39:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kagv_warehouse\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[16.469274] (agv_warehouse) StderrLine: {'line': b'   41 |     start_srv_ = this->create_service<\x1b[01;31m\x1b[Kagv_warehouse\x1b[m\x1b[K::srv::StartExploration>(\n'}
+[16.469428] (agv_warehouse) StderrLine: {'line': b'      |                                       \x1b[01;31m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.469564] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:41:24:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kparse error in template argument list\n'}
+[16.469700] (agv_warehouse) StderrLine: {'line': b'   41 |     start_srv_ = this->\x1b[01;31m\x1b[Kcreate_service<agv_warehouse::srv::StartExploration>\x1b[m\x1b[K(\n'}
+[16.469890] (agv_warehouse) StderrLine: {'line': b'      |                        \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.476630] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:41:76:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno matching function for call to \xe2\x80\x98\x1b[01m\x1b[KFrontierExplorerNode::create_service<<expression error> >(const char [18], std::_Bind_helper<false, void (FrontierExplorerNode::*)(...), FrontierExplorerNode*, const std::_Placeholder<1>&, const std::_Placeholder<2>&>::type)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[16.477031] (agv_warehouse) StderrLine: {'line': b'   41 |     start_srv_ = \x1b[01;31m\x1b[Kthis->create_service<agv_warehouse::srv::StartExploration>(\x1b[m\x1b[K\n'}
+[16.477335] (agv_warehouse) StderrLine: {'line': b'      |                  \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\x1b[m\x1b[K\n'}
+[16.477492] (agv_warehouse) StderrLine: {'line': b'   42 | \x1b[01;31m\x1b[K      "start_exploration",\x1b[m\x1b[K\n'}
+[16.477644] (agv_warehouse) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K                                                  \n'}
+[16.477852] (agv_warehouse) StderrLine: {'line': b'   43 | \x1b[01;31m\x1b[K      std::bind(&FrontierExplorerNode::handleStartExploration, this,\x1b[m\x1b[K\n'}
+[16.478007] (agv_warehouse) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K        \n'}
+[16.478147] (agv_warehouse) StderrLine: {'line': b'   44 | \x1b[01;31m\x1b[K                std::placeholders::_1, std::placeholders::_2))\x1b[m\x1b[K;\n'}
+[16.478287] (agv_warehouse) StderrLine: {'line': b'      |                 \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K              \n'}
+[16.478423] (agv_warehouse) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28\x1b[m\x1b[K,\n'}
+[16.478567] (agv_warehouse) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors.hpp:22\x1b[m\x1b[K,\n'}
+[16.478704] (agv_warehouse) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:172\x1b[m\x1b[K,\n'}
+[16.478884] (agv_warehouse) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:9\x1b[m\x1b[K:\n'}
+[16.479030] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:302:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class ServiceT, class CallbackT> typename rclcpp::Service<ServiceT>::SharedPtr rclcpp::Node::\x1b[01;32m\x1b[Kcreate_service\x1b[m\x1b[K(const std::string&, CallbackT&&, const rmw_qos_profile_t&, rclcpp::CallbackGroup::SharedPtr)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[16.479212] (agv_warehouse) StderrLine: {'line': b'  302 |   \x1b[01;36m\x1b[Kcreate_service\x1b[m\x1b[K(\n'}
+[16.479353] (agv_warehouse) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.479490] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:302:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  candidate expects 3 arguments, 2 provided\n'}
+[16.479630] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:318:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class ServiceT, class CallbackT> typename rclcpp::Service<ServiceT>::SharedPtr rclcpp::Node::\x1b[01;32m\x1b[Kcreate_service\x1b[m\x1b[K(const std::string&, CallbackT&&, const rclcpp::QoS&, rclcpp::CallbackGroup::SharedPtr)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[16.479806] (agv_warehouse) StderrLine: {'line': b'  318 |   \x1b[01;36m\x1b[Kcreate_service\x1b[m\x1b[K(\n'}
+[16.479960] (agv_warehouse) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.480100] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:318:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[16.480243] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:41:76:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[16.480381] (agv_warehouse) StderrLine: {'line': b'   41 |     start_srv_ = \x1b[01;31m\x1b[Kthis->create_service<agv_warehouse::srv::StartExploration>(\x1b[m\x1b[K\n'}
+[16.480507] (agv_warehouse) StderrLine: {'line': b'      |                  \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\x1b[m\x1b[K\n'}
+[16.480652] (agv_warehouse) StderrLine: {'line': b'   42 | \x1b[01;31m\x1b[K      "start_exploration",\x1b[m\x1b[K\n'}
+[16.480835] (agv_warehouse) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K                                                  \n'}
+[16.480974] (agv_warehouse) StderrLine: {'line': b'   43 | \x1b[01;31m\x1b[K      std::bind(&FrontierExplorerNode::handleStartExploration, this,\x1b[m\x1b[K\n'}
+[16.481114] (agv_warehouse) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K        \n'}
+[16.481265] (agv_warehouse) StderrLine: {'line': b'   44 | \x1b[01;31m\x1b[K                std::placeholders::_1, std::placeholders::_2))\x1b[m\x1b[K;\n'}
+[16.481407] (agv_warehouse) StderrLine: {'line': b'      |                 \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K              \n'}
+[16.492342] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:46:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kprogress_pub_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[16.492804] (agv_warehouse) StderrLine: {'line': b'   46 |     \x1b[01;31m\x1b[Kprogress_pub_\x1b[m\x1b[K = this->create_publisher<std_msgs::msg::Float32>(\n'}
+[16.493302] (agv_warehouse) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.493814] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:46:59:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KFloat32\x1b[m\x1b[K\xe2\x80\x99 is not a member of \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg\x1b[m\x1b[K\xe2\x80\x99\n'}
+[16.494206] (agv_warehouse) StderrLine: {'line': b'   46 |     progress_pub_ = this->create_publisher<std_msgs::msg::\x1b[01;31m\x1b[KFloat32\x1b[m\x1b[K>(\n'}
+[16.494552] (agv_warehouse) StderrLine: {'line': b'      |                                                           \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[16.494902] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:46:67:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno matching function for call to \xe2\x80\x98\x1b[01m\x1b[KFrontierExplorerNode::create_publisher<<expression error> >(const char [28], int)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[16.495216] (agv_warehouse) StderrLine: {'line': b'   46 |     progress_pub_ = \x1b[01;31m\x1b[Kthis->create_publisher<std_msgs::msg::Float32>(\x1b[m\x1b[K\n'}
+[16.495420] (agv_warehouse) StderrLine: {'line': b'      |                     \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\x1b[m\x1b[K\n'}
+[16.495620] (agv_warehouse) StderrLine: {'line': b'   47 | \x1b[01;31m\x1b[K      "/frontier_explorer/progress", 10)\x1b[m\x1b[K;\n'}
+[16.495945] (agv_warehouse) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K                           \n'}
+[16.496200] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:197:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class MessageT, class AllocatorT, class PublisherT> std::shared_ptr<PublisherT> rclcpp::Node::\x1b[01;32m\x1b[Kcreate_publisher\x1b[m\x1b[K(const std::string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[16.496387] (agv_warehouse) StderrLine: {'line': b'  197 |   \x1b[01;36m\x1b[Kcreate_publisher\x1b[m\x1b[K(\n'}
+[16.496563] (agv_warehouse) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.496756] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:197:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[16.496995] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:46:67:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[16.497229] (agv_warehouse) StderrLine: {'line': b'   46 |     progress_pub_ = \x1b[01;31m\x1b[Kthis->create_publisher<std_msgs::msg::Float32>(\x1b[m\x1b[K\n'}
+[16.497406] (agv_warehouse) StderrLine: {'line': b'      |                     \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\x1b[m\x1b[K\n'}
+[16.497577] (agv_warehouse) StderrLine: {'line': b'   47 | \x1b[01;31m\x1b[K      "/frontier_explorer/progress", 10)\x1b[m\x1b[K;\n'}
+[16.497785] (agv_warehouse) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K                           \n'}
+[16.510181] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid FrontierExplorerNode::\x1b[01;32m\x1b[KmapCallback\x1b[m\x1b[K(nav_msgs::msg::OccupancyGrid_<std::allocator<void> >::SharedPtr)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[16.510454] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:153:20:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KFloat32\x1b[m\x1b[K\xe2\x80\x99 is not a member of \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg\x1b[m\x1b[K\xe2\x80\x99\n'}
+[16.510572] (agv_warehouse) StderrLine: {'line': b'  153 |     std_msgs::msg::\x1b[01;31m\x1b[KFloat32\x1b[m\x1b[K prog_msg;\n'}
+[16.510680] (agv_warehouse) StderrLine: {'line': b'      |                    \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[16.522274] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:154:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kprog_msg\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[16.522590] (agv_warehouse) StderrLine: {'line': b'  154 |     \x1b[01;31m\x1b[Kprog_msg\x1b[m\x1b[K.data = progress;\n'}
+[16.523100] (agv_warehouse) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[16.536457] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:155:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kprogress_pub_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kprogress\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[16.536742] (agv_warehouse) StderrLine: {'line': b'  155 |     \x1b[01;31m\x1b[Kprogress_pub_\x1b[m\x1b[K->publish(prog_msg);\n'}
+[16.536931] (agv_warehouse) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.537085] (agv_warehouse) StderrLine: {'line': b'      |     \x1b[32m\x1b[Kprogress\x1b[m\x1b[K\n'}
+[16.552777] (-) TimerEvent: {}
+[16.565776] (agv_warehouse) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K,\n'}
+[16.566070] (agv_warehouse) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27\x1b[m\x1b[K,\n'}
+[16.566250] (agv_warehouse) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171\x1b[m\x1b[K:\n'}
+[16.566407] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid FrontierExplorerNode::\x1b[01;32m\x1b[KdetectFrontiers\x1b[m\x1b[K(const nav_msgs::msg::OccupancyGrid&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[16.566558] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:314:19:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktoo many arguments for format [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat-extra-args\x07-Wformat-extra-args\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[16.566722] (agv_warehouse) StderrLine: {'line': b'  314 |                   \x1b[01;35m\x1b[K"Closest frontier (%.2f, %.2f) is too close (%.2f m). "\x1b[m\x1b[K\n'}
+[16.566930] (agv_warehouse) StderrLine: {'line': b'      |                   \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.567320] (agv_warehouse) StderrLine: {'line': b'  315 | \x1b[01;35m\x1b[K                  "Not sending new goal."\x1b[m\x1b[K,\n'}
+[16.567487] (agv_warehouse) StderrLine: {'line': b'      |                   \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.579841] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid FrontierExplorerNode::\x1b[01;32m\x1b[KhandleStartExploration\x1b[m\x1b[K(...)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[16.580366] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:367:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kres\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[16.580548] (agv_warehouse) StderrLine: {'line': b'  367 |       \x1b[01;31m\x1b[Kres\x1b[m\x1b[K->started = false;\n'}
+[16.580715] (agv_warehouse) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[16.589631] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:393:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kres\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[16.590139] (agv_warehouse) StderrLine: {'line': b'  393 |       \x1b[01;31m\x1b[Kres\x1b[m\x1b[K->started = false;\n'}
+[16.590300] (agv_warehouse) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[16.599401] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:410:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kres\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[16.599697] (agv_warehouse) StderrLine: {'line': b'  410 |     \x1b[01;31m\x1b[Kres\x1b[m\x1b[K->started = true;\n'}
+[16.600110] (agv_warehouse) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[16.612690] (agv_warehouse) StdoutLine: {'line': b'[ 79%] Built target agv_warehouse__rosidl_typesupport_fastrtps_cpp\n'}
+[16.652874] (-) TimerEvent: {}
+[16.661032] (agv_warehouse) StdoutLine: {'line': b'[ 79%] Built target agv_warehouse\n'}
+[16.719239] (agv_warehouse) StdoutLine: {'line': b'[ 80%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[16.752973] (-) TimerEvent: {}
+[16.853287] (-) TimerEvent: {}
+[16.953612] (-) TimerEvent: {}
+[17.053953] (-) TimerEvent: {}
+[17.154326] (-) TimerEvent: {}
+[17.254672] (-) TimerEvent: {}
+[17.355105] (-) TimerEvent: {}
+[17.455488] (-) TimerEvent: {}
+[17.555894] (-) TimerEvent: {}
+[17.656234] (-) TimerEvent: {}
+[17.756565] (-) TimerEvent: {}
+[17.857014] (-) TimerEvent: {}
+[17.957344] (-) TimerEvent: {}
+[18.060136] (-) TimerEvent: {}
+[18.113814] (agv_warehouse) StdoutLine: {'line': b'[ 80%] Built target agv_warehouse__py\n'}
+[18.160254] (-) TimerEvent: {}
+[18.167025] (agv_warehouse) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_py.dir/rosidl_generator_py/agv_warehouse/srv/_start_exploration_s.c.o\x1b[0m\n'}
+[18.170456] (agv_warehouse) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_py.dir/rosidl_generator_py/agv_warehouse/srv/_go_to_point_s.c.o\x1b[0m\n'}
+[18.171448] (agv_warehouse) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse__rosidl_generator_py.dir/rosidl_generator_py/agv_warehouse/srv/_export_map_s.c.o\x1b[0m\n'}
+[18.260386] (-) TimerEvent: {}
+[18.360815] (-) TimerEvent: {}
+[18.461194] (-) TimerEvent: {}
+[18.561572] (-) TimerEvent: {}
+[18.617572] (agv_warehouse) StdoutLine: {'line': b'[ 87%] \x1b[32m\x1b[1mLinking C shared library libagv_warehouse__rosidl_generator_py.so\x1b[0m\n'}
+[18.661686] (-) TimerEvent: {}
+[18.720375] (agv_warehouse) StdoutLine: {'line': b'[ 87%] Built target agv_warehouse__rosidl_generator_py\n'}
+[18.761819] (-) TimerEvent: {}
+[18.776374] (agv_warehouse) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[18.776710] (agv_warehouse) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse_s__rosidl_typesupport_c.dir/rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[18.778989] (agv_warehouse) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/agv_warehouse_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[18.862314] (-) TimerEvent: {}
+[18.964229] (-) TimerEvent: {}
+[19.064633] (-) TimerEvent: {}
+[19.069508] (agv_warehouse) StdoutLine: {'line': b'[ 93%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/agv_warehouse/agv_warehouse_s__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[19.096913] (agv_warehouse) StdoutLine: {'line': b'[ 95%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/agv_warehouse/agv_warehouse_s__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[19.098516] (agv_warehouse) StdoutLine: {'line': b'[ 96%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/agv_warehouse/agv_warehouse_s__rosidl_typesupport_c.so\x1b[0m\n'}
+[19.150834] (agv_warehouse) StdoutLine: {'line': b'[ 96%] Built target agv_warehouse_s__rosidl_typesupport_fastrtps_c\n'}
+[19.164756] (-) TimerEvent: {}
+[19.174877] (agv_warehouse) StdoutLine: {'line': b'[ 96%] Built target agv_warehouse_s__rosidl_typesupport_c\n'}
+[19.177966] (agv_warehouse) StdoutLine: {'line': b'[ 96%] Built target agv_warehouse_s__rosidl_typesupport_introspection_c\n'}
+[19.264870] (-) TimerEvent: {}
+[19.365206] (-) TimerEvent: {}
+[19.465547] (-) TimerEvent: {}
+[19.565927] (-) TimerEvent: {}
+[19.666263] (-) TimerEvent: {}
+[19.766588] (-) TimerEvent: {}
+[19.866963] (-) TimerEvent: {}
+[19.967300] (-) TimerEvent: {}
+[20.067650] (-) TimerEvent: {}
+[20.168027] (-) TimerEvent: {}
+[20.268383] (-) TimerEvent: {}
+[20.368834] (-) TimerEvent: {}
+[20.469196] (-) TimerEvent: {}
+[20.569642] (-) TimerEvent: {}
+[20.670111] (-) TimerEvent: {}
+[20.712475] (agv_warehouse) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/frontier_explorer_node.dir/build.make:76: CMakeFiles/frontier_explorer_node.dir/src/agv_backend/exploration/frontier_explorer_node.cpp.o] Error 1\n'}
+[20.713246] (agv_warehouse) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:629: CMakeFiles/frontier_explorer_node.dir/all] Error 2\n'}
+[20.713540] (agv_warehouse) StderrLine: {'line': b'gmake[1]: *** Waiting for unfinished jobs....\n'}
+[20.770229] (-) TimerEvent: {}
+[20.870637] (-) TimerEvent: {}
+[20.971061] (-) TimerEvent: {}
+[21.071489] (-) TimerEvent: {}
+[21.171922] (-) TimerEvent: {}
+[21.272310] (-) TimerEvent: {}
+[21.372631] (-) TimerEvent: {}
+[21.473068] (-) TimerEvent: {}
+[21.573478] (-) TimerEvent: {}
+[21.673936] (-) TimerEvent: {}
+[21.774320] (-) TimerEvent: {}
+[21.874722] (-) TimerEvent: {}
+[21.975147] (-) TimerEvent: {}
+[22.075549] (-) TimerEvent: {}
+[22.175969] (-) TimerEvent: {}
+[22.276387] (-) TimerEvent: {}
+[22.376822] (-) TimerEvent: {}
+[22.477261] (-) TimerEvent: {}
+[22.577669] (-) TimerEvent: {}
+[22.678097] (-) TimerEvent: {}
+[22.778500] (-) TimerEvent: {}
+[22.878920] (-) TimerEvent: {}
+[22.979298] (-) TimerEvent: {}
+[23.079713] (-) TimerEvent: {}
+[23.180120] (-) TimerEvent: {}
+[23.280495] (-) TimerEvent: {}
+[23.380925] (-) TimerEvent: {}
+[23.481345] (-) TimerEvent: {}
+[23.581775] (-) TimerEvent: {}
+[23.682155] (-) TimerEvent: {}
+[23.782553] (-) TimerEvent: {}
+[23.882960] (-) TimerEvent: {}
+[23.983350] (-) TimerEvent: {}
+[24.083785] (-) TimerEvent: {}
+[24.184173] (-) TimerEvent: {}
+[24.284496] (-) TimerEvent: {}
+[24.384908] (-) TimerEvent: {}
+[24.485306] (-) TimerEvent: {}
+[24.585622] (-) TimerEvent: {}
+[24.686015] (-) TimerEvent: {}
+[24.786324] (-) TimerEvent: {}
+[24.886641] (-) TimerEvent: {}
+[24.986995] (-) TimerEvent: {}
+[25.063647] (agv_warehouse) StdoutLine: {'line': b'[ 98%] \x1b[32m\x1b[1mLinking CXX executable go_to_point_node\x1b[0m\n'}
+[25.087120] (-) TimerEvent: {}
+[25.187533] (-) TimerEvent: {}
+[25.287968] (-) TimerEvent: {}
+[25.388258] (-) TimerEvent: {}
+[25.488580] (-) TimerEvent: {}
+[25.588963] (-) TimerEvent: {}
+[25.689354] (-) TimerEvent: {}
+[25.731128] (agv_warehouse) StdoutLine: {'line': b'[ 98%] Built target go_to_point_node\n'}
+[25.733617] (agv_warehouse) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[25.739540] (agv_warehouse) CommandEnded: {'returncode': 2}
+[25.756851] (agv_warehouse) JobEnded: {'identifier': 'agv_warehouse', 'rc': 2}
+[25.767535] (-) EventReactorShutdown: {}

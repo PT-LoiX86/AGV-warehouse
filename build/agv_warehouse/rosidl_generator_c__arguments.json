@@ -3,10 +3,14 @@
   "output_dir": "/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_generator_c/agv_warehouse",
   "template_dir": "/opt/ros/jazzy/share/rosidl_generator_c/cmake/../resource",
   "idl_tuples": [
-    "/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_adapter/agv_warehouse:srv/GoToPoint.idl"
+    "/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_adapter/agv_warehouse:srv/GoToPoint.idl",
+    "/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_adapter/agv_warehouse:srv/ExportMap.idl",
+    "/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_adapter/agv_warehouse:srv/StartExploration.idl"
   ],
   "ros_interface_files": [
-    "/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/srv/GoToPoint.srv"
+    "/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/srv/GoToPoint.srv",
+    "/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/srv/ExportMap.srv",
+    "/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/srv/StartExploration.srv"
   ],
   "ros_interface_dependencies": [
     "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces/msg/Duration.idl",
@@ -34,11 +38,15 @@
     "/opt/ros/jazzy/share/rosidl_generator_c/cmake/../resource/srv__type_support.c.em",
     "/opt/ros/jazzy/share/rosidl_generator_c/cmake/../resource/srv__type_support.h.em",
     "/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_adapter/agv_warehouse/srv/GoToPoint.idl",
+    "/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_adapter/agv_warehouse/srv/ExportMap.idl",
+    "/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_adapter/agv_warehouse/srv/StartExploration.idl",
     "/opt/ros/jazzy/share/builtin_interfaces/msg/Duration.idl",
     "/opt/ros/jazzy/share/builtin_interfaces/msg/Time.idl",
     "/opt/ros/jazzy/share/service_msgs/msg/ServiceEventInfo.idl"
   ],
   "type_description_tuples": [
-    "srv/GoToPoint.idl:/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_generator_type_description/agv_warehouse/srv/GoToPoint.json"
+    "srv/GoToPoint.idl:/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_generator_type_description/agv_warehouse/srv/GoToPoint.json",
+    "srv/ExportMap.idl:/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_generator_type_description/agv_warehouse/srv/ExportMap.json",
+    "srv/StartExploration.idl:/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_generator_type_description/agv_warehouse/srv/StartExploration.json"
   ]
 }

@@ -8,6 +8,12 @@ export function useROS() {
   const [robotPose, setRobotPose] = useState<RobotPose | null>(null);
   const [connected, setConnected] = useState(false);
   const [goToPointStatus, setGoToPointStatus] = useState("");
+  const [exploreStatus, setExploreStatus] = useState<string>("");
+  const [exploreProgress, setExploreProgress] = useState<number>(0);
+  const [explorationCompleted, setExplorationCompleted] = useState(false);
+  const [robotMode, setRobotMode] = useState<
+    "Idle" | "Exploring" | "Travelling"
+  >("Idle");
 
   useEffect(() => {
     ros.on("connection", () => setConnected(true));
@@ -17,6 +23,27 @@ export function useROS() {
       ros,
       name: "/map",
       messageType: "nav_msgs/msg/OccupancyGrid",
+    });
+
+    const explorationStatusTopic = new ROSLIB.Topic({
+      ros,
+      name: "/frontier_explorer/status",
+      messageType: "std_msgs/msg/String",
+    });
+
+    explorationStatusTopic.subscribe((msg: { data: string }) => {
+      console.log("exploration_status:", msg.data);
+      setExploreStatus(msg.data);
+
+      if (msg.data === "started" || msg.data === "running") {
+        setRobotMode("Exploring");
+        // exploration in progress => not completed yet
+        setExplorationCompleted(false);
+      } else if (msg.data === "completed") {
+        setRobotMode((prev) => (prev === "Travelling" ? prev : "Idle"));
+        // mark exploration as completed once
+        setExplorationCompleted(true);
+      }
     });
 
     mapTopic.subscribe((msg: OccupancyGridRos) => {
@@ -60,13 +87,29 @@ export function useROS() {
     });
 
     feedbackTopic.subscribe((msg: { data: string }) => {
-      setGoToPointStatus(msg.data);
+      const txt = msg.data;
+      setGoToPointStatus(txt);
+
+      if (txt.toLowerCase().startsWith("goal accepted")) {
+        setRobotMode("Travelling");
+      } else if (txt.toLowerCase().startsWith("navigating")) {
+        setRobotMode("Travelling");
+      } else if (
+        txt.startsWith("Navigation succeeded") ||
+        txt.startsWith("Navigation aborted") ||
+        txt.startsWith("Navigation canceled")
+      ) {
+        setRobotMode((prev) =>
+          exploreStatus === "running" ? "Exploring" : "Idle"
+        );
+      }
     });
 
     return () => {
       mapTopic.unsubscribe();
       poseTopic.unsubscribe();
       feedbackTopic.unsubscribe();
+      explorationStatusTopic.unsubscribe();
     };
   }, []);
 
@@ -78,7 +121,7 @@ export function useROS() {
     });
 
     return new Promise((resolve, reject) => {
-      const request = {}; // no new ROSLIB.ServiceRequest
+      const request = {};
       service.callService(
         request,
         (result: any) => resolve(result),
@@ -95,7 +138,7 @@ export function useROS() {
     });
 
     return new Promise((resolve, reject) => {
-      const request = { x, y, yaw }; // plain object
+      const request = { x, y, yaw };
       service.callService(
         request,
         (result: any) => resolve(result),
@@ -104,5 +147,62 @@ export function useROS() {
     });
   };
 
-  return { map, robotPose, connected, exportMap, goToPoint, goToPointStatus };
+  const progressTopic = new ROSLIB.Topic({
+    ros,
+    name: "/frontier_explorer/progress",
+    messageType: "std_msgs/msg/Float32",
+  });
+
+  progressTopic.subscribe((msg: { data: number }) => {
+    const p = msg.data;
+    console.log("Progress msg:", p);
+    setExploreProgress(p);
+  });
+
+  const startExploration = async () => {
+    // If already completed once, do nothing
+    if (explorationCompleted) {
+      return;
+    }
+
+    const service = new ROSLIB.Service({
+      ros,
+      name: "/start_exploration",
+      serviceType: "agv_warehouse/srv/StartExploration",
+    });
+
+    return new Promise<void>((resolve, reject) => {
+      const request = {};
+      service.callService(
+        request,
+        (result: { started: boolean; progress: number; message: string }) => {
+          if (result.started) {
+            setExploreStatus("started");
+            setExplorationCompleted(false); // starting again (if allowed)
+          }
+          setExploreProgress(result.progress);
+          resolve();
+        },
+        (error: any) => {
+          console.error("start_exploration failed", error);
+          setExploreStatus("Exploration service error");
+          reject(error);
+        }
+      );
+    });
+  };
+
+  return {
+    map,
+    robotPose,
+    connected,
+    exportMap,
+    goToPoint,
+    goToPointStatus,
+    exploreStatus,
+    exploreProgress,
+    startExploration,
+    explorationCompleted,
+    robotMode,
+  };
 }

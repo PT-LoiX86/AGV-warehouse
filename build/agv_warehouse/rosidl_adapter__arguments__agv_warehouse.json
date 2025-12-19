@@ -1,6 +1,8 @@
 {
   "package_name": "agv_warehouse",
   "non_idl_tuples": [
-    "/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse:srv/GoToPoint.srv"
+    "/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse:srv/GoToPoint.srv",
+    "/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse:srv/ExportMap.srv",
+    "/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse:srv/StartExploration.srv"
   ]
 }

@@ -1,0 +1,39 @@
+[0.019s] Invoking command in '/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_teleop:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse -- -j8 -l8
+[0.126s] [  1%] Built target agv_warehouse__rosidl_generator_type_description
+[0.137s] [  8%] Built target robot_pose_publisher
+[0.137s] [  8%] Built target map_exporter_node
+[0.148s] [  8%] Built target ament_cmake_python_copy_agv_warehouse
+[0.163s] [  9%] Built target agv_warehouse__cpp
+[0.166s] [ 27%] Built target agv_warehouse__rosidl_generator_c
+[0.214s] [ 58%] Built target agv_warehouse__rosidl_typesupport_c
+[0.215s] [ 58%] Built target agv_warehouse__rosidl_typesupport_cpp
+[0.215s] [ 59%] Built target agv_warehouse__rosidl_typesupport_fastrtps_cpp
+[0.215s] [ 58%] Built target agv_warehouse__rosidl_typesupport_introspection_c
+[0.216s] [ 67%] Built target agv_warehouse__rosidl_typesupport_introspection_cpp
+[0.221s] [ 75%] Built target agv_warehouse__rosidl_typesupport_fastrtps_c
+[0.257s] [ 79%] Built target agv_warehouse
+[0.257s] [ 79%] [32mBuilding CXX object CMakeFiles/frontier_explorer_node.dir/src/agv_backend/exploration/frontier_explorer_node.cpp.o[0m
+[0.258s] [ 80%] Built target go_to_point_node
+[0.292s] [ 82%] Built target agv_warehouse__py
+[0.350s] [ 88%] Built target agv_warehouse__rosidl_generator_py
+[0.389s] [ 91%] Built target agv_warehouse_s__rosidl_typesupport_introspection_c
+[0.393s] [ 95%] Built target agv_warehouse_s__rosidl_typesupport_fastrtps_c
+[0.394s] [ 98%] Built target agv_warehouse_s__rosidl_typesupport_c
+[0.482s] running egg_info
+[0.512s] writing agv_warehouse.egg-info/PKG-INFO
+[0.512s] writing dependency_links to agv_warehouse.egg-info/dependency_links.txt
+[0.512s] writing top-level names to agv_warehouse.egg-info/top_level.txt
+[0.599s] reading manifest file 'agv_warehouse.egg-info/SOURCES.txt'
+[0.600s] writing manifest file 'agv_warehouse.egg-info/SOURCES.txt'
+[0.658s] [ 98%] Built target ament_cmake_python_build_agv_warehouse_egg
+[3.688s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:[m[K In lambda function:
+[3.689s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:186:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing std::__shared_ptr_access<rclcpp::Node, __gnu_cxx::_S_atomic, false, false>::element_type = class rclcpp::Node[m[K’ {aka ‘[01m[Kclass rclcpp::Node[m[K’} has no member named ‘[01m[Kgoal_active_[m[K’
+[3.689s]   186 |         if (self->[01;31m[Kgoal_active_[m[K) {
+[3.689s]       |                   [01;31m[K^~~~~~~~~~~~[m[K
+[3.689s] [01m[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:189:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing std::__shared_ptr_access<rclcpp::Node, __gnu_cxx::_S_atomic, false, false>::element_type = class rclcpp::Node[m[K’ {aka ‘[01m[Kclass rclcpp::Node[m[K’} has no member named ‘[01m[Kgoal_active_[m[K’
+[3.689s]   189 |           self->[01;31m[Kgoal_active_[m[K = false;
+[3.689s]       |                 [01;31m[K^~~~~~~~~~~~[m[K
+[7.529s] gmake[2]: *** [CMakeFiles/frontier_explorer_node.dir/build.make:76: CMakeFiles/frontier_explorer_node.dir/src/agv_backend/exploration/frontier_explorer_node.cpp.o] Error 1
+[7.530s] gmake[1]: *** [CMakeFiles/Makefile2:631: CMakeFiles/frontier_explorer_node.dir/all] Error 2
+[7.531s] gmake: *** [Makefile:146: all] Error 2
+[7.535s] Invoked command in '/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_teleop:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse -- -j8 -l8

@@ -904,4 +904,21 @@ CMakeFiles/frontier_explorer_node.dir/src/agv_backend/exploration/frontier_explo
  /opt/ros/jazzy/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__builder.hpp \
  /opt/ros/jazzy/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__traits.hpp \
  /opt/ros/jazzy/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__type_support.hpp \
- /opt/ros/jazzy/include/nav2_msgs/nav2_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+ /opt/ros/jazzy/include/nav2_msgs/nav2_msgs/msg/rosidl_generator_cpp__visibility_control.hpp \
+ /opt/ros/jazzy/include/std_msgs/std_msgs/msg/float32.hpp \
+ /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/float32__struct.hpp \
+ /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/float32__builder.hpp \
+ /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/float32__traits.hpp \
+ /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/float32__type_support.hpp \
+ /opt/ros/jazzy/include/std_msgs/std_msgs/msg/rosidl_generator_cpp__visibility_control.hpp \
+ /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_generator_cpp/agv_warehouse/srv/start_exploration.hpp \
+ /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_generator_cpp/agv_warehouse/srv/detail/start_exploration__struct.hpp \
+ /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_generator_cpp/agv_warehouse/srv/detail/start_exploration__builder.hpp \
+ /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_generator_cpp/agv_warehouse/srv/detail/start_exploration__traits.hpp \
+ /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_generator_cpp/agv_warehouse/srv/detail/start_exploration__type_support.hpp \
+ /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_generator_cpp/agv_warehouse/msg/rosidl_generator_cpp__visibility_control.hpp \
+ /opt/ros/jazzy/include/std_msgs/std_msgs/msg/string.hpp \
+ /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/string__struct.hpp \
+ /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/string__builder.hpp \
+ /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/string__traits.hpp \
+ /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/string__type_support.hpp

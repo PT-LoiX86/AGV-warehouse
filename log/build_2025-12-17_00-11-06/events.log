@@ -1,0 +1,216 @@
+[0.000000] (-) TimerEvent: {}
+[0.000268] (-) JobUnselected: {'identifier': 'turtlebot3'}
+[0.000320] (-) JobUnselected: {'identifier': 'turtlebot3_bringup'}
+[0.000348] (-) JobUnselected: {'identifier': 'turtlebot3_cartographer'}
+[0.000371] (-) JobUnselected: {'identifier': 'turtlebot3_description'}
+[0.000398] (-) JobUnselected: {'identifier': 'turtlebot3_example'}
+[0.000420] (-) JobUnselected: {'identifier': 'turtlebot3_fake_node'}
+[0.000440] (-) JobUnselected: {'identifier': 'turtlebot3_gazebo'}
+[0.000459] (-) JobUnselected: {'identifier': 'turtlebot3_msgs'}
+[0.000479] (-) JobUnselected: {'identifier': 'turtlebot3_navigation2'}
+[0.000518] (-) JobUnselected: {'identifier': 'turtlebot3_node'}
+[0.000538] (-) JobUnselected: {'identifier': 'turtlebot3_simulations'}
+[0.000561] (-) JobUnselected: {'identifier': 'turtlebot3_teleop'}
+[0.000591] (agv_warehouse) JobQueued: {'identifier': 'agv_warehouse', 'dependencies': OrderedDict()}
+[0.001284] (agv_warehouse) JobStarted: {'identifier': 'agv_warehouse'}
+[0.018982] (agv_warehouse) JobProgress: {'identifier': 'agv_warehouse', 'progress': 'cmake'}
+[0.020521] (agv_warehouse) JobProgress: {'identifier': 'agv_warehouse', 'progress': 'build'}
+[0.022493] (agv_warehouse) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse', '--', '-j8', '-l8'], 'cwd': '/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'LANGUAGE': 'en_US', 'USER': 'loipt', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'ROS_PACKAGE_PATH': '/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/share:/home/loipt/Projects/University/AGV/workspace/install/warehouse_agv/share', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_msgs/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/loipt', 'OLDPWD': '/home/loipt/Projects/University/AGV/workspace', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'appmenu-gtk-module:gail:atk-bridge', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'SYSTEMD_EXEC_PID': '2546', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'UBUNTU_MENUPROXY': '1', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/loipt/Projects/University/AGV/workspace/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'loipt', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/x86_64-linux-gnu/pkgconfig:/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/pkgconfig:/home/loipt/Projects/University/AGV/workspace/install/warehouse_agv/lib/x86_64-linux-gnu/pkgconfig:/home/loipt/Projects/University/AGV/workspace/install/warehouse_agv/lib/pkgconfig', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'SESSION_MANAGER': 'local/LoiPT-Ubuntu:@/tmp/.ICE-unix/2359,unix/LoiPT-Ubuntu:/tmp/.ICE-unix/2359', 'GDM_LANG': 'en_US', 'GTK3_MODULES': 'xapp-gtk3-module', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/556982ac_8129_435f_82de_57a0cfa3b79b', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/home/loipt/.Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.167', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/loipt', 'AMENT_PREFIX_PATH': '/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_teleop:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_simulations:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_bringup:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_node:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_navigation2:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_fake_node:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_example:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_msgs:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_gazebo:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_description:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_cartographer:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse', 'TURTLEBOT3_MODEL': 'burger', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/home/loipt/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse/lib/python3.12/site-packages:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_teleop/lib/python3.12/site-packages:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_example/lib/python3.12/site-packages:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/loipt/Projects/University/AGV/workspace/install/agv_warehouse:/home/loipt/Projects/University/AGV/workspace/install/warehouse_agv:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_simulations:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_bringup:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_node:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_navigation2:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_fake_node:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_msgs:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_gazebo:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_description:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_cartographer:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_teleop:/home/loipt/Projects/University/AGV/workspace/install/turtlebot3_example:/opt/ros/jazzy'}), 'shell': False}
+[0.099560] (-) TimerEvent: {}
+[0.168205] (agv_warehouse) StdoutLine: {'line': b'[  1%] Built target agv_warehouse__rosidl_generator_type_description\n'}
+[0.185974] (agv_warehouse) StdoutLine: {'line': b'[  4%] Built target map_exporter_node\n'}
+[0.194063] (agv_warehouse) StdoutLine: {'line': b'[  8%] Built target robot_pose_publisher\n'}
+[0.197955] (agv_warehouse) StdoutLine: {'line': b'[  8%] Built target ament_cmake_python_copy_agv_warehouse\n'}
+[0.199692] (-) TimerEvent: {}
+[0.223513] (agv_warehouse) StdoutLine: {'line': b'[  9%] Built target agv_warehouse__cpp\n'}
+[0.230651] (agv_warehouse) StdoutLine: {'line': b'[ 27%] Built target agv_warehouse__rosidl_generator_c\n'}
+[0.300365] (-) TimerEvent: {}
+[0.301272] (agv_warehouse) StdoutLine: {'line': b'[ 35%] Built target agv_warehouse__rosidl_typesupport_fastrtps_c\n'}
+[0.304539] (agv_warehouse) StdoutLine: {'line': b'[ 43%] Built target agv_warehouse__rosidl_typesupport_introspection_c\n'}
+[0.308672] (agv_warehouse) StdoutLine: {'line': b'[ 51%] Built target agv_warehouse__rosidl_typesupport_cpp\n'}
+[0.311680] (agv_warehouse) StdoutLine: {'line': b'[ 59%] Built target agv_warehouse__rosidl_typesupport_c\n'}
+[0.312647] (agv_warehouse) StdoutLine: {'line': b'[ 67%] Built target agv_warehouse__rosidl_typesupport_fastrtps_cpp\n'}
+[0.325093] (agv_warehouse) StdoutLine: {'line': b'[ 75%] Built target agv_warehouse__rosidl_typesupport_introspection_cpp\n'}
+[0.377818] (agv_warehouse) StdoutLine: {'line': b'[ 75%] Built target agv_warehouse\n'}
+[0.385795] (agv_warehouse) StdoutLine: {'line': b'[ 80%] Built target go_to_point_node\n'}
+[0.386588] (agv_warehouse) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding CXX object CMakeFiles/frontier_explorer_node.dir/src/agv_backend/exploration/frontier_explorer_node.cpp.o\x1b[0m\n'}
+[0.400479] (-) TimerEvent: {}
+[0.435144] (agv_warehouse) StdoutLine: {'line': b'[ 82%] Built target agv_warehouse__py\n'}
+[0.498086] (agv_warehouse) StdoutLine: {'line': b'[ 88%] Built target agv_warehouse__rosidl_generator_py\n'}
+[0.500550] (-) TimerEvent: {}
+[0.563626] (agv_warehouse) StdoutLine: {'line': b'[ 91%] Built target agv_warehouse_s__rosidl_typesupport_c\n'}
+[0.565660] (agv_warehouse) StdoutLine: {'line': b'[ 95%] Built target agv_warehouse_s__rosidl_typesupport_introspection_c\n'}
+[0.568476] (agv_warehouse) StdoutLine: {'line': b'[ 98%] Built target agv_warehouse_s__rosidl_typesupport_fastrtps_c\n'}
+[0.600672] (-) TimerEvent: {}
+[0.685034] (agv_warehouse) StdoutLine: {'line': b'running egg_info\n'}
+[0.700776] (-) TimerEvent: {}
+[0.723378] (agv_warehouse) StdoutLine: {'line': b'writing agv_warehouse.egg-info/PKG-INFO\n'}
+[0.723876] (agv_warehouse) StdoutLine: {'line': b'writing dependency_links to agv_warehouse.egg-info/dependency_links.txt\n'}
+[0.724231] (agv_warehouse) StdoutLine: {'line': b'writing top-level names to agv_warehouse.egg-info/top_level.txt\n'}
+[0.800915] (-) TimerEvent: {}
+[0.837843] (agv_warehouse) StdoutLine: {'line': b"reading manifest file 'agv_warehouse.egg-info/SOURCES.txt'\n"}
+[0.838945] (agv_warehouse) StdoutLine: {'line': b"writing manifest file 'agv_warehouse.egg-info/SOURCES.txt'\n"}
+[0.901047] (-) TimerEvent: {}
+[0.908151] (agv_warehouse) StdoutLine: {'line': b'[ 98%] Built target ament_cmake_python_build_agv_warehouse_egg\n'}
+[1.001175] (-) TimerEvent: {}
+[1.101823] (-) TimerEvent: {}
+[1.203711] (-) TimerEvent: {}
+[1.309384] (-) TimerEvent: {}
+[1.411689] (-) TimerEvent: {}
+[1.515069] (-) TimerEvent: {}
+[1.618265] (-) TimerEvent: {}
+[1.720052] (-) TimerEvent: {}
+[1.821735] (-) TimerEvent: {}
+[1.923867] (-) TimerEvent: {}
+[2.026621] (-) TimerEvent: {}
+[2.128204] (-) TimerEvent: {}
+[2.230040] (-) TimerEvent: {}
+[2.333053] (-) TimerEvent: {}
+[2.436019] (-) TimerEvent: {}
+[2.537896] (-) TimerEvent: {}
+[2.639937] (-) TimerEvent: {}
+[2.741906] (-) TimerEvent: {}
+[2.846298] (-) TimerEvent: {}
+[2.952568] (-) TimerEvent: {}
+[3.059977] (-) TimerEvent: {}
+[3.161931] (-) TimerEvent: {}
+[3.263659] (-) TimerEvent: {}
+[3.365479] (-) TimerEvent: {}
+[3.467646] (-) TimerEvent: {}
+[3.570916] (-) TimerEvent: {}
+[3.673013] (-) TimerEvent: {}
+[3.776426] (-) TimerEvent: {}
+[3.879124] (-) TimerEvent: {}
+[3.982674] (-) TimerEvent: {}
+[4.084669] (-) TimerEvent: {}
+[4.186425] (-) TimerEvent: {}
+[4.288393] (-) TimerEvent: {}
+[4.390967] (-) TimerEvent: {}
+[4.492620] (-) TimerEvent: {}
+[4.595470] (-) TimerEvent: {}
+[4.697444] (-) TimerEvent: {}
+[4.800655] (-) TimerEvent: {}
+[4.904010] (-) TimerEvent: {}
+[5.007052] (-) TimerEvent: {}
+[5.108748] (-) TimerEvent: {}
+[5.210328] (-) TimerEvent: {}
+[5.315015] (-) TimerEvent: {}
+[5.416620] (-) TimerEvent: {}
+[5.519189] (-) TimerEvent: {}
+[5.622101] (-) TimerEvent: {}
+[5.723822] (-) TimerEvent: {}
+[5.828808] (-) TimerEvent: {}
+[5.930461] (-) TimerEvent: {}
+[6.033801] (-) TimerEvent: {}
+[6.135366] (-) TimerEvent: {}
+[6.237255] (-) TimerEvent: {}
+[6.342365] (-) TimerEvent: {}
+[6.448638] (-) TimerEvent: {}
+[6.552411] (-) TimerEvent: {}
+[6.655704] (-) TimerEvent: {}
+[6.779435] (-) TimerEvent: {}
+[6.881288] (-) TimerEvent: {}
+[6.984066] (-) TimerEvent: {}
+[7.088900] (-) TimerEvent: {}
+[7.190574] (-) TimerEvent: {}
+[7.292878] (-) TimerEvent: {}
+[7.394093] (-) TimerEvent: {}
+[7.494430] (-) TimerEvent: {}
+[7.594792] (-) TimerEvent: {}
+[7.695117] (-) TimerEvent: {}
+[7.795450] (-) TimerEvent: {}
+[7.895809] (-) TimerEvent: {}
+[7.996217] (-) TimerEvent: {}
+[8.096568] (-) TimerEvent: {}
+[8.196904] (-) TimerEvent: {}
+[8.297311] (-) TimerEvent: {}
+[8.397643] (-) TimerEvent: {}
+[8.497999] (-) TimerEvent: {}
+[8.598348] (-) TimerEvent: {}
+[8.698744] (-) TimerEvent: {}
+[8.799086] (-) TimerEvent: {}
+[8.899417] (-) TimerEvent: {}
+[8.999781] (-) TimerEvent: {}
+[9.100123] (-) TimerEvent: {}
+[9.201557] (-) TimerEvent: {}
+[9.301888] (-) TimerEvent: {}
+[9.402208] (-) TimerEvent: {}
+[9.502558] (-) TimerEvent: {}
+[9.602935] (-) TimerEvent: {}
+[9.703301] (-) TimerEvent: {}
+[9.803661] (-) TimerEvent: {}
+[9.904011] (-) TimerEvent: {}
+[10.004329] (-) TimerEvent: {}
+[10.104683] (-) TimerEvent: {}
+[10.205030] (-) TimerEvent: {}
+[10.305372] (-) TimerEvent: {}
+[10.405793] (-) TimerEvent: {}
+[10.506122] (-) TimerEvent: {}
+[10.606471] (-) TimerEvent: {}
+[10.706835] (-) TimerEvent: {}
+[10.807200] (-) TimerEvent: {}
+[10.907528] (-) TimerEvent: {}
+[11.007847] (-) TimerEvent: {}
+[11.016825] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:159:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected unqualified-id before \xe2\x80\x98\x1b[01m\x1b[K{\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[11.017149] (agv_warehouse) StderrLine: {'line': b'  159 |   \x1b[01;31m\x1b[K{\x1b[m\x1b[K\n'}
+[11.017308] (agv_warehouse) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[11.017562] (agv_warehouse) StderrLine: {'line': b'\x1b[01m\x1b[K/home/loipt/Projects/University/AGV/workspace/src/agv_warehouse/src/agv_backend/exploration/frontier_explorer_node.cpp:415:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected unqualified-id before \xe2\x80\x98\x1b[01m\x1b[K{\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[11.017734] (agv_warehouse) StderrLine: {'line': b'  415 |   \x1b[01;31m\x1b[K{\x1b[m\x1b[K\n'}
+[11.017868] (agv_warehouse) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[11.107954] (-) TimerEvent: {}
+[11.208269] (-) TimerEvent: {}
+[11.308581] (-) TimerEvent: {}
+[11.408890] (-) TimerEvent: {}
+[11.509203] (-) TimerEvent: {}
+[11.609557] (-) TimerEvent: {}
+[11.709868] (-) TimerEvent: {}
+[11.810281] (-) TimerEvent: {}
+[11.910626] (-) TimerEvent: {}
+[12.010962] (-) TimerEvent: {}
+[12.111515] (-) TimerEvent: {}
+[12.211859] (-) TimerEvent: {}
+[12.312195] (-) TimerEvent: {}
+[12.412606] (-) TimerEvent: {}
+[12.512997] (-) TimerEvent: {}
+[12.613567] (-) TimerEvent: {}
+[12.713943] (-) TimerEvent: {}
+[12.814385] (-) TimerEvent: {}
+[12.914949] (-) TimerEvent: {}
+[13.015310] (-) TimerEvent: {}
+[13.115771] (-) TimerEvent: {}
+[13.216316] (-) TimerEvent: {}
+[13.316638] (-) TimerEvent: {}
+[13.416983] (-) TimerEvent: {}
+[13.517290] (-) TimerEvent: {}
+[13.617650] (-) TimerEvent: {}
+[13.717978] (-) TimerEvent: {}
+[13.818318] (-) TimerEvent: {}
+[13.918711] (-) TimerEvent: {}
+[14.019765] (-) TimerEvent: {}
+[14.120109] (-) TimerEvent: {}
+[14.220419] (-) TimerEvent: {}
+[14.320794] (-) TimerEvent: {}
+[14.421107] (-) TimerEvent: {}
+[14.521421] (-) TimerEvent: {}
+[14.621746] (-) TimerEvent: {}
+[14.722220] (-) TimerEvent: {}
+[14.822565] (-) TimerEvent: {}
+[14.922885] (-) TimerEvent: {}
+[15.023225] (-) TimerEvent: {}
+[15.123553] (-) TimerEvent: {}
+[15.223868] (-) TimerEvent: {}
+[15.324197] (-) TimerEvent: {}
+[15.424566] (-) TimerEvent: {}
+[15.524926] (-) TimerEvent: {}
+[15.625264] (-) TimerEvent: {}
+[15.725576] (-) TimerEvent: {}
+[15.825929] (-) TimerEvent: {}
+[15.926283] (-) TimerEvent: {}
+[16.026641] (-) TimerEvent: {}
+[16.126990] (-) TimerEvent: {}
+[16.171743] (agv_warehouse) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/frontier_explorer_node.dir/build.make:76: CMakeFiles/frontier_explorer_node.dir/src/agv_backend/exploration/frontier_explorer_node.cpp.o] Error 1\n'}
+[16.172475] (agv_warehouse) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:631: CMakeFiles/frontier_explorer_node.dir/all] Error 2\n'}
+[16.173023] (agv_warehouse) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[16.177855] (agv_warehouse) CommandEnded: {'returncode': 2}
+[16.202594] (agv_warehouse) JobEnded: {'identifier': 'agv_warehouse', 'rc': 2}
+[16.213295] (-) EventReactorShutdown: {}

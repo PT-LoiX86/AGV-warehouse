@@ -1,0 +1,17 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from agv_warehouse/srv/ExportMap.srv
+// generated code does not contain a copyright notice
+
+
+module agv_warehouse {
+  module srv {
+    struct ExportMap_Request {
+      string project_path;
+    };
+    struct ExportMap_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

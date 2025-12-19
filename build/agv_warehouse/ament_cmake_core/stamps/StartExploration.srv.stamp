@@ -1,0 +1,4 @@
+---
+bool started        # true if exploration (re)started
+float32 progress    # 0–100 approximate coverage
+string message      # human-readable status

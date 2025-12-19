@@ -3,7 +3,9 @@
   "output_dir": "/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_generator_py/agv_warehouse",
   "template_dir": "/opt/ros/jazzy/share/rosidl_generator_py/cmake/../resource",
   "idl_tuples": [
-    "/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_adapter/agv_warehouse:srv/GoToPoint.idl"
+    "/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_adapter/agv_warehouse:srv/GoToPoint.idl",
+    "/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_adapter/agv_warehouse:srv/ExportMap.idl",
+    "/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_adapter/agv_warehouse:srv/StartExploration.idl"
   ],
   "ros_interface_dependencies": [
     "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces/msg/Duration.idl",
@@ -25,6 +27,8 @@
     "/opt/ros/jazzy/share/rosidl_generator_py/cmake/../resource/_srv_pkg_typesupport_entry_point.c.em",
     "/opt/ros/jazzy/share/rosidl_generator_py/cmake/../resource/_srv.py.em",
     "/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_adapter/agv_warehouse/srv/GoToPoint.idl",
+    "/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_adapter/agv_warehouse/srv/ExportMap.idl",
+    "/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_adapter/agv_warehouse/srv/StartExploration.idl",
     "/opt/ros/jazzy/share/builtin_interfaces/msg/Duration.idl",
     "/opt/ros/jazzy/share/builtin_interfaces/msg/Time.idl",
     "/opt/ros/jazzy/share/service_msgs/msg/ServiceEventInfo.idl"

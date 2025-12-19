@@ -1,1 +1,1 @@
-rclcpp;nav_msgs;geometry_msgs;tf2;tf2_ros;slam_toolbox;tf2_geometry_msgs;nav2_msgs;action_msgs;rosidl_default_runtime;ament_lint_auto;ament_lint_common
+rclcpp;nav_msgs;geometry_msgs;tf2;tf2_ros;slam_toolbox;tf2_geometry_msgs;nav2_msgs;action_msgs;std_msgs;rosidl_default_runtime;ament_lint_auto;ament_lint_common

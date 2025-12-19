@@ -78,14 +78,28 @@ rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/go_to_point__rosid
 rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/go_to_point__rosidl_typesupport_introspection_cpp.hpp: /opt/ros/jazzy/share/rosidl_typesupport_introspection_cpp/resource/srv__rosidl_typesupport_introspection_cpp.hpp.em
 rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/go_to_point__rosidl_typesupport_introspection_cpp.hpp: /opt/ros/jazzy/share/rosidl_typesupport_introspection_cpp/resource/srv__type_support.cpp.em
 rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/go_to_point__rosidl_typesupport_introspection_cpp.hpp: rosidl_adapter/agv_warehouse/srv/GoToPoint.idl
+rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/go_to_point__rosidl_typesupport_introspection_cpp.hpp: rosidl_adapter/agv_warehouse/srv/ExportMap.idl
+rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/go_to_point__rosidl_typesupport_introspection_cpp.hpp: rosidl_adapter/agv_warehouse/srv/StartExploration.idl
 rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/go_to_point__rosidl_typesupport_introspection_cpp.hpp: /opt/ros/jazzy/share/builtin_interfaces/msg/Duration.idl
 rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/go_to_point__rosidl_typesupport_introspection_cpp.hpp: /opt/ros/jazzy/share/builtin_interfaces/msg/Time.idl
 rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/go_to_point__rosidl_typesupport_introspection_cpp.hpp: /opt/ros/jazzy/share/service_msgs/msg/ServiceEventInfo.idl
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating C++ introspection for ROS interfaces"
 	/usr/bin/python3 /opt/ros/jazzy/lib/rosidl_typesupport_introspection_cpp/rosidl_typesupport_introspection_cpp --generator-arguments-file /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_typesupport_introspection_cpp__arguments.json
 
+rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/export_map__rosidl_typesupport_introspection_cpp.hpp: rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/go_to_point__rosidl_typesupport_introspection_cpp.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/export_map__rosidl_typesupport_introspection_cpp.hpp
+
+rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/start_exploration__rosidl_typesupport_introspection_cpp.hpp: rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/go_to_point__rosidl_typesupport_introspection_cpp.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/start_exploration__rosidl_typesupport_introspection_cpp.hpp
+
 rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/go_to_point__type_support.cpp: rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/go_to_point__rosidl_typesupport_introspection_cpp.hpp
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/go_to_point__type_support.cpp
+
+rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/export_map__type_support.cpp: rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/go_to_point__rosidl_typesupport_introspection_cpp.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/export_map__type_support.cpp
+
+rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/start_exploration__type_support.cpp: rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/go_to_point__rosidl_typesupport_introspection_cpp.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/start_exploration__type_support.cpp
 
 CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/go_to_point__type_support.cpp.o: CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/flags.make
 CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/go_to_point__type_support.cpp.o: rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/go_to_point__type_support.cpp
@@ -101,14 +115,46 @@ CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesu
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/go_to_point__type_support.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/go_to_point__type_support.cpp -o CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/go_to_point__type_support.cpp.s
 
+CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/export_map__type_support.cpp.o: CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/flags.make
+CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/export_map__type_support.cpp.o: rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/export_map__type_support.cpp
+CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/export_map__type_support.cpp.o: CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/export_map__type_support.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/export_map__type_support.cpp.o -MF CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/export_map__type_support.cpp.o.d -o CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/export_map__type_support.cpp.o -c /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/export_map__type_support.cpp
+
+CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/export_map__type_support.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/export_map__type_support.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/export_map__type_support.cpp > CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/export_map__type_support.cpp.i
+
+CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/export_map__type_support.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/export_map__type_support.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/export_map__type_support.cpp -o CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/export_map__type_support.cpp.s
+
+CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/start_exploration__type_support.cpp.o: CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/flags.make
+CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/start_exploration__type_support.cpp.o: rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/start_exploration__type_support.cpp
+CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/start_exploration__type_support.cpp.o: CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/start_exploration__type_support.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/start_exploration__type_support.cpp.o -MF CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/start_exploration__type_support.cpp.o.d -o CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/start_exploration__type_support.cpp.o -c /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/start_exploration__type_support.cpp
+
+CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/start_exploration__type_support.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/start_exploration__type_support.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/start_exploration__type_support.cpp > CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/start_exploration__type_support.cpp.i
+
+CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/start_exploration__type_support.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/start_exploration__type_support.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/start_exploration__type_support.cpp -o CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/start_exploration__type_support.cpp.s
+
 # Object files for target agv_warehouse__rosidl_typesupport_introspection_cpp
 agv_warehouse__rosidl_typesupport_introspection_cpp_OBJECTS = \
-"CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/go_to_point__type_support.cpp.o"
+"CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/go_to_point__type_support.cpp.o" \
+"CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/export_map__type_support.cpp.o" \
+"CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/start_exploration__type_support.cpp.o"
 
 # External object files for target agv_warehouse__rosidl_typesupport_introspection_cpp
 agv_warehouse__rosidl_typesupport_introspection_cpp_EXTERNAL_OBJECTS =
 
 libagv_warehouse__rosidl_typesupport_introspection_cpp.so: CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/go_to_point__type_support.cpp.o
+libagv_warehouse__rosidl_typesupport_introspection_cpp.so: CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/export_map__type_support.cpp.o
+libagv_warehouse__rosidl_typesupport_introspection_cpp.so: CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/start_exploration__type_support.cpp.o
 libagv_warehouse__rosidl_typesupport_introspection_cpp.so: CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/build.make
 libagv_warehouse__rosidl_typesupport_introspection_cpp.so: libagv_warehouse__rosidl_generator_c.so
 libagv_warehouse__rosidl_typesupport_introspection_cpp.so: /opt/ros/jazzy/lib/libservice_msgs__rosidl_typesupport_introspection_cpp.so
@@ -120,7 +166,7 @@ libagv_warehouse__rosidl_typesupport_introspection_cpp.so: /opt/ros/jazzy/lib/li
 libagv_warehouse__rosidl_typesupport_introspection_cpp.so: /opt/ros/jazzy/lib/librosidl_runtime_c.so
 libagv_warehouse__rosidl_typesupport_introspection_cpp.so: /opt/ros/jazzy/lib/librcutils.so
 libagv_warehouse__rosidl_typesupport_introspection_cpp.so: CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX shared library libagv_warehouse__rosidl_typesupport_introspection_cpp.so"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX shared library libagv_warehouse__rosidl_typesupport_introspection_cpp.so"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -131,8 +177,12 @@ CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/clean:
 	$(CMAKE_COMMAND) -P CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/cmake_clean.cmake
 .PHONY : CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/clean
 
+CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/depend: rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/export_map__rosidl_typesupport_introspection_cpp.hpp
+CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/depend: rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/export_map__type_support.cpp
 CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/depend: rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/go_to_point__rosidl_typesupport_introspection_cpp.hpp
 CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/depend: rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/go_to_point__type_support.cpp
+CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/depend: rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/start_exploration__rosidl_typesupport_introspection_cpp.hpp
+CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/depend: rosidl_typesupport_introspection_cpp/agv_warehouse/srv/detail/start_exploration__type_support.cpp
 	cd /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/loipt/Projects/University/AGV/workspace/src/agv_warehouse /home/loipt/Projects/University/AGV/workspace/src/agv_warehouse /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/agv_warehouse__rosidl_typesupport_introspection_cpp.dir/depend
 

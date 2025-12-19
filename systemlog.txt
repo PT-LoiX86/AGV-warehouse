@@ -1,0 +1,820 @@
+[INFO] [frontier_explorer_node-14]: process started with pid [142837]
+[frontier_explorer_node-14] [INFO] [1765913110.815462463] [frontier_explorer_node]: FrontierExplorerNode initialized
+[frontier_explorer_node-14] [INFO] [1765913125.006517774] [frontier_explorer_node]: Received map: 79 x 102, res=0.050
+[rosbridge_websocket-10] [INFO] [1765913126.837488132] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913126.848519726] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913127.402495886] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913127.439677273] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913127.441333018] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913127.456312913] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913127.499403121] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913127.504687724] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913127.523043663] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913127.529215838] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913127.532289041] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913127.537229255] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913127.540284483] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913127.542159048] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913127.544337946] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913127.547286270] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913127.889484304] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913127.890833982] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913128.080444247] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913128.082297620] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913128.168073035] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913128.169918975] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913128.383440734] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913128.387439742] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913128.575750569] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913128.580542097] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913128.771777492] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913128.773899321] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913128.968876531] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913128.974516295] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[frontier_explorer_node-14] [INFO] [1765913129.007563062] [frontier_explorer_node]: Received map: 79 x 102, res=0.050
+[rosbridge_websocket-10] [INFO] [1765913129.044794211] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913129.046971145] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913129.048626780] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913129.050266764] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913129.068512560] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913129.072608654] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913129.171172896] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913129.172386724] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913129.368867056] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913129.370824158] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913129.556184919] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913129.566823568] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913129.767703035] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913129.769148788] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913129.966288584] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913129.967562617] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913130.166779017] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913130.168469548] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913130.357511959] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913130.368749676] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913130.557873152] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913130.566915139] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913130.755663525] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913130.765539131] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913130.956673582] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913130.966968772] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913131.028845393] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913131.034153841] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913131.070167362] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913131.071904352] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913131.159475667] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913131.168058944] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[frontier_explorer_node-14] [INFO] [1765913131.235339906] [frontier_explorer_node]: Detected 1 frontiers
+[frontier_explorer_node-14] [INFO] [1765913131.235465336] [frontier_explorer_node]: Frontier 0: size=387, centroid=(0.27, 0.26)
+[frontier_explorer_node-14] [INFO] [1765913131.235582260] [frontier_explorer_node]: Closest safe frontier 0 at (0.27, 0.26), dist=0.38
+[frontier_explorer_node-14] [INFO] [1765913131.235600836] [frontier_explorer_node]: No active goal. Requesting sendGoal for (0.27, 0.26).
+[frontier_explorer_node-14] [INFO] [1765913131.236491574] [frontier_explorer_node]: Sending goal to (0.27, 0.26)
+[rosbridge_websocket-10] [INFO] [1765913131.263856823] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913131.265828062] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913131.368395179] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913131.370193006] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913131.556268949] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913131.566798739] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913131.768204975] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913131.769477355] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913131.955828585] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913131.966092595] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913132.166085924] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913132.170746800] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913132.358329432] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913132.368782283] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913132.556173138] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913132.566024997] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913132.765840974] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913132.767082294] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913132.958268856] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913132.960540641] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[frontier_explorer_node-14] [INFO] [1765913133.008072864] [frontier_explorer_node]: Received map: 80 x 102, res=0.050
+[frontier_explorer_node-14] [INFO] [1765913133.010212477] [frontier_explorer_node]: Detected 3 frontiers
+[frontier_explorer_node-14] [INFO] [1765913133.010289494] [frontier_explorer_node]: Frontier 0: size=144, centroid=(1.06, -1.42)
+[frontier_explorer_node-14] [INFO] [1765913133.010311847] [frontier_explorer_node]: Frontier 1: size=168, centroid=(1.46, -0.01)
+[frontier_explorer_node-14] [INFO] [1765913133.010332537] [frontier_explorer_node]: Frontier 2: size=285, centroid=(0.47, 1.56)
+[frontier_explorer_node-14] [INFO] [1765913133.010388404] [frontier_explorer_node]: Closest safe frontier 1 at (1.46, -0.01), dist=1.29
+[frontier_explorer_node-14] [INFO] [1765913133.010403873] [frontier_explorer_node]: Goal already active; skipping new goal.
+[rosbridge_websocket-10] [INFO] [1765913133.024242175] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913133.037847540] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913133.059644811] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913133.061164494] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913133.166165086] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913133.167796825] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913133.357167195] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913133.367273651] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913133.556930831] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913133.569014489] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913133.766672548] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913133.767873821] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913133.966816093] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913133.968362999] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913134.156616780] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913134.167528890] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913134.365897121] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913134.367711710] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913134.563834366] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913134.566185524] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913134.767968511] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913134.769516729] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913134.956625704] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913134.957909195] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[frontier_explorer_node-14] [INFO] [1765913135.009909389] [frontier_explorer_node]: Detected 5 frontiers
+[frontier_explorer_node-14] [INFO] [1765913135.009998430] [frontier_explorer_node]: Frontier 0: size=59, centroid=(1.43, -1.48)
+[frontier_explorer_node-14] [INFO] [1765913135.010024580] [frontier_explorer_node]: Frontier 1: size=24, centroid=(1.28, -0.42)
+[frontier_explorer_node-14] [INFO] [1765913135.010049017] [frontier_explorer_node]: Frontier 2: size=137, centroid=(2.05, 0.00)
+[frontier_explorer_node-14] [INFO] [1765913135.010064106] [frontier_explorer_node]: Frontier 3: size=72, centroid=(1.06, 1.00)
+[frontier_explorer_node-14] [INFO] [1765913135.010076479] [frontier_explorer_node]: Frontier 4: size=31, centroid=(1.00, 2.38)
+[frontier_explorer_node-14] [INFO] [1765913135.010147786] [frontier_explorer_node]: Closest safe frontier 3 at (1.06, 1.00), dist=1.18
+[frontier_explorer_node-14] [INFO] [1765913135.010163626] [frontier_explorer_node]: Goal already active; skipping new goal.
+[rosbridge_websocket-10] [INFO] [1765913135.053371753] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913135.068168861] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913135.069685138] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913135.074941475] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913135.167322533] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913135.169622162] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913135.367798965] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913135.371060178] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913135.563806510] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913135.567349603] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913135.766144362] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913135.767665177] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913135.956626905] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913135.958406456] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913136.166533728] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913136.168865378] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913136.367145690] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913136.368710851] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913136.556191739] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913136.566385241] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913136.765567723] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913136.768641736] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913136.968611136] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913136.970403112] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[frontier_explorer_node-14] [INFO] [1765913137.006582791] [frontier_explorer_node]: Received map: 81 x 103, res=0.050
+[frontier_explorer_node-14] [INFO] [1765913137.008233396] [frontier_explorer_node]: Detected 5 frontiers
+[frontier_explorer_node-14] [INFO] [1765913137.008310734] [frontier_explorer_node]: Frontier 0: size=59, centroid=(1.43, -1.48)
+[frontier_explorer_node-14] [INFO] [1765913137.008332786] [frontier_explorer_node]: Frontier 1: size=24, centroid=(1.28, -0.42)
+[frontier_explorer_node-14] [INFO] [1765913137.008355991] [frontier_explorer_node]: Frontier 2: size=137, centroid=(2.05, 0.00)
+[frontier_explorer_node-14] [INFO] [1765913137.008372622] [frontier_explorer_node]: Frontier 3: size=72, centroid=(1.06, 1.00)
+[frontier_explorer_node-14] [INFO] [1765913137.008385166] [frontier_explorer_node]: Frontier 4: size=31, centroid=(1.00, 2.38)
+[frontier_explorer_node-14] [INFO] [1765913137.008432698] [frontier_explorer_node]: Closest safe frontier 3 at (1.06, 1.00), dist=1.13
+[frontier_explorer_node-14] [INFO] [1765913137.008448187] [frontier_explorer_node]: Goal already active; skipping new goal.
+[rosbridge_websocket-10] [INFO] [1765913137.041632453] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913137.044241495] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913137.066987039] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913137.069071946] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913137.166857815] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913137.169067562] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913137.357096231] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913137.366343949] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913137.566802256] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913137.569408122] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913137.767052374] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913137.768628606] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913137.965425905] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913137.967570496] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913138.171329893] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913138.172824288] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913138.366737118] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913138.368230951] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913138.567843817] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913138.569998799] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913138.769593650] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913138.771285323] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913138.967107363] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913138.968330387] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[frontier_explorer_node-14] [INFO] [1765913139.008916640] [frontier_explorer_node]: Detected 5 frontiers
+[frontier_explorer_node-14] [INFO] [1765913139.008987115] [frontier_explorer_node]: Frontier 0: size=59, centroid=(1.43, -1.48)
+[frontier_explorer_node-14] [INFO] [1765913139.009006222] [frontier_explorer_node]: Frontier 1: size=24, centroid=(1.28, -0.42)
+[frontier_explorer_node-14] [INFO] [1765913139.009021211] [frontier_explorer_node]: Frontier 2: size=137, centroid=(2.05, 0.00)
+[frontier_explorer_node-14] [INFO] [1765913139.009034807] [frontier_explorer_node]: Frontier 3: size=72, centroid=(1.06, 1.00)
+[frontier_explorer_node-14] [INFO] [1765913139.009046529] [frontier_explorer_node]: Frontier 4: size=31, centroid=(1.00, 2.38)
+[frontier_explorer_node-14] [INFO] [1765913139.009090714] [frontier_explorer_node]: Closest safe frontier 3 at (1.06, 1.00), dist=1.12
+[frontier_explorer_node-14] [INFO] [1765913139.009104400] [frontier_explorer_node]: Goal already active; skipping new goal.
+[rosbridge_websocket-10] [INFO] [1765913139.030699777] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913139.032178392] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913139.062948927] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913139.066100739] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913139.157398141] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913139.168039700] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913139.365991873] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913139.367258881] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913139.565919863] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913139.567225005] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913139.758856521] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913139.768306055] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913139.966451098] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913139.968184401] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913140.168921123] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913140.175958703] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913140.365589354] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913140.367848335] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913140.568363671] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913140.571388990] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913140.766311385] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913140.768630931] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[frontier_explorer_node-14] [INFO] [1765913140.802245907] [frontier_explorer_node]: Nav2 result received with code 4
+[frontier_explorer_node-14] [INFO] [1765913140.802287667] [frontier_explorer_node]: Nav2 goal reached.
+[rosbridge_websocket-10] [INFO] [1765913140.966978301] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913140.968235451] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[frontier_explorer_node-14] [INFO] [1765913141.007225671] [frontier_explorer_node]: Received map: 81 x 103, res=0.050
+[frontier_explorer_node-14] [INFO] [1765913141.008924918] [frontier_explorer_node]: Detected 5 frontiers
+[frontier_explorer_node-14] [INFO] [1765913141.009008969] [frontier_explorer_node]: Frontier 0: size=59, centroid=(1.43, -1.48)
+[frontier_explorer_node-14] [INFO] [1765913141.009030170] [frontier_explorer_node]: Frontier 1: size=24, centroid=(1.28, -0.42)
+[frontier_explorer_node-14] [INFO] [1765913141.009047403] [frontier_explorer_node]: Frontier 2: size=137, centroid=(2.05, 0.00)
+[frontier_explorer_node-14] [INFO] [1765913141.009062151] [frontier_explorer_node]: Frontier 3: size=72, centroid=(1.06, 1.00)
+[frontier_explorer_node-14] [INFO] [1765913141.009075206] [frontier_explorer_node]: Frontier 4: size=31, centroid=(1.00, 2.38)
+[frontier_explorer_node-14] [INFO] [1765913141.009126655] [frontier_explorer_node]: Closest safe frontier 3 at (1.06, 1.00), dist=1.12
+[frontier_explorer_node-14] [INFO] [1765913141.009142595] [frontier_explorer_node]: No active goal. Requesting sendGoal for (1.06, 1.00).
+[frontier_explorer_node-14] [INFO] [1765913141.009526742] [frontier_explorer_node]: Sending goal to (1.06, 1.00)
+[rosbridge_websocket-10] [INFO] [1765913141.031882424] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913141.033484585] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913141.040226929] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913141.043413026] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913141.074249224] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913141.076246853] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913141.166760463] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913141.168198049] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913141.369364213] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913141.370949020] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913141.554978375] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913141.571248312] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913141.764850657] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913141.769198200] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913141.957450400] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913141.969699499] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913142.159518594] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913142.168404116] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913142.366134233] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913142.367581868] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913142.556555571] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913142.567763584] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913142.765914127] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913142.767958586] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913142.969169555] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913142.973468886] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[frontier_explorer_node-14] [INFO] [1765913143.011615765] [frontier_explorer_node]: Detected 5 frontiers
+[frontier_explorer_node-14] [INFO] [1765913143.011684236] [frontier_explorer_node]: Frontier 0: size=56, centroid=(1.38, -1.43)
+[frontier_explorer_node-14] [INFO] [1765913143.011700788] [frontier_explorer_node]: Frontier 1: size=38, centroid=(1.42, -0.63)
+[frontier_explorer_node-14] [INFO] [1765913143.011713222] [frontier_explorer_node]: Frontier 2: size=98, centroid=(2.11, 0.12)
+[frontier_explorer_node-14] [INFO] [1765913143.011726608] [frontier_explorer_node]: Frontier 3: size=152, centroid=(1.37, 1.65)
+[frontier_explorer_node-14] [INFO] [1765913143.011737158] [frontier_explorer_node]: Frontier 4: size=32, centroid=(1.02, 2.39)
+[frontier_explorer_node-14] [INFO] [1765913143.011779519] [frontier_explorer_node]: Closest safe frontier 1 at (1.42, -0.63), dist=1.42
+[frontier_explorer_node-14] [INFO] [1765913143.011793406] [frontier_explorer_node]: Goal already active; skipping new goal.
+[rosbridge_websocket-10] [INFO] [1765913143.035746077] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913143.038548608] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913143.052664675] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913143.064304706] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913143.078140746] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913143.079770089] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913143.167010867] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913143.168427011] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913143.371727465] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913143.375057458] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913143.557441000] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913143.567725883] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913143.766485774] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913143.769687631] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913143.959716617] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913143.967039173] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913144.166395559] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913144.169001253] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913144.365226937] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913144.366663169] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913144.556234569] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913144.569810199] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913144.765963434] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913144.769479944] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913144.955344829] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913144.968921612] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[frontier_explorer_node-14] [INFO] [1765913145.008798142] [frontier_explorer_node]: Received map: 81 x 103, res=0.050
+[frontier_explorer_node-14] [INFO] [1765913145.010491889] [frontier_explorer_node]: Detected 6 frontiers
+[frontier_explorer_node-14] [INFO] [1765913145.010557384] [frontier_explorer_node]: Frontier 0: size=238, centroid=(1.83, -1.39)
+[frontier_explorer_node-14] [INFO] [1765913145.010573515] [frontier_explorer_node]: Frontier 1: size=86, centroid=(2.25, 0.15)
+[frontier_explorer_node-14] [INFO] [1765913145.010586490] [frontier_explorer_node]: Frontier 2: size=32, centroid=(1.37, 1.02)
+[frontier_explorer_node-14] [INFO] [1765913145.010596940] [frontier_explorer_node]: Frontier 3: size=120, centroid=(1.67, 2.02)
+[frontier_explorer_node-14] [INFO] [1765913145.010604374] [frontier_explorer_node]: Frontier 4: size=37, centroid=(1.58, 2.42)
+[frontier_explorer_node-14] [INFO] [1765913145.010611588] [frontier_explorer_node]: Frontier 5: size=32, centroid=(1.02, 2.39)
+[frontier_explorer_node-14] [INFO] [1765913145.010649020] [frontier_explorer_node]: Closest safe frontier 2 at (1.37, 1.02), dist=1.00
+[frontier_explorer_node-14] [INFO] [1765913145.010657105] [frontier_explorer_node]: Goal already active; skipping new goal.
+[rosbridge_websocket-10] [INFO] [1765913145.027616911] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913145.039575241] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913145.043844944] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913145.045530986] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913145.061402496] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913145.065762532] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913145.166296239] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913145.170817996] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913145.356713761] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913145.370655512] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913145.566518050] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913145.570639199] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913145.767821797] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913145.769454576] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913145.965542586] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913145.968734854] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913146.165608782] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913146.170017131] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913146.366642141] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913146.368147756] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913146.557529623] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913146.568227918] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913146.769014944] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913146.770524357] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913146.965343074] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913146.967333078] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[frontier_explorer_node-14] [INFO] [1765913147.011795704] [frontier_explorer_node]: Detected 7 frontiers
+[frontier_explorer_node-14] [INFO] [1765913147.011873113] [frontier_explorer_node]: Frontier 0: size=73, centroid=(2.19, -1.42)
+[frontier_explorer_node-14] [INFO] [1765913147.011902208] [frontier_explorer_node]: Frontier 1: size=64, centroid=(1.30, -1.18)
+[frontier_explorer_node-14] [INFO] [1765913147.011913029] [frontier_explorer_node]: Frontier 2: size=86, centroid=(2.25, 0.15)
+[frontier_explorer_node-14] [INFO] [1765913147.011926715] [frontier_explorer_node]: Frontier 3: size=140, centroid=(1.87, 1.07)
+[frontier_explorer_node-14] [INFO] [1765913147.011938808] [frontier_explorer_node]: Frontier 4: size=90, centroid=(1.99, 2.23)
+[frontier_explorer_node-14] [INFO] [1765913147.011947625] [frontier_explorer_node]: Frontier 5: size=30, centroid=(1.48, 2.28)
+[frontier_explorer_node-14] [INFO] [1765913147.011957184] [frontier_explorer_node]: Frontier 6: size=28, centroid=(1.03, 2.38)
+[frontier_explorer_node-14] [INFO] [1765913147.012001859] [frontier_explorer_node]: Closest safe frontier 3 at (1.87, 1.07), dist=1.23
+[frontier_explorer_node-14] [INFO] [1765913147.012017720] [frontier_explorer_node]: Goal already active; skipping new goal.
+[rosbridge_websocket-10] [INFO] [1765913147.028897080] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913147.036285530] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913147.049546505] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913147.060328419] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913147.071301429] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913147.072615037] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913147.167648161] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913147.169749218] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913147.357458500] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913147.367459418] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913147.567272647] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913147.568796558] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913147.766652687] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913147.769334076] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913147.968251258] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913147.969837388] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913148.166004822] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913148.168858461] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913148.368114363] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913148.369746491] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913148.555751117] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913148.567567032] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913148.756988316] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913148.767831587] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913148.979345230] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913148.985810501] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[frontier_explorer_node-14] [INFO] [1765913149.009283597] [frontier_explorer_node]: Received map: 98 x 103, res=0.050
+[frontier_explorer_node-14] [INFO] [1765913149.012015893] [frontier_explorer_node]: Detected 8 frontiers
+[frontier_explorer_node-14] [INFO] [1765913149.012085256] [frontier_explorer_node]: Frontier 0: size=73, centroid=(2.19, -1.42)
+[frontier_explorer_node-14] [INFO] [1765913149.012100866] [frontier_explorer_node]: Frontier 1: size=64, centroid=(1.30, -1.18)
+[frontier_explorer_node-14] [INFO] [1765913149.012114151] [frontier_explorer_node]: Frontier 2: size=94, centroid=(2.25, 0.14)
+[frontier_explorer_node-14] [INFO] [1765913149.012126435] [frontier_explorer_node]: Frontier 3: size=78, centroid=(2.19, 0.97)
+[frontier_explorer_node-14] [INFO] [1765913149.012135001] [frontier_explorer_node]: Frontier 4: size=25, centroid=(2.36, 1.50)
+[frontier_explorer_node-14] [INFO] [1765913149.012144429] [frontier_explorer_node]: Frontier 5: size=39, centroid=(1.48, 2.37)
+[frontier_explorer_node-14] [INFO] [1765913149.012153487] [frontier_explorer_node]: Frontier 6: size=28, centroid=(1.03, 2.38)
+[frontier_explorer_node-14] [INFO] [1765913149.012164017] [frontier_explorer_node]: Frontier 7: size=101, centroid=(2.58, 2.49)
+[frontier_explorer_node-14] [INFO] [1765913149.012217810] [frontier_explorer_node]: Closest safe frontier 3 at (2.19, 0.97), dist=1.31
+[frontier_explorer_node-14] [INFO] [1765913149.012231246] [frontier_explorer_node]: Goal already active; skipping new goal.
+[rosbridge_websocket-10] [INFO] [1765913149.030466422] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913149.040253058] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913149.044336153] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913149.047661816] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913149.063939020] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913149.066617894] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913149.158984499] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913149.167174455] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913149.357594934] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913149.368093754] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[frontier_explorer_node-14] [INFO] [1765913149.463484735] [frontier_explorer_node]: Nav2 result received with code 4
+[frontier_explorer_node-14] [INFO] [1765913149.463519191] [frontier_explorer_node]: Nav2 goal reached.
+[rosbridge_websocket-10] [INFO] [1765913149.568745581] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913149.570652756] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913149.766580380] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913149.769351130] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913149.958216439] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913149.959811285] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913150.156358769] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913150.167343460] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913150.369551429] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913150.373718715] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913150.567294562] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913150.569504006] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913150.757768354] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913150.768969560] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913150.958841538] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913150.966457984] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[frontier_explorer_node-14] [INFO] [1765913151.013693175] [frontier_explorer_node]: Detected 6 frontiers
+[frontier_explorer_node-14] [INFO] [1765913151.013757959] [frontier_explorer_node]: Frontier 0: size=45, centroid=(2.19, -1.28)
+[frontier_explorer_node-14] [INFO] [1765913151.013774460] [frontier_explorer_node]: Frontier 1: size=59, centroid=(1.30, -1.17)
+[frontier_explorer_node-14] [INFO] [1765913151.013788287] [frontier_explorer_node]: Frontier 2: size=191, centroid=(2.30, 0.47)
+[frontier_explorer_node-14] [INFO] [1765913151.013800791] [frontier_explorer_node]: Frontier 3: size=39, centroid=(1.43, 2.41)
+[frontier_explorer_node-14] [INFO] [1765913151.013810920] [frontier_explorer_node]: Frontier 4: size=28, centroid=(1.03, 2.38)
+[frontier_explorer_node-14] [INFO] [1765913151.013822863] [frontier_explorer_node]: Frontier 5: size=100, centroid=(2.66, 2.59)
+[frontier_explorer_node-14] [INFO] [1765913151.013868360] [frontier_explorer_node]: Closest safe frontier 4 at (1.03, 2.38), dist=1.44
+[frontier_explorer_node-14] [INFO] [1765913151.013893809] [frontier_explorer_node]: No active goal. Requesting sendGoal for (1.03, 2.38).
+[frontier_explorer_node-14] [INFO] [1765913151.014224833] [frontier_explorer_node]: Sending goal to (1.03, 2.38)
+[rosbridge_websocket-10] [INFO] [1765913151.034630518] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913151.039407903] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913151.092785001] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913151.097756699] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913151.100376199] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913151.103254264] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913151.176380829] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913151.179290796] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913151.368981768] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913151.373660955] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913151.568382418] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913151.569568561] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913151.768951516] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913151.770337001] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913151.967056022] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913151.970146083] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913152.167282606] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913152.170220265] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913152.367122687] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913152.368661266] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913152.564760779] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913152.569543875] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913152.766777622] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913152.769855500] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913152.959018201] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913152.962510032] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[frontier_explorer_node-14] [INFO] [1765913153.009022323] [frontier_explorer_node]: Received map: 105 x 103, res=0.050
+[frontier_explorer_node-14] [INFO] [1765913153.014289326] [frontier_explorer_node]: Detected 6 frontiers
+[frontier_explorer_node-14] [INFO] [1765913153.014347187] [frontier_explorer_node]: Frontier 0: size=45, centroid=(2.19, -1.28)
+[frontier_explorer_node-14] [INFO] [1765913153.014366995] [frontier_explorer_node]: Frontier 1: size=59, centroid=(1.30, -1.17)
+[frontier_explorer_node-14] [INFO] [1765913153.014386452] [frontier_explorer_node]: Frontier 2: size=191, centroid=(2.30, 0.47)
+[frontier_explorer_node-14] [INFO] [1765913153.014400098] [frontier_explorer_node]: Frontier 3: size=39, centroid=(1.43, 2.41)
+[frontier_explorer_node-14] [INFO] [1765913153.014412141] [frontier_explorer_node]: Frontier 4: size=28, centroid=(1.03, 2.38)
+[frontier_explorer_node-14] [INFO] [1765913153.014424375] [frontier_explorer_node]: Frontier 5: size=100, centroid=(2.66, 2.59)
+[frontier_explorer_node-14] [INFO] [1765913153.014473869] [frontier_explorer_node]: Closest safe frontier 4 at (1.03, 2.38), dist=1.41
+[frontier_explorer_node-14] [INFO] [1765913153.014490131] [frontier_explorer_node]: Goal already active; skipping new goal.
+[rosbridge_websocket-10] [INFO] [1765913153.029349505] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913153.039239697] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913153.095721780] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913153.097390768] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913153.167853392] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913153.171419595] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913153.373310617] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913153.380225428] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913153.568176748] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913153.571802826] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913153.762570192] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913153.764447670] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913153.968980755] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913153.972046970] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913154.172535616] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913154.174356656] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913154.365130325] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913154.368386765] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913154.569643721] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913154.574180615] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913154.760551537] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913154.767450698] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913154.969367809] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913154.971313307] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[frontier_explorer_node-14] [INFO] [1765913155.010744565] [frontier_explorer_node]: Detected 6 frontiers
+[frontier_explorer_node-14] [INFO] [1765913155.010803618] [frontier_explorer_node]: Frontier 0: size=45, centroid=(2.19, -1.28)
+[frontier_explorer_node-14] [INFO] [1765913155.010819548] [frontier_explorer_node]: Frontier 1: size=59, centroid=(1.30, -1.17)
+[frontier_explorer_node-14] [INFO] [1765913155.010836160] [frontier_explorer_node]: Frontier 2: size=191, centroid=(2.30, 0.47)
+[frontier_explorer_node-14] [INFO] [1765913155.010848955] [frontier_explorer_node]: Frontier 3: size=39, centroid=(1.43, 2.41)
+[frontier_explorer_node-14] [INFO] [1765913155.010860327] [frontier_explorer_node]: Frontier 4: size=28, centroid=(1.03, 2.38)
+[frontier_explorer_node-14] [INFO] [1765913155.010873251] [frontier_explorer_node]: Frontier 5: size=100, centroid=(2.66, 2.59)
+[frontier_explorer_node-14] [INFO] [1765913155.010931122] [frontier_explorer_node]: Closest safe frontier 4 at (1.03, 2.38), dist=1.41
+[frontier_explorer_node-14] [INFO] [1765913155.010945289] [frontier_explorer_node]: Goal already active; skipping new goal.
+[rosbridge_websocket-10] [INFO] [1765913155.041709017] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913155.053198472] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913155.090733054] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913155.103663691] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913155.168503243] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913155.170799252] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913155.366296934] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913155.369105656] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913155.559543161] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913155.568544559] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913155.757221912] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913155.769059103] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913155.969277911] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913155.972178058] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913156.169941022] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913156.172438267] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913156.365099183] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913156.366634314] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913156.566809138] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913156.574585047] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913156.768211003] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913156.770480411] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913156.955137551] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913156.971119174] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[frontier_explorer_node-14] [INFO] [1765913157.008852594] [frontier_explorer_node]: Received map: 105 x 103, res=0.050
+[frontier_explorer_node-14] [INFO] [1765913157.011389916] [frontier_explorer_node]: Detected 6 frontiers
+[frontier_explorer_node-14] [INFO] [1765913157.012027057] [frontier_explorer_node]: Frontier 0: size=45, centroid=(2.19, -1.28)
+[frontier_explorer_node-14] [INFO] [1765913157.012100076] [frontier_explorer_node]: Frontier 1: size=59, centroid=(1.30, -1.17)
+[frontier_explorer_node-14] [INFO] [1765913157.012119524] [frontier_explorer_node]: Frontier 2: size=191, centroid=(2.30, 0.47)
+[frontier_explorer_node-14] [INFO] [1765913157.012250004] [frontier_explorer_node]: Frontier 3: size=39, centroid=(1.43, 2.41)
+[frontier_explorer_node-14] [INFO] [1765913157.012269431] [frontier_explorer_node]: Frontier 4: size=28, centroid=(1.03, 2.38)
+[frontier_explorer_node-14] [INFO] [1765913157.012283668] [frontier_explorer_node]: Frontier 5: size=100, centroid=(2.66, 2.59)
+[frontier_explorer_node-14] [INFO] [1765913157.012449606] [frontier_explorer_node]: Closest safe frontier 4 at (1.03, 2.38), dist=1.41
+[frontier_explorer_node-14] [INFO] [1765913157.012474814] [frontier_explorer_node]: Goal already active; skipping new goal.
+[rosbridge_websocket-10] [INFO] [1765913157.050564957] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913157.057523089] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913157.070441932] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913157.073010984] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913157.167944531] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913157.172033185] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913157.370197166] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913157.373081463] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913157.581491946] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913157.585606871] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913157.782727943] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913157.798431673] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913157.969622732] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913157.971524246] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913158.167160996] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913158.168773395] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913158.375497037] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913158.378219183] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913158.558455214] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913158.564596240] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913158.766539262] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913158.769207354] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913158.973267623] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913158.975239260] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[frontier_explorer_node-14] [INFO] [1765913159.010631441] [frontier_explorer_node]: Detected 6 frontiers
+[frontier_explorer_node-14] [INFO] [1765913159.010713919] [frontier_explorer_node]: Frontier 0: size=45, centroid=(2.19, -1.28)
+[frontier_explorer_node-14] [INFO] [1765913159.010728367] [frontier_explorer_node]: Frontier 1: size=59, centroid=(1.30, -1.17)
+[frontier_explorer_node-14] [INFO] [1765913159.010743065] [frontier_explorer_node]: Frontier 2: size=191, centroid=(2.30, 0.47)
+[frontier_explorer_node-14] [INFO] [1765913159.010754196] [frontier_explorer_node]: Frontier 3: size=39, centroid=(1.43, 2.41)
+[frontier_explorer_node-14] [INFO] [1765913159.010763544] [frontier_explorer_node]: Frontier 4: size=28, centroid=(1.03, 2.38)
+[frontier_explorer_node-14] [INFO] [1765913159.010774485] [frontier_explorer_node]: Frontier 5: size=100, centroid=(2.66, 2.59)
+[frontier_explorer_node-14] [INFO] [1765913159.010815023] [frontier_explorer_node]: Closest safe frontier 4 at (1.03, 2.38), dist=1.41
+[frontier_explorer_node-14] [INFO] [1765913159.010824120] [frontier_explorer_node]: Goal already active; skipping new goal.
+[rosbridge_websocket-10] [INFO] [1765913159.032643254] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913159.037729670] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913159.098089887] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913159.101124340] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913159.170618798] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913159.173971351] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913159.358274396] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913159.365012025] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913159.557046413] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913159.558996679] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913159.767730482] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913159.769907884] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913159.971630363] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913159.974743528] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913160.157573002] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913160.168816112] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913160.369995852] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913160.372448281] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913160.568839386] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913160.573376238] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913160.766266116] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913160.768736799] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913160.959716988] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913160.972201607] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[frontier_explorer_node-14] [INFO] [1765913161.007838794] [frontier_explorer_node]: Received map: 105 x 103, res=0.050
+[frontier_explorer_node-14] [INFO] [1765913161.011603837] [frontier_explorer_node]: Detected 6 frontiers
+[frontier_explorer_node-14] [INFO] [1765913161.011662619] [frontier_explorer_node]: Frontier 0: size=45, centroid=(2.19, -1.28)
+[frontier_explorer_node-14] [INFO] [1765913161.011681766] [frontier_explorer_node]: Frontier 1: size=59, centroid=(1.30, -1.17)
+[frontier_explorer_node-14] [INFO] [1765913161.011695693] [frontier_explorer_node]: Frontier 2: size=191, centroid=(2.30, 0.47)
+[frontier_explorer_node-14] [INFO] [1765913161.011707235] [frontier_explorer_node]: Frontier 3: size=39, centroid=(1.43, 2.41)
+[frontier_explorer_node-14] [INFO] [1765913161.011717064] [frontier_explorer_node]: Frontier 4: size=28, centroid=(1.03, 2.38)
+[frontier_explorer_node-14] [INFO] [1765913161.011727454] [frontier_explorer_node]: Frontier 5: size=100, centroid=(2.66, 2.59)
+[frontier_explorer_node-14] [INFO] [1765913161.011772871] [frontier_explorer_node]: Closest safe frontier 4 at (1.03, 2.38), dist=1.41
+[frontier_explorer_node-14] [INFO] [1765913161.011786116] [frontier_explorer_node]: Goal already active; skipping new goal.
+[rosbridge_websocket-10] [INFO] [1765913161.049017195] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913161.053583564] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913161.055319580] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913161.058772315] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913161.067393752] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913161.078375752] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913161.170490530] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913161.175061407] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913161.369420710] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913161.373515605] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913161.567114952] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913161.569910107] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913161.768651686] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913161.770806525] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913161.967081678] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913161.969151083] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913162.171668668] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913162.175357655] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913162.369411634] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913162.372126836] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913162.567391464] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913162.570662069] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913162.759990234] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913162.761954107] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913162.970768343] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913162.976952681] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[frontier_explorer_node-14] [INFO] [1765913163.013506410] [frontier_explorer_node]: Detected 6 frontiers
+[frontier_explorer_node-14] [INFO] [1765913163.013580382] [frontier_explorer_node]: Frontier 0: size=45, centroid=(2.19, -1.28)
+[frontier_explorer_node-14] [INFO] [1765913163.014216571] [frontier_explorer_node]: Frontier 1: size=59, centroid=(1.30, -1.17)
+[frontier_explorer_node-14] [INFO] [1765913163.014242160] [frontier_explorer_node]: Frontier 2: size=191, centroid=(2.30, 0.47)
+[frontier_explorer_node-14] [INFO] [1765913163.014255696] [frontier_explorer_node]: Frontier 3: size=39, centroid=(1.43, 2.41)
+[frontier_explorer_node-14] [INFO] [1765913163.014267669] [frontier_explorer_node]: Frontier 4: size=28, centroid=(1.03, 2.38)
+[frontier_explorer_node-14] [INFO] [1765913163.014281305] [frontier_explorer_node]: Frontier 5: size=100, centroid=(2.66, 2.59)
+[frontier_explorer_node-14] [INFO] [1765913163.014525713] [frontier_explorer_node]: Closest safe frontier 4 at (1.03, 2.38), dist=1.41
+[frontier_explorer_node-14] [INFO] [1765913163.014568074] [frontier_explorer_node]: Goal already active; skipping new goal.
+[rosbridge_websocket-10] [INFO] [1765913163.036702518] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913163.038519008] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913163.080995963] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913163.086757020] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913163.165427002] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913163.167443766] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913163.357952824] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913163.367500535] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913163.566749697] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913163.569606009] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913163.757254036] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913163.770289799] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913163.959228228] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913163.961039779] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913164.158837032] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913164.160697085] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913164.372909712] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913164.375674879] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913164.568923967] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913164.570708876] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913164.756288442] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913164.767777792] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913164.972948909] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913164.976126847] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[frontier_explorer_node-14] [INFO] [1765913165.009937207] [frontier_explorer_node]: Received map: 105 x 103, res=0.050
+[frontier_explorer_node-14] [INFO] [1765913165.013413817] [frontier_explorer_node]: Detected 6 frontiers
+[frontier_explorer_node-14] [INFO] [1765913165.013497257] [frontier_explorer_node]: Frontier 0: size=45, centroid=(2.19, -1.28)
+[frontier_explorer_node-14] [INFO] [1765913165.013517175] [frontier_explorer_node]: Frontier 1: size=59, centroid=(1.30, -1.17)
+[frontier_explorer_node-14] [INFO] [1765913165.013530561] [frontier_explorer_node]: Frontier 2: size=191, centroid=(2.30, 0.47)
+[frontier_explorer_node-14] [INFO] [1765913165.013543716] [frontier_explorer_node]: Frontier 3: size=39, centroid=(1.43, 2.41)
+[frontier_explorer_node-14] [INFO] [1765913165.013553234] [frontier_explorer_node]: Frontier 4: size=28, centroid=(1.03, 2.38)
+[frontier_explorer_node-14] [INFO] [1765913165.013565037] [frontier_explorer_node]: Frontier 5: size=100, centroid=(2.66, 2.59)
+[frontier_explorer_node-14] [INFO] [1765913165.016247155] [frontier_explorer_node]: Closest safe frontier 4 at (1.03, 2.38), dist=1.41
+[frontier_explorer_node-14] [INFO] [1765913165.016316798] [frontier_explorer_node]: Goal already active; skipping new goal.
+[rosbridge_websocket-10] [INFO] [1765913165.054680169] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913165.057396413] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913165.155632930] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913165.164871798] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913165.184821525] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913165.191123267] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913165.394227174] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913165.396940973] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913165.568524007] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913165.574698936] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913165.770126498] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913165.778389266] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913165.974262221] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913165.976725731] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913166.169238160] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913166.171644329] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913166.367870381] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913166.372146994] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913166.568561687] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913166.572922831] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913166.768124351] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913166.772494943] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913166.976809590] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913166.993526633] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[frontier_explorer_node-14] [INFO] [1765913167.013724223] [frontier_explorer_node]: Detected 6 frontiers
+[frontier_explorer_node-14] [INFO] [1765913167.013809827] [frontier_explorer_node]: Frontier 0: size=45, centroid=(2.19, -1.28)
+[frontier_explorer_node-14] [INFO] [1765913167.013835406] [frontier_explorer_node]: Frontier 1: size=59, centroid=(1.30, -1.17)
+[frontier_explorer_node-14] [INFO] [1765913167.013860404] [frontier_explorer_node]: Frontier 2: size=191, centroid=(2.30, 0.47)
+[frontier_explorer_node-14] [INFO] [1765913167.013894870] [frontier_explorer_node]: Frontier 3: size=39, centroid=(1.43, 2.41)
+[frontier_explorer_node-14] [INFO] [1765913167.013911452] [frontier_explorer_node]: Frontier 4: size=28, centroid=(1.03, 2.38)
+[frontier_explorer_node-14] [INFO] [1765913167.013922503] [frontier_explorer_node]: Frontier 5: size=100, centroid=(2.66, 2.59)
+[frontier_explorer_node-14] [INFO] [1765913167.013969112] [frontier_explorer_node]: Closest safe frontier 4 at (1.03, 2.38), dist=1.41
+[frontier_explorer_node-14] [INFO] [1765913167.013985223] [frontier_explorer_node]: Goal already active; skipping new goal.
+[rosbridge_websocket-10] [INFO] [1765913167.067078506] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913167.072588331] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913167.116455290] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913167.124660508] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913167.168631507] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913167.173242259] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913167.362769450] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913167.377739295] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913167.568492424] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913167.577687999] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913167.768755440] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913167.771606892] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913167.973068393] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913167.976488274] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913168.169740012] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913168.175752599] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913168.359016152] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913168.368175617] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913168.571925703] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913168.574962049] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913168.775419297] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913168.790693455] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913168.970418250] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913168.972689670] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[frontier_explorer_node-14] [INFO] [1765913169.011126696] [frontier_explorer_node]: Received map: 105 x 103, res=0.050
+[frontier_explorer_node-14] [INFO] [1765913169.014838426] [frontier_explorer_node]: Detected 6 frontiers
+[frontier_explorer_node-14] [INFO] [1765913169.014939820] [frontier_explorer_node]: Frontier 0: size=45, centroid=(2.19, -1.28)
+[frontier_explorer_node-14] [INFO] [1765913169.015191372] [frontier_explorer_node]: Frontier 1: size=59, centroid=(1.30, -1.17)
+[frontier_explorer_node-14] [INFO] [1765913169.015289861] [frontier_explorer_node]: Frontier 2: size=191, centroid=(2.30, 0.47)
+[frontier_explorer_node-14] [INFO] [1765913169.015304198] [frontier_explorer_node]: Frontier 3: size=39, centroid=(1.43, 2.41)
+[frontier_explorer_node-14] [INFO] [1765913169.015315360] [frontier_explorer_node]: Frontier 4: size=28, centroid=(1.03, 2.38)
+[frontier_explorer_node-14] [INFO] [1765913169.015335839] [frontier_explorer_node]: Frontier 5: size=100, centroid=(2.66, 2.59)
+[frontier_explorer_node-14] [INFO] [1765913169.015394100] [frontier_explorer_node]: Closest safe frontier 4 at (1.03, 2.38), dist=1.41
+[frontier_explorer_node-14] [INFO] [1765913169.015410883] [frontier_explorer_node]: Goal already active; skipping new goal.
+[rosbridge_websocket-10] [INFO] [1765913169.081949515] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913169.092159281] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913169.112850865] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913169.121440989] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913169.162564119] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913169.166746200] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913169.368035582] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913169.370584445] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913169.581119617] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913169.586476368] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913169.777074571] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913169.784105028] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913169.980969324] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913169.992299647] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913170.172699709] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913170.174932465] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913170.368214370] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913170.376571327] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913170.581408786] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913170.587461169] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913170.769628896] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913170.772721550] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913170.984589405] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913171.001261990] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[frontier_explorer_node-14] [INFO] [1765913171.012272839] [frontier_explorer_node]: Detected 6 frontiers
+[frontier_explorer_node-14] [INFO] [1765913171.012382890] [frontier_explorer_node]: Frontier 0: size=45, centroid=(2.19, -1.28)
+[frontier_explorer_node-14] [INFO] [1765913171.012404732] [frontier_explorer_node]: Frontier 1: size=59, centroid=(1.30, -1.17)
+[frontier_explorer_node-14] [INFO] [1765913171.012418398] [frontier_explorer_node]: Frontier 2: size=191, centroid=(2.30, 0.47)
+[frontier_explorer_node-14] [INFO] [1765913171.012432395] [frontier_explorer_node]: Frontier 3: size=39, centroid=(1.43, 2.41)
+[frontier_explorer_node-14] [INFO] [1765913171.012440901] [frontier_explorer_node]: Frontier 4: size=28, centroid=(1.03, 2.38)
+[frontier_explorer_node-14] [INFO] [1765913171.012453315] [frontier_explorer_node]: Frontier 5: size=100, centroid=(2.66, 2.59)
+[frontier_explorer_node-14] [INFO] [1765913171.012515464] [frontier_explorer_node]: Closest safe frontier 4 at (1.03, 2.38), dist=1.41
+[frontier_explorer_node-14] [INFO] [1765913171.012530513] [frontier_explorer_node]: Goal already active; skipping new goal.
+[rosbridge_websocket-10] [INFO] [1765913171.044936953] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913171.062772174] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913171.125526091] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913171.129610484] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913171.231970321] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913171.237299368] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913171.374288923] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913171.388291674] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913171.562828005] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913171.565594744] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913171.766817600] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913171.769231383] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913171.959781407] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913171.972931965] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913172.157841427] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913172.160840190] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913172.368254205] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913172.370979625] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913172.566833207] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913172.568682559] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913172.767541838] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913172.774025106] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913172.971739342] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913172.975451742] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[frontier_explorer_node-14] [INFO] [1765913173.007866437] [frontier_explorer_node]: Received map: 105 x 103, res=0.050
+[frontier_explorer_node-14] [INFO] [1765913173.010131996] [frontier_explorer_node]: Detected 6 frontiers
+[frontier_explorer_node-14] [INFO] [1765913173.011581332] [frontier_explorer_node]: Frontier 0: size=45, centroid=(2.19, -1.28)
+[frontier_explorer_node-14] [INFO] [1765913173.011627720] [frontier_explorer_node]: Frontier 1: size=59, centroid=(1.30, -1.17)
+[frontier_explorer_node-14] [INFO] [1765913173.011641547] [frontier_explorer_node]: Frontier 2: size=191, centroid=(2.30, 0.47)
+[frontier_explorer_node-14] [INFO] [1765913173.011652849] [frontier_explorer_node]: Frontier 3: size=39, centroid=(1.43, 2.41)
+[frontier_explorer_node-14] [INFO] [1765913173.011662377] [frontier_explorer_node]: Frontier 4: size=28, centroid=(1.03, 2.38)
+[frontier_explorer_node-14] [INFO] [1765913173.011673779] [frontier_explorer_node]: Frontier 5: size=100, centroid=(2.66, 2.59)
+[frontier_explorer_node-14] [INFO] [1765913173.011719316] [frontier_explorer_node]: Closest safe frontier 4 at (1.03, 2.38), dist=1.41
+[frontier_explorer_node-14] [INFO] [1765913173.011729515] [frontier_explorer_node]: Goal already active; skipping new goal.
+[rosbridge_websocket-10] [INFO] [1765913173.052909446] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913173.056564166] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913173.078225654] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913173.082036502] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913173.166198295] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913173.172568115] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913173.366203059] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913173.368250310] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913173.566624761] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913173.572043129] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913173.764436675] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913173.767498298] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913173.958609759] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913173.960657281] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913174.169494843] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913174.172485561] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913174.366276204] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913174.370185792] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913174.568872261] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913174.571480957] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913174.768526263] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913174.772368722] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913174.968295106] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[rosbridge_websocket-10] [INFO] [1765913174.974597196] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c74dea2] Subscribed to /frontier_explorer/progress
+[frontier_explorer_node-14] [INFO] [1765913175.016875928] [frontier_explorer_node]: Detected 6 frontiers
+[frontier_explorer_node-14] [INFO] [1765913175.016958386] [frontier_explorer_node]: Frontier 0: size=45, centroid=(2.19, -1.28)
+[frontier_explorer_node-14] [INFO] [1765913175.016975559] [frontier_explorer_node]: Frontier 1: size=59, centroid=(1.30, -1.17)
+[frontier_explorer_node-14] [INFO] [1765913175.016993563] [frontier_explorer_node]: Frontier 2: size=191, centroid=(2.30, 0.47)
+[frontier_explorer_node-14] [INFO] [1765913175.017004905] [frontier_explorer_node]: Frontier 3: size=39, centroid=(1.43, 2.41)
+[frontier_explorer_node-14] [INFO] [1765913175.017017690] [frontier_explorer_node]: Frontier 4: size=28, centroid=(1.03, 2.38)
+[frontier_explorer_node-14] [INFO] [1765913175.017029883] [frontier_explorer_node]: Frontier 5: size=100, centroid=(2.66, 2.59)
+[frontier_explorer_node-14] [INFO] [1765913175.017081091] [frontier_explorer_node]: Closest safe frontier 4 at (1.03, 2.38), dist=1.41
+[frontier_explorer_node-14] [INFO] [1765913175.017092182] [frontier_explorer_node]: Goal already active; skipping new goal.
+[rosbridge_websocket-10] [INFO] [1765913175.029874312] [rosbridge_websocket]: [Client e92d7d35-190e-4eff-a7b7-7f2b8c

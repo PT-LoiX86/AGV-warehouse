@@ -67,15 +67,27 @@ include CMakeFiles/agv_warehouse__rosidl_generator_type_description.dir/compiler
 include CMakeFiles/agv_warehouse__rosidl_generator_type_description.dir/progress.make
 
 CMakeFiles/agv_warehouse__rosidl_generator_type_description: rosidl_generator_type_description/agv_warehouse/srv/GoToPoint.json
+CMakeFiles/agv_warehouse__rosidl_generator_type_description: rosidl_generator_type_description/agv_warehouse/srv/ExportMap.json
+CMakeFiles/agv_warehouse__rosidl_generator_type_description: rosidl_generator_type_description/agv_warehouse/srv/StartExploration.json
 
 rosidl_generator_type_description/agv_warehouse/srv/GoToPoint.json: /opt/ros/jazzy/lib/rosidl_generator_type_description/rosidl_generator_type_description
 rosidl_generator_type_description/agv_warehouse/srv/GoToPoint.json: /opt/ros/jazzy/lib/python3.12/site-packages/rosidl_generator_type_description/__init__.py
 rosidl_generator_type_description/agv_warehouse/srv/GoToPoint.json: rosidl_adapter/agv_warehouse/srv/GoToPoint.idl
+rosidl_generator_type_description/agv_warehouse/srv/GoToPoint.json: rosidl_adapter/agv_warehouse/srv/ExportMap.idl
+rosidl_generator_type_description/agv_warehouse/srv/GoToPoint.json: rosidl_adapter/agv_warehouse/srv/StartExploration.idl
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating type hashes for ROS interfaces"
 	/usr/bin/python3 /opt/ros/jazzy/lib/rosidl_generator_type_description/rosidl_generator_type_description --generator-arguments-file /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_generator_type_description__arguments.json
 
+rosidl_generator_type_description/agv_warehouse/srv/ExportMap.json: rosidl_generator_type_description/agv_warehouse/srv/GoToPoint.json
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_type_description/agv_warehouse/srv/ExportMap.json
+
+rosidl_generator_type_description/agv_warehouse/srv/StartExploration.json: rosidl_generator_type_description/agv_warehouse/srv/GoToPoint.json
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_type_description/agv_warehouse/srv/StartExploration.json
+
 agv_warehouse__rosidl_generator_type_description: CMakeFiles/agv_warehouse__rosidl_generator_type_description
+agv_warehouse__rosidl_generator_type_description: rosidl_generator_type_description/agv_warehouse/srv/ExportMap.json
 agv_warehouse__rosidl_generator_type_description: rosidl_generator_type_description/agv_warehouse/srv/GoToPoint.json
+agv_warehouse__rosidl_generator_type_description: rosidl_generator_type_description/agv_warehouse/srv/StartExploration.json
 agv_warehouse__rosidl_generator_type_description: CMakeFiles/agv_warehouse__rosidl_generator_type_description.dir/build.make
 .PHONY : agv_warehouse__rosidl_generator_type_description
 

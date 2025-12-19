@@ -1,1 +1,3 @@
 /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_adapter/agv_warehouse:srv/GoToPoint.idl
+/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_adapter/agv_warehouse:srv/ExportMap.idl
+/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/rosidl_adapter/agv_warehouse:srv/StartExploration.idl

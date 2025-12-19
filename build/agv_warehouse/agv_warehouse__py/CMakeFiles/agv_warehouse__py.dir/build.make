@@ -70,8 +70,12 @@ include /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/agv_wa
 /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/agv_warehouse__py/CMakeFiles/agv_warehouse__py: rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_introspection_c.c
 /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/agv_warehouse__py/CMakeFiles/agv_warehouse__py: rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_c.c
 /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/agv_warehouse__py/CMakeFiles/agv_warehouse__py: rosidl_generator_py/agv_warehouse/srv/_go_to_point.py
+/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/agv_warehouse__py/CMakeFiles/agv_warehouse__py: rosidl_generator_py/agv_warehouse/srv/_export_map.py
+/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/agv_warehouse__py/CMakeFiles/agv_warehouse__py: rosidl_generator_py/agv_warehouse/srv/_start_exploration.py
 /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/agv_warehouse__py/CMakeFiles/agv_warehouse__py: rosidl_generator_py/agv_warehouse/srv/__init__.py
 /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/agv_warehouse__py/CMakeFiles/agv_warehouse__py: rosidl_generator_py/agv_warehouse/srv/_go_to_point_s.c
+/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/agv_warehouse__py/CMakeFiles/agv_warehouse__py: rosidl_generator_py/agv_warehouse/srv/_export_map_s.c
+/home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/agv_warehouse__py/CMakeFiles/agv_warehouse__py: rosidl_generator_py/agv_warehouse/srv/_start_exploration_s.c
 
 rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/jazzy/lib/rosidl_generator_py/rosidl_generator_py
 rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/jazzy/lib/python3.12/site-packages/rosidl_generator_py/__init__.py
@@ -87,6 +91,8 @@ rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_fastrtp
 rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/jazzy/share/rosidl_generator_py/resource/_srv_pkg_typesupport_entry_point.c.em
 rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/jazzy/share/rosidl_generator_py/resource/_srv.py.em
 rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_fastrtps_c.c: rosidl_adapter/agv_warehouse/srv/GoToPoint.idl
+rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_fastrtps_c.c: rosidl_adapter/agv_warehouse/srv/ExportMap.idl
+rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_fastrtps_c.c: rosidl_adapter/agv_warehouse/srv/StartExploration.idl
 rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/jazzy/share/builtin_interfaces/msg/Duration.idl
 rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/jazzy/share/builtin_interfaces/msg/Time.idl
 rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/jazzy/share/service_msgs/msg/ServiceEventInfo.idl
@@ -102,19 +108,35 @@ rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_c.c: ro
 rosidl_generator_py/agv_warehouse/srv/_go_to_point.py: rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_fastrtps_c.c
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/agv_warehouse/srv/_go_to_point.py
 
+rosidl_generator_py/agv_warehouse/srv/_export_map.py: rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_fastrtps_c.c
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/agv_warehouse/srv/_export_map.py
+
+rosidl_generator_py/agv_warehouse/srv/_start_exploration.py: rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_fastrtps_c.c
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/agv_warehouse/srv/_start_exploration.py
+
 rosidl_generator_py/agv_warehouse/srv/__init__.py: rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_fastrtps_c.c
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/agv_warehouse/srv/__init__.py
 
 rosidl_generator_py/agv_warehouse/srv/_go_to_point_s.c: rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_fastrtps_c.c
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/agv_warehouse/srv/_go_to_point_s.c
 
+rosidl_generator_py/agv_warehouse/srv/_export_map_s.c: rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_fastrtps_c.c
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/agv_warehouse/srv/_export_map_s.c
+
+rosidl_generator_py/agv_warehouse/srv/_start_exploration_s.c: rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_fastrtps_c.c
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/agv_warehouse/srv/_start_exploration_s.c
+
 agv_warehouse__py: /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/agv_warehouse__py/CMakeFiles/agv_warehouse__py
 agv_warehouse__py: rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_c.c
 agv_warehouse__py: rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_fastrtps_c.c
 agv_warehouse__py: rosidl_generator_py/agv_warehouse/_agv_warehouse_s.ep.rosidl_typesupport_introspection_c.c
 agv_warehouse__py: rosidl_generator_py/agv_warehouse/srv/__init__.py
+agv_warehouse__py: rosidl_generator_py/agv_warehouse/srv/_export_map.py
+agv_warehouse__py: rosidl_generator_py/agv_warehouse/srv/_export_map_s.c
 agv_warehouse__py: rosidl_generator_py/agv_warehouse/srv/_go_to_point.py
 agv_warehouse__py: rosidl_generator_py/agv_warehouse/srv/_go_to_point_s.c
+agv_warehouse__py: rosidl_generator_py/agv_warehouse/srv/_start_exploration.py
+agv_warehouse__py: rosidl_generator_py/agv_warehouse/srv/_start_exploration_s.c
 agv_warehouse__py: /home/loipt/Projects/University/AGV/workspace/build/agv_warehouse/agv_warehouse__py/CMakeFiles/agv_warehouse__py.dir/build.make
 .PHONY : agv_warehouse__py
 
